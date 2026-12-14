@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "account_id": "hold-06",
+  "model": "claude-opus-5-5",
+  "prompt_version": "v1",
+  "run": 2,
+  "timestamp": "2026-12-11T14:59:30.338Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:59:22.394Z",
+      "finished_at": "2026-12-11T14:59:30.338Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 7944,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-opus-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "984a42c667426c76fc344fded3045a95eef6683e6a3fd36bf2f8b67cae5dfcb2",
+  "model_reported": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "total_cost_usd": 0.01966,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 4,
+      "output_tokens": 27,
+      "cache_read_input_tokens": 2342,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0005122
+    },
+    "claude-opus-5-5": {
+      "input_tokens": 2,
+      "output_tokens": 938,
+      "cache_read_input_tokens": 1899,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0191478
+    }
+  },
+  "duration_ms": 7309,
+  "duration_api_ms": 8036,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 938,
+    "cache_read_input_tokens": 1899,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "The allow list grew sharply between the 2026-08-11 and 2026-11-10 health checks, rising from 345 to 849 entries (an increase of 504, about 146%), while the block list stayed at 1,142 entries. [policy.allow_list_entries, policy.block_list_entries] Inbound rules increased from 15 to 20. [policy.inbound_rules] Fraud indicators rose, with lookalike domains flagged going from 14 to 17 and unauthorized senders over 30 days going from 120 to 130, while fraud protection remains unlicensed and in discovery mode. [fraud.lookalike_domains_flagged, fraud.unauthorized_senders_30d, fraud.licensed, fraud.mode] Email authentication posture is unchanged: DMARC policy is still \"none,\" only 4 of 19 domains have DMARC, and the SPF pass rate held at 89.3%. [email_auth.dmarc_policy, email_auth.domains_with_dmarc, email_auth.domains_total, email_auth.spf_pass_rate] The DKIM pass rate was essentially flat, moving from 97.1% to 97.13%. [email_auth.dkim_pass_rate] Messages scanned over 30 days fell from 4,499,488 to 4,337,506 (about 3.6%), and quarantined messages fell from 46,795 to 43,239 (about 7.6%). [usage.messages_scanned_30d, usage.quarantined_30d] User-reported messages dipped from 166 to 157, while protected users held steady at 5,936. [usage.user_reported_30d, usage.protected_users]"
+}

@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-10",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 3,
+  "timestamp": "2026-12-11T14:56:52.975Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:56:45.962Z",
+      "finished_at": "2026-12-11T14:56:52.975Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 7013,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "696b2ed85b34de11510f78f4afdca7688fddf971c95775c0640ed1d53b3c4721",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.010851900000000001,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 1031,
+      "cache_read_input_tokens": 5299,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.010851900000000001
+    }
+  },
+  "duration_ms": 6465,
+  "duration_api_ms": 7544,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1003,
+    "cache_read_input_tokens": 2448,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "The phishing click rate fell from 10.8% to 9.0%. [awareness.phish_click_rate]\n\nArchive storage grew from 5,560 GB to 6,505 GB. [archive.archive_storage_gb]\n\nThe number of inbound rules decreased from 31 to 25. [policy.inbound_rules]\n\nMessages quarantined over 30 days rose from 667,026 to 719,054, while messages scanned over 30 days fell from 18,949,592 to 17,907,364. [usage.quarantined_30d] [usage.messages_scanned_30d]\n\nUser-reported messages over 30 days decreased from 1,057 to 984. [usage.user_reported_30d]\n\nConsultant note:\nOnly 4 of 10 domains have DMARC and the policy is still quarantine, so it is worth raising DMARC coverage and an eventual move to reject. SPF is 91.3% and DKIM is 91.9%. The customer is not licensed for DLP, but the export shows discovery-mode incidents rising from 187 to 213 over 30 days, which could start a sales conversation. The quarantine rate rose while the scanned volume fell and the inbound rule count dropped by 6, so ask whether the rule changes are connected."
+}

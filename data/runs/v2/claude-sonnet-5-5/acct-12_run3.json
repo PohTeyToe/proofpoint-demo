@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-12",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 3,
+  "timestamp": "2026-12-11T14:56:55.142Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:56:48.295Z",
+      "finished_at": "2026-12-11T14:56:55.142Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 6847,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "978dbb7d2fb25e1c59c7e96fdb665018beabd18f518895df7078bbb3545d299a",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.0106325,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 1019,
+      "cache_read_input_tokens": 4305,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0106325
+    }
+  },
+  "duration_ms": 6120,
+  "duration_api_ms": 7177,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 991,
+    "cache_read_input_tokens": 1911,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "The DMARC policy moved from quarantine to reject. [email_auth.dmarc_policy]\n\nProtected users grew from 757 to 924. [usage.protected_users]\n\nMessages scanned over 30 days rose from 603,329 to 768,831, and messages quarantined over 30 days rose from 8,507 to 9,719. [usage.messages_scanned_30d, usage.quarantined_30d]\n\nUser-reported messages over 30 days rose from 25 to 30. [usage.user_reported_30d]\n\nThe training completion rate fell from 59.8% to 54.7%. [awareness.training_completion_rate]\n\nConsultant note:\nOnly 9 of 12 domains have DMARC, so the move to reject may not cover every domain; worth raising. Training completion fell as the user count grew, so consider suggesting a push to enroll the new users. The phish click rate stayed at 3.8%, so the lower completion has not shown up there yet."
+}

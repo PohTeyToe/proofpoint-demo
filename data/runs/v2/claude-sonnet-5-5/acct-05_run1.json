@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-05",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 1,
+  "timestamp": "2026-12-11T14:55:59.214Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:55:51.598Z",
+      "finished_at": "2026-12-11T14:55:59.214Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 7616,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "fc6588a41196e78e8d883b7285ac695c04bbb0075b7cb4b1dd56e368129ec03f",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.023394000000000005,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 981,
+      "cache_read_input_tokens": 1140,
+      "cache_creation_input_tokens": 3975,
+      "costUSD": 0.023394000000000005
+    }
+  },
+  "duration_ms": 6876,
+  "duration_api_ms": 7703,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 949,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 2347
+  },
+  "stop_reason": "end_turn",
+  "output": "Quarantined messages over 30 days rose from 628,493 to 842,181. [usage.quarantined_30d]\nMessages scanned over 30 days rose from 19,219,982 to 19,969,561, while protected users stayed at 17,441. [usage.messages_scanned_30d, usage.protected_users]\nInbound rules increased from 12 to 15. [policy.inbound_rules]\nDLP incidents over 30 days fell from 64 to 55, with the number of DLP rules unchanged at 38. [dlp.dlp_incidents_30d, dlp.dlp_rules]\nUser-reported messages over 30 days fell from 977 to 956. [usage.user_reported_30d]\nThe later health check does not include the training completion rate that the earlier check reported. [awareness.training_completion_rate]\n\nConsultant note:\nOnly 2 of 22 domains have DMARC and the policy is still \"none\" in both checks, which is worth raising as a priority. The quarantine jump of about a third, against a scan increase of under 4%, has no explanation in the data, so ask whether the new inbound rules contributed. The training completion rate is missing from the later export, so confirm whether it was dropped or not collected before the CBR."
+}

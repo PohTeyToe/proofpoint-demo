@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "hold-05",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v1",
+  "run": 3,
+  "timestamp": "2026-12-11T14:58:48.924Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:58:44.981Z",
+      "finished_at": "2026-12-11T14:58:48.924Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 3943,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "4877876b838a0e202891fa7cc06830ea400ac151f97dec190e16f9c75d35a9db",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.005716699999999999,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 527,
+      "cache_read_input_tokens": 4347,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.005716699999999999
+    }
+  },
+  "duration_ms": 3162,
+  "duration_api_ms": 4020,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 502,
+    "cache_read_input_tokens": 1960,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "Retention policies dropped from 3 to 1 between the August and November checks, which is a notable reduction in the archive configuration. [archive.retention_policies]\n\nLookalike domains flagged rose from 13 to 17, and unauthorized senders over 30 days increased from 246 to 258. [fraud.lookalike_domains_flagged, fraud.unauthorized_senders_30d]\n\nMail volume declined, with messages scanned over 30 days falling from 15,381,504 to 14,550,903 and quarantined messages falling from 459,907 to 441,511. [usage.messages_scanned_30d, usage.quarantined_30d]\n\nUser-reported messages over 30 days decreased from 1,122 to 1,061. [usage.user_reported_30d]\n\nSPF pass rate was essentially flat, moving from 96% to 96.01%. [email_auth.spf_pass_rate]\n\nDMARC policy remains \"none\", with 23 of 25 domains having DMARC records, and DKIM pass rate stayed at 94%. [email_auth.dmarc_policy, email_auth.domains_with_dmarc, email_auth.domains_total, email_auth.dkim_pass_rate]\n\nProtected users (13,352), inbound rules (32), allow list entries (335), block list entries (1,031) and archive storage (6,044 GB) were all unchanged. [usage.protected_users, policy.inbound_rules, policy.allow_list_entries, policy.block_list_entries, archive.archive_storage_gb]"
+}

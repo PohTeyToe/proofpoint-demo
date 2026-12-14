@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-06",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 1,
+  "timestamp": "2026-12-11T14:55:58.463Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:55:51.966Z",
+      "finished_at": "2026-12-11T14:55:58.463Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 6497,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "b64772e8874039e62696478d4311c0514b1cc4a89fbaced2771874b0d815aef5",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.022501,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 893,
+      "cache_read_input_tokens": 1140,
+      "cache_creation_input_tokens": 3971,
+      "costUSD": 0.022501
+    }
+  },
+  "duration_ms": 5836,
+  "duration_api_ms": 6801,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 865,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 2345
+  },
+  "stop_reason": "end_turn",
+  "output": "**Customer text:**\n\nThe DMARC policy changed from reject to quarantine between the two checks. [email_auth.dmarc_policy] Unauthorized senders detected over 30 days rose from 281 to 329. [fraud.unauthorized_senders_30d] Retention policies in the archive increased from 7 to 13. [archive.retention_policies] Messages scanned over 30 days rose from 2,600,096 to 2,652,098, and messages quarantined over 30 days rose from 60,582 to 62,702. [usage.messages_scanned_30d, usage.quarantined_30d] The later check does not include the user-reported message count. [usage.user_reported_30d]\n\n**Consultant note:**\nConsultant note: The DMARC policy moved from reject to quarantine, and only 7 of 15 domains have DMARC, so ask whether the change was intentional and discuss returning to reject and extending DMARC coverage. Unauthorized senders rose about 17%, which is worth raising alongside lookalike-domain monitoring. Retention policies nearly doubled, so confirm that was planned. The user-reported count is missing from the later export, so check whether that is an export problem."
+}

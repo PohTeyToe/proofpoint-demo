@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "account_id": "hold-02",
+  "model": "claude-opus-5-5",
+  "prompt_version": "v2",
+  "run": 1,
+  "timestamp": "2026-12-11T15:01:00.824Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T15:00:51.772Z",
+      "finished_at": "2026-12-11T15:01:00.824Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 9052,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-opus-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "d8023001875d159faf21bfc61fe4bc1e88eb7bad6e3ce61cf657b1229d852b2b",
+  "model_reported": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "total_cost_usd": 0.037230200000000005,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 4,
+      "output_tokens": 29,
+      "cache_read_input_tokens": 2682,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0005662
+    },
+    "claude-opus-5-5": {
+      "input_tokens": 2,
+      "output_tokens": 936,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2242,
+      "costUSD": 0.036664
+    }
+  },
+  "duration_ms": 8350,
+  "duration_api_ms": 9168,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 936,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 2242
+  },
+  "stop_reason": "end_turn",
+  "output": "The DMARC policy changed from \"none\" to \"quarantine\" between the 11 August and 10 November health checks. [email_auth.dmarc_policy] Quarantined messages over 30 days rose from 756,316 to 795,644, even though messages scanned over 30 days fell from 21,733,232 to 20,342,305. [usage.quarantined_30d, usage.messages_scanned_30d] User-reported messages over 30 days increased from 1,174 to 1,247. [usage.user_reported_30d] DLP incidents over 30 days rose from 53 to 61, with the number of DLP rules unchanged at 15. [dlp.dlp_incidents_30d, dlp.dlp_rules] The later check does not include the allow list entry count, which was 320 in the earlier check. [policy.allow_list_entries]\n\nConsultant note:\nThe allow list entry count is missing from the November export, so confirm whether the list was removed or the field was dropped from the export. Recommend moving DMARC to \"reject\" and covering the 10 of 27 domains that still lack DMARC. DKIM is still only 82.3%, so it is worth raising alongside DMARC. The customer does not license security awareness training, and the rise in user-reported messages could open that sales conversation."
+}

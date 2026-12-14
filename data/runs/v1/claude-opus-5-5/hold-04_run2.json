@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "account_id": "hold-04",
+  "model": "claude-opus-5-5",
+  "prompt_version": "v1",
+  "run": 2,
+  "timestamp": "2026-12-11T14:59:25.530Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:59:16.447Z",
+      "finished_at": "2026-12-11T14:59:25.530Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 9083,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-opus-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "6d539d9074fb511462e677276ed5c8027817b3580fe343959364ec66550999d1",
+  "model_reported": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "total_cost_usd": 0.0206231,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 4,
+      "output_tokens": 26,
+      "cache_read_input_tokens": 2379,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0005059
+    },
+    "claude-opus-5-5": {
+      "input_tokens": 2,
+      "output_tokens": 986,
+      "cache_read_input_tokens": 1946,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0201172
+    }
+  },
+  "duration_ms": 8391,
+  "duration_api_ms": 9410,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 986,
+    "cache_read_input_tokens": 1946,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "Protected users at Corvid Point Clinics grew from 17,252 to 21,738 (about 26%) between the 2026-08-25 and 2026-11-24 health checks. [usage.protected_users] Monthly message volume grew with it, from 14,767,712 to 17,193,541 messages scanned in 30 days (about 16%). [usage.messages_scanned_30d] Quarantined messages rose from 268,772 to 338,653 (about 26%), and user-reported messages rose from 1,242 to 1,609 (about 30%). [usage.quarantined_30d, usage.user_reported_30d] DLP incidents rose from 93 to 130 in 30 days (about 40%), while DLP is still unlicensed and running in discovery mode. [dlp.dlp_incidents_30d, dlp.licensed, dlp.mode] DKIM pass rate improved from 89.2% to 91.7%, while SPF pass rate stayed at 89.3% and the DMARC policy remains reject across 12 domains. [email_auth.dkim_pass_rate, email_auth.spf_pass_rate, email_auth.dmarc_policy, email_auth.domains_total] The earlier check showed only 1 of 12 domains with DMARC, but the later export does not include this field, so current DMARC domain coverage needs to be confirmed. [email_auth.domains_with_dmarc] Awareness results did not change, with training completion at 83.1% and phish click rate at 10.1%. [awareness.training_completion_rate, awareness.phish_click_rate] Policy configuration was also unchanged at 31 inbound rules, 250 allow list entries and 192 block list entries. [policy.inbound_rules, policy.allow_list_entries, policy.block_list_entries]"
+}

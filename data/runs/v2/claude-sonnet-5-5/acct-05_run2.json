@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-05",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 2,
+  "timestamp": "2026-12-11T14:56:18.368Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:56:11.783Z",
+      "finished_at": "2026-12-11T14:56:18.368Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 6585,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "fc6588a41196e78e8d883b7285ac695c04bbb0075b7cb4b1dd56e368129ec03f",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.0099535,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 943,
+      "cache_read_input_tokens": 5115,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0099535
+    }
+  },
+  "duration_ms": 5928,
+  "duration_api_ms": 6695,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 911,
+    "cache_read_input_tokens": 2347,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "Quarantined messages in the last 30 days rose from 628,493 to 842,181. [usage.quarantined_30d]\n\nMessages scanned in the last 30 days rose from 19,219,982 to 19,969,561. [usage.messages_scanned_30d]\n\nThe number of inbound rules increased from 12 to 15. [policy.inbound_rules]\n\nDLP incidents in the last 30 days fell from 64 to 55. [dlp.dlp_incidents_30d]\n\nUser-reported messages in the last 30 days fell from 977 to 956. [usage.user_reported_30d]\n\nThe later check does not include the training completion rate. [awareness.training_completion_rate]\n\nConsultant note: Quarantines rose about 34% against roughly 4% more messages scanned, which is worth asking about alongside the three new inbound rules. DMARC policy is still \"none\" with only 2 of 22 domains covered, so a DMARC rollout is worth raising. The training completion rate is missing from the later export, and the phish click rate is unchanged at 14%."
+}

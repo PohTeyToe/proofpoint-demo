@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "account_id": "acct-07",
+  "model": "claude-opus-5-5",
+  "prompt_version": "v2",
+  "run": 3,
+  "timestamp": "2026-12-11T14:58:10.545Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:57:59.668Z",
+      "finished_at": "2026-12-11T14:58:10.545Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 10877,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-opus-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "510ac68b0f3bafc086fdc6dd450c1983850484acd33a1bf9e0ffe97b5ea015b7",
+  "model_reported": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "total_cost_usd": 0.026750700000000002,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 4,
+      "output_tokens": 22,
+      "cache_read_input_tokens": 2795,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0005075
+    },
+    "claude-opus-5-5": {
+      "input_tokens": 2,
+      "output_tokens": 1288,
+      "cache_read_input_tokens": 2376,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0262432
+    }
+  },
+  "duration_ms": 10246,
+  "duration_api_ms": 11054,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1288,
+    "cache_read_input_tokens": 2376,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "Protected users fell from 11,832 to 8,519 between the 18 August and 17 November checks. [usage.protected_users] Over the same 30-day windows, scanned messages dropped from 13,961,760 to 9,429,170, quarantined messages from 178,711 to 138,708, and user-reported messages from 805 to 541. [usage.messages_scanned_30d, usage.quarantined_30d, usage.user_reported_30d] The SPF pass rate declined from 96.2% to 92.8%. [email_auth.spf_pass_rate] Total domains rose from 3 to 5 while domains with DMARC stayed at 1, so DMARC now covers 1 of 5 domains instead of 1 of 3. [email_auth.domains_total, email_auth.domains_with_dmarc] Block list entries grew from 1,806 to 2,203. [policy.block_list_entries] The training completion rate improved from 65.1% to 69.8%. [awareness.training_completion_rate]\n\nConsultant note:\nProtected users dropped about 28%, so confirm whether this reflects headcount, licensing changes or a directory sync problem. Recommend adding DMARC to the two new domains, moving beyond a \"none\" policy, and checking whether those domains explain the SPF decline. The phish click rate stayed at 6.3% despite better training completion, which is worth discussing. The customer does not own Fraud, which in discovery mode shows lookalike domains up from 9 to 13 and 139 unauthorized senders in 30 days, a possible sales opening."
+}

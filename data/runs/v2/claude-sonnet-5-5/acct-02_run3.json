@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-02",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 3,
+  "timestamp": "2026-12-11T14:56:38.412Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:56:29.675Z",
+      "finished_at": "2026-12-11T14:56:38.412Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 8737,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "b385d6a0858e4ca93e1be13ed4069c026ac2be2e58fb4c31e97c241e612e67a3",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.013747700000000002,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 1324,
+      "cache_read_input_tokens": 4957,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.013747700000000002
+    }
+  },
+  "duration_ms": 8028,
+  "duration_api_ms": 8789,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1293,
+    "cache_read_input_tokens": 2260,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "Domains with DMARC rose from 16 to 19, which now covers all 19 domains in the account. [email_auth.domains_with_dmarc, email_auth.domains_total]\nLookalike domains flagged rose from 12 to 19. [fraud.lookalike_domains_flagged]\nUnauthorized senders detected over 30 days rose from 168 to 207. [fraud.unauthorized_senders_30d]\nProtected users rose from 9,524 to 11,143, and messages scanned over 30 days rose from 9,533,524 to 12,046,474. [usage.protected_users, usage.messages_scanned_30d]\nMessages quarantined over 30 days rose from 270,752 to 304,106, and user-reported messages rose from 686 to 769. [usage.quarantined_30d, usage.user_reported_30d]\nThe later check does not include the DKIM pass rate. [email_auth.dkim_pass_rate]\n\nConsultant note:\nThe DKIM pass rate is missing from the later export, so confirm whether it was dropped or not collected before you discuss authentication. DMARC coverage is now complete but the policy is still quarantine, so raising a move to reject is worth a conversation. The growth in lookalike domains and unauthorized senders is a good opening to review how the customer is handling those threats."
+}

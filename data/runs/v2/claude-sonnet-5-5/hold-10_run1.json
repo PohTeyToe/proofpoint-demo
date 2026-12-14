@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "hold-10",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 1,
+  "timestamp": "2026-12-11T15:00:19.323Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T15:00:12.681Z",
+      "finished_at": "2026-12-11T15:00:19.323Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 6642,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "a24fbb611c67b4c6acac1b2da16f0fe9714d0768eebda23e5f91f60207162347",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.021142,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 813,
+      "cache_read_input_tokens": 1140,
+      "cache_creation_input_tokens": 3802,
+      "costUSD": 0.021142
+    }
+  },
+  "duration_ms": 5689,
+  "duration_api_ms": 6459,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 785,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 2254
+  },
+  "stop_reason": "end_turn",
+  "output": "The DKIM pass rate fell from 88.3% to 82.4% between the 11 August 2026 and 10 November 2026 checks. [email_auth.dkim_pass_rate]\n\nDLP rules increased from 5 to 9. [dlp.dlp_rules]\n\nDLP incidents over 30 days fell from 80 to 74. [dlp.dlp_incidents_30d]\n\nInbound rules rose from 48 to 56. [policy.inbound_rules]\n\nMessages scanned over 30 days grew from 612,612 to 640,792, and quarantined messages rose from 14,519 to 14,896. [usage.messages_scanned_30d, usage.quarantined_30d]\n\nUser-reported messages over 30 days decreased from 54 to 50. [usage.user_reported_30d]\n\nConsultant note:\nDKIM pass rate dropped almost 6 points and only 7 of 17 domains have DMARC, so both are worth raising with the customer. DLP rules nearly doubled while incidents slightly decreased, which may be worth asking about. Quarantines rose while user reports fell, which is also worth a look."
+}

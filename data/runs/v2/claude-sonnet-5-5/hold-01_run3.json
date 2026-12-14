@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "hold-01",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 3,
+  "timestamp": "2026-12-11T15:00:40.438Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T15:00:33.087Z",
+      "finished_at": "2026-12-11T15:00:40.438Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 7351,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "4caa0523ae35720c34709e7398060b523ce0bad2bc23db047d192fc44b84b2be",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.0107486,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 1022,
+      "cache_read_input_tokens": 5166,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0107486
+    }
+  },
+  "duration_ms": 6676,
+  "duration_api_ms": 7892,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 994,
+    "cache_read_input_tokens": 2376,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "Pemberton Vale's SPF pass rate rose from 97% to 99.7% between the 4 August and 3 November 2026 health checks. [email_auth.spf_pass_rate]\nBlock list entries increased from 645 to 735. [policy.block_list_entries]\nMessages scanned over the last 30 days grew from 18,738,789 to 19,788,161. [usage.messages_scanned_30d]\nMessages quarantined over the last 30 days fell from 657,731 to 611,032. [usage.quarantined_30d]\nUser-reported messages over the last 30 days fell from 814 to 763. [usage.user_reported_30d]\n\nConsultant note:\nDMARC policy is still \"none\" with only 7 of 21 domains covered, and DKIM is flat at 85.2%, so moving to enforcement is worth raising. The unlicensed fraud product, in discovery mode, shows lookalike domains flagged rising from 15 to 18 and unauthorized senders falling from 58 to 44, which could start a sales conversation. Quarantine volume fell while scan volume rose, which may be worth checking."
+}

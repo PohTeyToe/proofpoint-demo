@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "hold-04",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 2,
+  "timestamp": "2026-12-11T15:00:28.367Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T15:00:20.133Z",
+      "finished_at": "2026-12-11T15:00:28.367Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 8234,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "cfd3d252af45e2b8a91ff9562ffb0395a105482845942404b6427b4904f73f16",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.011571,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 1105,
+      "cache_read_input_tokens": 5090,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.011571
+    }
+  },
+  "duration_ms": 7401,
+  "duration_api_ms": 8144,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1081,
+    "cache_read_input_tokens": 2335,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "Protected users rose from 17,252 to 21,738. [usage.protected_users]\n\nMessages scanned over 30 days rose from 14,767,712 to 17,193,541, and quarantined messages over 30 days rose from 268,772 to 338,653. [usage.messages_scanned_30d, usage.quarantined_30d]\n\nUser-reported messages over 30 days rose from 1,242 to 1,609. [usage.user_reported_30d]\n\nDKIM pass rate rose from 89.2% to 91.7%. [email_auth.dkim_pass_rate]\n\nThe later check does not include the number of domains with DMARC, so no later value can be given for it. [email_auth.domains_with_dmarc]\n\nConsultant note:\nDomains with DMARC was 1 of 12 in August, which is very low next to a \"reject\" policy, and the field is missing from the November export, so confirm current DMARC coverage. Training completion, phish click rate, SPF pass rate and all policy counts are identical across the two checks, so check whether those exports are stale. DLP is not licensed, but discovery-mode incidents rose from 93 to 130 over 30 days, which could start a sales conversation."
+}

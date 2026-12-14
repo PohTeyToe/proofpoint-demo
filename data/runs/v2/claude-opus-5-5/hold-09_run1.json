@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "account_id": "hold-09",
+  "model": "claude-opus-5-5",
+  "prompt_version": "v2",
+  "run": 1,
+  "timestamp": "2026-12-11T15:01:18.188Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T15:01:05.859Z",
+      "finished_at": "2026-12-11T15:01:18.188Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 12329,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-opus-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "edb72193e171a09a730af3581e1ec04da795b788699e5eb12600cfba5a0f0294",
+  "model_reported": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "total_cost_usd": 0.0471101,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 4,
+      "output_tokens": 30,
+      "cache_read_input_tokens": 2701,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0005781
+    },
+    "claude-opus-5-5": {
+      "input_tokens": 2,
+      "output_tokens": 1421,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2263,
+      "costUSD": 0.046532000000000004
+    }
+  },
+  "duration_ms": 11588,
+  "duration_api_ms": 12529,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1421,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 2263
+  },
+  "stop_reason": "end_turn",
+  "output": "The DMARC policy changed from none to quarantine between the 2026-08-04 and 2026-11-03 checks. [email_auth.dmarc_policy] At both checks, 1 of the 4 domains had DMARC. [email_auth.domains_with_dmarc, email_auth.domains_total] The phishing simulation click rate fell from 15% to 11.5%. [awareness.phish_click_rate] Protected users grew from 17,517 to 21,896. [usage.protected_users] Messages scanned in the last 30 days rose from 20,302,203 to 26,925,489, and quarantined messages rose from 444,618 to 576,330. [usage.messages_scanned_30d, usage.quarantined_30d] User-reported messages in the last 30 days rose from 1,401 to 1,879. [usage.user_reported_30d]\n\nConsultant note:\nRecommend publishing DMARC on the 3 remaining domains so the quarantine policy covers them, and raise DKIM, which is still at 82.1%. SPF/DKIM pass rates and all policy counts are identical to the decimal across three months despite 25% user growth, so confirm the export isn't stale. No unlicensed products appear for this account."
+}

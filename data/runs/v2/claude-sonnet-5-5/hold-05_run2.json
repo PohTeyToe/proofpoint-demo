@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "hold-05",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 2,
+  "timestamp": "2026-12-11T15:00:29.370Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T15:00:21.510Z",
+      "finished_at": "2026-12-11T15:00:29.370Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 7860,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "b7986a6ad19539ea439ab4f9e0ae744f6201eb9f0c3949a661770652fd4bba5d",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.0104728,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 995,
+      "cache_read_input_tokens": 5108,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0104728
+    }
+  },
+  "duration_ms": 7190,
+  "duration_api_ms": 8074,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 970,
+    "cache_read_input_tokens": 2345,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "Retention policies in the archive fell from 3 to 1, while archive storage stayed at 6,044 GB. [archive.retention_policies]\n\nLookalike domains flagged rose from 13 to 17. [fraud.lookalike_domains_flagged]\n\nUnauthorized senders over 30 days rose from 246 to 258. [fraud.unauthorized_senders_30d]\n\nMessages scanned over 30 days fell from 15,381,504 to 14,550,903, a decrease of about 5.4%. [usage.messages_scanned_30d]\n\nQuarantined messages over 30 days fell from 459,907 to 441,511, a decrease of about 4.0%. [usage.quarantined_30d]\n\nUser-reported messages over 30 days fell from 1,122 to 1,061. [usage.user_reported_30d]\n\nConsultant note:\nRetention policies dropped from 3 to 1 with no change in archive storage, so confirm whether the removal of two policies was intentional. DMARC policy is still \"none\" and 2 of 25 domains have no DMARC, so it is worth raising a move toward an enforcing policy. Lookalike domains and unauthorized senders both rose, which could be a useful point for discussion."
+}

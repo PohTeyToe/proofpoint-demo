@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "account_id": "acct-09",
+  "model": "claude-opus-5-5",
+  "prompt_version": "v2",
+  "run": 3,
+  "timestamp": "2026-12-11T14:58:16.543Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:58:05.518Z",
+      "finished_at": "2026-12-11T14:58:16.543Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 11025,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-opus-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "70b01543534cb48dc099d1965722849daa4ad512de398b27dcfd23ba5823e671",
+  "model_reported": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "total_cost_usd": 0.02598,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 4,
+      "output_tokens": 29,
+      "cache_read_input_tokens": 2674,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0005654
+    },
+    "claude-opus-5-5": {
+      "input_tokens": 2,
+      "output_tokens": 1248,
+      "cache_read_input_tokens": 2233,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0254146
+    }
+  },
+  "duration_ms": 10464,
+  "duration_api_ms": 11392,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1248,
+    "cache_read_input_tokens": 2233,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "DKIM pass rate rose from 92.4% to 98.1%. [email_auth.dkim_pass_rate] The number of DLP rules grew from 36 to 47, and DLP incidents over the last 30 days fell from 51 to 49. [dlp.dlp_rules, dlp.dlp_incidents_30d] Allow list entries were reduced from 34 to 25. [policy.allow_list_entries] Messages scanned over the last 30 days rose from 17,303,091 to 20,417,647. [usage.messages_scanned_30d] Messages quarantined over the last 30 days rose from 209,367 to 219,835. [usage.quarantined_30d] User-reported messages over the last 30 days fell from 1,246 to 1,215. [usage.user_reported_30d] The later check does not include the SPF pass rate. [email_auth.spf_pass_rate]\n\nConsultant note:\nDMARC is still at \"none\" and covers only 7 of 14 domains in both checks, so recommend moving toward enforcement and full domain coverage. The SPF pass rate is missing from the later export; confirm whether this is an export issue before the review. Security awareness training appears in the exports but this customer does not own it, which could open a sales conversation."
+}

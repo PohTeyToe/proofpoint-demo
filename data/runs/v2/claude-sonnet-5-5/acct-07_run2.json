@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-07",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 2,
+  "timestamp": "2026-12-11T14:56:24.578Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:56:16.457Z",
+      "finished_at": "2026-12-11T14:56:24.578Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 8121,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "510ac68b0f3bafc086fdc6dd450c1983850484acd33a1bf9e0ffe97b5ea015b7",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.013389499999999999,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 1286,
+      "cache_read_input_tokens": 5175,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.013389499999999999
+    }
+  },
+  "duration_ms": 7282,
+  "duration_api_ms": 8030,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1264,
+    "cache_read_input_tokens": 2380,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "Protected users fell from 11,832 to 8,519. [usage.protected_users]\n\nMessages scanned over 30 days dropped from 13,961,760 to 9,429,170, quarantined messages fell from 178,711 to 138,708, and user-reported messages fell from 805 to 541. [usage.messages_scanned_30d, usage.quarantined_30d, usage.user_reported_30d]\n\nSPF pass rate fell from 96.2% to 92.8%. [email_auth.spf_pass_rate]\n\nTotal domains rose from 3 to 5, while domains with DMARC stayed at 1, so DMARC now covers 1 of 5 domains rather than 1 of 3. [email_auth.domains_total, email_auth.domains_with_dmarc]\n\nBlock list entries rose from 1,806 to 2,203. [policy.block_list_entries]\n\nTraining completion rate rose from 65.1% to 69.8%. [awareness.training_completion_rate]\n\nConsultant note:\nRaise moving DMARC from \"none\" to enforcement and extending it to the four domains without it, given the SPF decline. The Fraud product is unlicensed but in discovery mode shows lookalike domains flagged rising from 9 to 13 (unauthorized senders 157 to 139), which could start a sales conversation. Protected users dropped about 28% alongside scan volume, so confirm whether that reflects a real change in licensed users or a data issue."
+}

@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "hold-07",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 2,
+  "timestamp": "2026-12-11T15:00:33.086Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T15:00:25.709Z",
+      "finished_at": "2026-12-11T15:00:33.086Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 7377,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "fa1f2c7d7c093b0de615961ab62e7a21e1bbd0c0dbda6ad3647d7e0928f955ef",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.011045200000000002,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 1054,
+      "cache_read_input_tokens": 4932,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.011045200000000002
+    }
+  },
+  "duration_ms": 6787,
+  "duration_api_ms": 7461,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1026,
+    "cache_read_input_tokens": 2249,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "SPF pass rate rose from 88.9% to 91.8%. [email_auth.spf_pass_rate]\n\nBlock list entries grew from 1,779 to 2,224. [policy.block_list_entries]\n\nMessages scanned over 30 days rose from 14,089,413 to 14,934,778. [usage.messages_scanned_30d]\n\nMessages quarantined over 30 days rose from 302,922 to 317,462, while user-reported messages fell from 567 to 535. [usage.quarantined_30d, usage.user_reported_30d]\n\nThe later check does not include archive storage in gigabytes. [archive.archive_storage_gb]\n\nConsultant note:\nDMARC is still at \"none\" and only 18 of 25 domains have DMARC, so consider raising a move toward enforcement and covering the remaining 7 domains. The later check reports archive storage as archive_storage_tb (7.12) instead of archive_storage_gb (6,530 earlier), which looks like a unit change in the export, so confirm the comparison before discussing archive growth."
+}

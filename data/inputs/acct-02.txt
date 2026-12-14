@@ -1,0 +1,88 @@
+--- Document 1 of 3: health-checks/acct-02/2026-08-11_health_check.json ---
+{
+  "account_id": "acct-02",
+  "account_name": "Tidewater Mutual Credit Union",
+  "check_date": "2026-08-11",
+  "email_auth": {
+    "dmarc_policy": "quarantine",
+    "spf_pass_rate": 95.7,
+    "dkim_pass_rate": 92.3,
+    "domains_total": 19,
+    "domains_with_dmarc": 16
+  },
+  "policy": {
+    "inbound_rules": 39,
+    "allow_list_entries": 11,
+    "block_list_entries": 299
+  },
+  "usage": {
+    "protected_users": 9524,
+    "messages_scanned_30d": 9533524,
+    "quarantined_30d": 270752,
+    "user_reported_30d": 686
+  },
+  "fraud": {
+    "licensed": true,
+    "lookalike_domains_flagged": 12,
+    "unauthorized_senders_30d": 168
+  }
+}
+
+--- Document 2 of 3: health-checks/acct-12/2026-11-24_health_check.json ---
+{
+  "account_id": "acct-12",
+  "account_name": "Fernhill Dental Partners",
+  "check_date": "2026-11-24",
+  "email_auth": {
+    "dmarc_policy": "reject",
+    "spf_pass_rate": 97,
+    "dkim_pass_rate": 92.6,
+    "domains_total": 12,
+    "domains_with_dmarc": 9
+  },
+  "policy": {
+    "inbound_rules": 27,
+    "allow_list_entries": 201,
+    "block_list_entries": 232
+  },
+  "usage": {
+    "protected_users": 924,
+    "messages_scanned_30d": 768831,
+    "quarantined_30d": 9719,
+    "user_reported_30d": 30
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 54.7,
+    "phish_click_rate": 3.8
+  }
+}
+
+--- Document 3 of 3: health-checks/acct-02/2026-11-10_health_check.json ---
+{
+  "account_id": "acct-02",
+  "account_name": "Tidewater Mutual Credit Union",
+  "check_date": "2026-11-10",
+  "email_auth": {
+    "dmarc_policy": "quarantine",
+    "spf_pass_rate": 95.7,
+    "domains_total": 19,
+    "domains_with_dmarc": 19
+  },
+  "policy": {
+    "inbound_rules": 39,
+    "allow_list_entries": 11,
+    "block_list_entries": 299
+  },
+  "usage": {
+    "protected_users": 11143,
+    "messages_scanned_30d": 12046474,
+    "quarantined_30d": 304106,
+    "user_reported_30d": 769
+  },
+  "fraud": {
+    "licensed": true,
+    "lookalike_domains_flagged": 19,
+    "unauthorized_senders_30d": 207
+  }
+}

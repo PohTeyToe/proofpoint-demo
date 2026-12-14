@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-03",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v1",
+  "run": 1,
+  "timestamp": "2026-12-11T14:52:11.667Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:52:07.493Z",
+      "finished_at": "2026-12-11T14:52:11.667Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 4174,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "1a8fb1f19fc2f35b465a03aab5356d4d380b380333ebac5c984b46e3efa2d6cc",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.016485,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 536,
+      "cache_read_input_tokens": 1140,
+      "cache_creation_input_tokens": 3220,
+      "costUSD": 0.016485
+    }
+  },
+  "duration_ms": 3203,
+  "duration_api_ms": 3964,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 513,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1966
+  },
+  "stop_reason": "end_turn",
+  "output": "The allow list grew from 261 to 587 entries between the 2026-08-18 and 2026-11-17 checks, an increase of 326 entries, while block list entries stayed at 1,733 and inbound rules at 49. [policy.allow_list_entries, policy.block_list_entries, policy.inbound_rules]\n\nThe phish click rate improved from 9.6% to 6.5%, even though training completion was unchanged at 73.9%. [awareness.phish_click_rate, awareness.training_completion_rate]\n\nUser-reported messages rose from 386 to 448 over 30 days. [usage.user_reported_30d]\n\nQuarantined messages rose from 303,060 to 320,637 as messages scanned rose from 13,409,728 to 13,825,430, with protected users unchanged at 17,552. [usage.quarantined_30d, usage.messages_scanned_30d, usage.protected_users]\n\nDLP incidents in the 30-day window fell from 163 to 126, though DLP remains unlicensed and in discovery mode. [dlp.dlp_incidents_30d, dlp.licensed, dlp.mode]\n\nEmail authentication was unchanged, with DMARC policy at quarantine, SPF pass rate at 96.5%, DKIM pass rate at 83.6%, and only 1 of 10 domains covered by DMARC. [email_auth.dmarc_policy, email_auth.spf_pass_rate, email_auth.dkim_pass_rate, email_auth.domains_with_dmarc, email_auth.domains_total]"
+}

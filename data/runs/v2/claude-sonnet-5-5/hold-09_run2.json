@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "hold-09",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 2,
+  "timestamp": "2026-12-11T15:00:34.802Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T15:00:28.453Z",
+      "finished_at": "2026-12-11T15:00:34.802Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 6349,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "edb72193e171a09a730af3581e1ec04da795b788699e5eb12600cfba5a0f0294",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.0094488,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 894,
+      "cache_read_input_tokens": 4968,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0094488
+    }
+  },
+  "duration_ms": 5523,
+  "duration_api_ms": 6822,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 864,
+    "cache_read_input_tokens": 2267,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "The DMARC policy moved from none to quarantine. [email_auth.dmarc_policy]\nThe phishing simulation click rate fell from 15% to 11.5%. [awareness.phish_click_rate]\nProtected users grew from 17,517 to 21,896. [usage.protected_users]\nMessages scanned over 30 days rose from 20,302,203 to 26,925,489. [usage.messages_scanned_30d]\nMessages quarantined over 30 days rose from 444,618 to 576,330. [usage.quarantined_30d]\nUser-reported messages over 30 days rose from 1,401 to 1,879. [usage.user_reported_30d]\n\nConsultant note:\nOnly 1 of 4 domains has DMARC, so it is worth raising whether the quarantine policy covers the other three. DKIM pass rate is 82.1%, which is low and also worth discussing. The click rate fell while training completion stayed at 85.7%, so the drop is not explained by a change in completion."
+}

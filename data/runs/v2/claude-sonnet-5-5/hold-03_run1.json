@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "hold-03",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 1,
+  "timestamp": "2026-12-11T15:00:04.761Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:59:58.415Z",
+      "finished_at": "2026-12-11T15:00:04.761Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 6346,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "88428ef6f72ca7b2794f5f9fc469fb5520a0203eb4953a184753c63b339f7ae7",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.0216895,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 797,
+      "cache_read_input_tokens": 1140,
+      "cache_creation_input_tokens": 4016,
+      "costUSD": 0.0216895
+    }
+  },
+  "duration_ms": 5640,
+  "duration_api_ms": 6386,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 768,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 2369
+  },
+  "stop_reason": "end_turn",
+  "output": "Phishing simulation click rate fell from 15.5% to 11.9%. [awareness.phish_click_rate]\n\nUnauthorized senders over 30 days dropped from 140 to 127. [fraud.unauthorized_senders_30d]\n\nMessages scanned over 30 days rose from 17,149,860 to 17,904,454, while the number of protected users stayed at 14,658. [usage.messages_scanned_30d] [usage.protected_users]\n\nQuarantined messages over 30 days increased from 192,078 to 204,179. [usage.quarantined_30d]\n\nUser-reported messages over 30 days rose from 1,055 to 1,119. [usage.user_reported_30d]\n\nTraining completion stayed at 54%. [awareness.training_completion_rate]\n\nConsultant note:\nDMARC policy is still \"none\" and only 7 of 26 domains have DMARC, with SPF, DKIM and the policy counts unchanged, so moving toward enforcement is worth raising. Training completion is flat at about 54% even though click rate improved, which is a good topic for the review. Neither check shows an unlicensed product, so there is no upsell data in these exports."
+}

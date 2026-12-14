@@ -1,0 +1,79 @@
+--- Document 1 of 3: health-checks/acct-11/2026-08-18_health_check.json ---
+{
+  "account_id": "acct-11",
+  "account_name": "Quarry Lane Manufacturing",
+  "check_date": "2026-08-18",
+  "email_auth": {
+    "dmarc_policy": "reject",
+    "spf_pass_rate": 92.3,
+    "dkim_pass_rate": 86.6,
+    "domains_total": 16,
+    "domains_with_dmarc": 13
+  },
+  "policy": {
+    "inbound_rules": 46,
+    "allow_list_entries": 11,
+    "block_list_entries": 1755
+  },
+  "usage": {
+    "protected_users": 3186,
+    "messages_scanned_30d": 2775006,
+    "quarantined_30d": 91853,
+    "user_reported_30d": 217
+  }
+}
+
+--- Document 2 of 3: health-checks/acct-12/2026-11-24_health_check.json ---
+{
+  "account_id": "acct-12",
+  "account_name": "Fernhill Dental Partners",
+  "check_date": "2026-11-24",
+  "email_auth": {
+    "dmarc_policy": "reject",
+    "spf_pass_rate": 97,
+    "dkim_pass_rate": 92.6,
+    "domains_total": 12,
+    "domains_with_dmarc": 9
+  },
+  "policy": {
+    "inbound_rules": 27,
+    "allow_list_entries": 201,
+    "block_list_entries": 232
+  },
+  "usage": {
+    "protected_users": 924,
+    "messages_scanned_30d": 768831,
+    "quarantined_30d": 9719,
+    "user_reported_30d": 30
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 54.7,
+    "phish_click_rate": 3.8
+  }
+}
+
+--- Document 3 of 3: health-checks/acct-11/2026-11-17_health_check.json ---
+{
+  "account_id": "acct-11",
+  "account_name": "Quarry Lane Manufacturing",
+  "check_date": "2026-11-17",
+  "email_auth": {
+    "dmarc_policy": "reject",
+    "spf_pass_rate": 98.1,
+    "dkim_pass_rate": 86.58,
+    "domains_total": 16,
+    "domains_with_dmarc": 13
+  },
+  "policy": {
+    "inbound_rules": 46,
+    "allow_list_entries": 11,
+    "block_list_entries": 2036
+  },
+  "usage": {
+    "protected_users": 3186,
+    "messages_scanned_30d": 2716731,
+    "quarantined_30d": 97180,
+    "user_reported_30d": 265
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "hold-03",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v1",
+  "run": 2,
+  "timestamp": "2026-12-11T14:58:35.629Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:58:31.174Z",
+      "finished_at": "2026-12-11T14:58:35.629Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 4455,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "d5edc6d92bd0286cecbfda82742de97d9269b9f89543287994fdbcd41c20cad5",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.0062014999999999995,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 575,
+      "cache_read_input_tokens": 4395,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0062014999999999995
+    }
+  },
+  "duration_ms": 3661,
+  "duration_api_ms": 4707,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 546,
+    "cache_read_input_tokens": 1984,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "Phish click rate fell from 15.5% to 11.9% between the August and November health checks, the clearest improvement for Wrenfield Credit Partners. [awareness.phish_click_rate]\n\nUnauthorized sender activity also eased, with unauthorized senders over 30 days dropping from 140 to 127. [fraud.unauthorized_senders_30d]\n\nEmail volume grew, with messages scanned over 30 days rising from 17,149,860 to 17,904,454 and quarantined messages rising from 192,078 to 204,179. [usage.messages_scanned_30d, usage.quarantined_30d]\n\nUser-reported messages increased from 1,055 to 1,119 over the same period. [usage.user_reported_30d]\n\nTraining completion was essentially flat at about 54%, moving from 54 to 53.98. [awareness.training_completion_rate]\n\nEmail authentication did not change: DMARC policy remains \"none\", SPF pass rate is 94.3%, DKIM pass rate is 83.3%, and only 7 of 26 domains have DMARC. [email_auth.dmarc_policy, email_auth.spf_pass_rate, email_auth.dkim_pass_rate, email_auth.domains_total, email_auth.domains_with_dmarc]\n\nPolicy configuration and protected user count were also unchanged, at 51 inbound rules, 176 allow list entries, 571 block list entries and 14,658 protected users, as were the 4 flagged lookalike domains. [policy.inbound_rules, policy.allow_list_entries, policy.block_list_entries, usage.protected_users, fraud.lookalike_domains_flagged]"
+}

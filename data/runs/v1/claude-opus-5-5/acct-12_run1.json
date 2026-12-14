@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "account_id": "acct-12",
+  "model": "claude-opus-5-5",
+  "prompt_version": "v1",
+  "run": 1,
+  "timestamp": "2026-12-11T14:53:14.196Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:53:06.880Z",
+      "finished_at": "2026-12-11T14:53:14.196Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 7316,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-opus-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "1ab1939cecf978d4b22bbde3ddc9cbe2b48e83efd9a5b7f3eed10db185c1b27d",
+  "model_reported": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "total_cost_usd": 0.0278238,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 4,
+      "output_tokens": 27,
+      "cache_read_input_tokens": 2018,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.00047979999999999995
+    },
+    "claude-opus-5-5": {
+      "input_tokens": 2,
+      "output_tokens": 758,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 1522,
+      "costUSD": 0.027344
+    }
+  },
+  "duration_ms": 6390,
+  "duration_api_ms": 7494,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 758,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1522
+  },
+  "stop_reason": "end_turn",
+  "output": "Between the August 25 and November 24, 2026 health checks, Fernhill Dental Partners moved its DMARC policy from quarantine to reject, the strongest enforcement level. [email_auth.dmarc_policy] Protected users grew from 757 to 924, an increase of 167 users (about 22%). [usage.protected_users] Monthly scanned message volume rose from 603,329 to 768,831, up about 27%. [usage.messages_scanned_30d] Quarantined messages increased from 8,507 to 9,719 over 30 days, and user-reported messages rose from 25 to 30. [usage.quarantined_30d, usage.user_reported_30d] Security awareness training completion fell from 59.8% to 54.7%, while the phishing click rate held at 3.8%. [awareness.training_completion_rate, awareness.phish_click_rate] SPF and DKIM pass rates stayed at 97% and 92.6%, and DMARC coverage remained at 9 of 12 domains. [email_auth.spf_pass_rate, email_auth.dkim_pass_rate, email_auth.domains_with_dmarc, email_auth.domains_total] Policy configuration did not change: 27 inbound rules, 201 allow list entries and 232 block list entries. [policy.inbound_rules, policy.allow_list_entries, policy.block_list_entries]"
+}

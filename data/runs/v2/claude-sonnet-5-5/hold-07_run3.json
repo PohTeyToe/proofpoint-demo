@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "hold-07",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 3,
+  "timestamp": "2026-12-11T15:00:50.515Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T15:00:42.787Z",
+      "finished_at": "2026-12-11T15:00:50.515Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 7728,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "fa1f2c7d7c093b0de615961ab62e7a21e1bbd0c0dbda6ad3647d7e0928f955ef",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.0101452,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 964,
+      "cache_read_input_tokens": 4932,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0101452
+    }
+  },
+  "duration_ms": 6975,
+  "duration_api_ms": 7930,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 936,
+    "cache_read_input_tokens": 2249,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "SPF pass rate rose from 88.9% to 91.8%. [email_auth.spf_pass_rate]\n\nBlock list entries grew from 1,779 to 2,224. [policy.block_list_entries]\n\nMessages scanned over 30 days increased from 14,089,413 to 14,934,778, while the number of protected users stayed at 10,491. [usage.messages_scanned_30d, usage.protected_users]\n\nMessages quarantined over 30 days rose from 302,922 to 317,462. [usage.quarantined_30d]\n\nUser-reported messages over 30 days fell from 567 to 535. [usage.user_reported_30d]\n\nThe later check does not include the archive storage figure in gigabytes that the earlier check reported. [archive.archive_storage_gb]\n\nConsultant note: DMARC policy is still \"none\" with only 18 of 25 domains covered, so moving toward quarantine/reject and closing the domain gap is worth raising. The archive storage field changed from archive_storage_gb (6530) to archive_storage_tb (7.12), so the unit or field was changed between checks; if the figures are comparable, storage grew roughly 9%, but confirm before presenting it."
+}

@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "account_id": "acct-06",
+  "model": "claude-opus-5-5",
+  "prompt_version": "v2",
+  "run": 1,
+  "timestamp": "2026-12-11T14:57:09.856Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:57:01.627Z",
+      "finished_at": "2026-12-11T14:57:09.856Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 8229,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-opus-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "b64772e8874039e62696478d4311c0514b1cc4a89fbaced2771874b0d815aef5",
+  "model_reported": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "total_cost_usd": 0.0360206,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 4,
+      "output_tokens": 28,
+      "cache_read_input_tokens": 2766,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0005646
+    },
+    "claude-opus-5-5": {
+      "input_tokens": 2,
+      "output_tokens": 836,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2341,
+      "costUSD": 0.035456
+    }
+  },
+  "duration_ms": 7582,
+  "duration_api_ms": 8476,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 836,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 2341
+  },
+  "stop_reason": "end_turn",
+  "output": "The DMARC policy changed from reject to quarantine between the 2026-08-11 and 2026-11-10 checks. [email_auth.dmarc_policy] Unauthorized senders detected over 30 days rose from 281 to 329. [fraud.unauthorized_senders_30d] Archive retention policies increased from 7 to 13. [archive.retention_policies] Messages scanned over 30 days grew from 2,600,096 to 2,652,098. [usage.messages_scanned_30d] Messages quarantined over 30 days rose from 60,582 to 62,702. [usage.quarantined_30d] The later check does not include user-reported messages over 30 days. [usage.user_reported_30d]\n\nConsultant note:\nConfirm with the customer whether the DMARC downgrade from reject to quarantine was intentional, and recommend extending DMARC coverage, since only 7 of 15 domains have it. The rise in unauthorized senders is worth discussing alongside fraud protection tuning. The later export is missing usage.user_reported_30d, so check whether the export is complete. The customer does not own the awareness training product, which could be a sales opening."
+}

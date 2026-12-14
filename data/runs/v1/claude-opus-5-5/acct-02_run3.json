@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "account_id": "acct-02",
+  "model": "claude-opus-5-5",
+  "prompt_version": "v1",
+  "run": 3,
+  "timestamp": "2026-12-11T14:53:45.997Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:53:37.898Z",
+      "finished_at": "2026-12-11T14:53:45.997Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 8099,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-opus-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "e23097fbb3d4f15a4d6fa8988075fc6bc747cea7f0a4e6755624057d51af5867",
+  "model_reported": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "total_cost_usd": 0.018662300000000003,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 4,
+      "output_tokens": 30,
+      "cache_read_input_tokens": 2321,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0005401000000000001
+    },
+    "claude-opus-5-5": {
+      "input_tokens": 2,
+      "output_tokens": 887,
+      "cache_read_input_tokens": 1871,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0181222
+    }
+  },
+  "duration_ms": 7345,
+  "duration_api_ms": 8392,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 887,
+    "cache_read_input_tokens": 1871,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "DMARC coverage is now complete: all 19 of 19 domains have DMARC, up from 16, and the policy remains at quarantine. [email_auth.domains_with_dmarc, email_auth.domains_total, email_auth.dmarc_policy] Fraud activity increased, with lookalike domains flagged rising from 12 to 19 and unauthorized senders over 30 days rising from 168 to 207. [fraud.lookalike_domains_flagged, fraud.unauthorized_senders_30d] Protected users grew from 9,524 to 11,143, about 17.0%. [usage.protected_users] Messages scanned over 30 days rose from 9,533,524 to 12,046,474, about 26.4%. [usage.messages_scanned_30d] Quarantined messages over 30 days rose from 270,752 to 304,106 and user-reported messages rose from 686 to 769, both about 12%. [usage.quarantined_30d, usage.user_reported_30d, usage.messages_scanned_30d] The DKIM pass rate was 92.3% in August but is missing from the November export, so it should be confirmed before the review. [email_auth.dkim_pass_rate] SPF pass rate held at 95.7%, and policy configuration did not change: 39 inbound rules, 11 allow-list entries and 299 block-list entries. [email_auth.spf_pass_rate, policy.inbound_rules, policy.allow_list_entries, policy.block_list_entries]"
+}

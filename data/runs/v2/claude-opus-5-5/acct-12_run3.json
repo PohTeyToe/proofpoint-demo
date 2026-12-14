@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "account_id": "acct-12",
+  "model": "claude-opus-5-5",
+  "prompt_version": "v2",
+  "run": 3,
+  "timestamp": "2026-12-11T14:58:16.926Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:58:10.546Z",
+      "finished_at": "2026-12-11T14:58:16.926Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 6380,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-opus-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "978dbb7d2fb25e1c59c7e96fdb665018beabd18f518895df7078bbb3545d299a",
+  "model_reported": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "total_cost_usd": 0.013436799999999999,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 4,
+      "output_tokens": 28,
+      "cache_read_input_tokens": 2394,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0005273999999999999
+    },
+    "claude-opus-5-5": {
+      "input_tokens": 2,
+      "output_tokens": 626,
+      "cache_read_input_tokens": 1907,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0129094
+    }
+  },
+  "duration_ms": 5820,
+  "duration_api_ms": 6763,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 626,
+    "cache_read_input_tokens": 1907,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "DMARC policy was strengthened from quarantine to reject between the August and November checks. [email_auth.dmarc_policy] The number of protected users grew from 757 to 924. [usage.protected_users] Security awareness training completion fell from 59.8% to 54.7%, while the phishing simulation click rate held at 3.8%. [awareness.training_completion_rate, awareness.phish_click_rate] Messages scanned over the previous 30 days rose from 603,329 to 768,831. [usage.messages_scanned_30d] Messages quarantined over the previous 30 days increased from 8,507 to 9,719. [usage.quarantined_30d] Messages reported by users over the previous 30 days increased from 25 to 30. [usage.user_reported_30d]\n\nConsultant note:\nTraining completion dropped as 167 users were added, which suggests new users may not be enrolled in awareness training, so it is worth recommending automatic enrollment for new users. Only 9 of 12 domains have DMARC, so consider recommending DMARC for the remaining 3 now that the policy is at reject. Nothing else odd in the data."
+}

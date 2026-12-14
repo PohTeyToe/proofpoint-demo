@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "hold-01",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 1,
+  "timestamp": "2026-12-11T15:00:05.245Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:59:58.393Z",
+      "finished_at": "2026-12-11T15:00:05.245Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 6851,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "4caa0523ae35720c34709e7398060b523ce0bad2bc23db047d192fc44b84b2be",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.024455,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 1070,
+      "cache_read_input_tokens": 1140,
+      "cache_creation_input_tokens": 4026,
+      "costUSD": 0.024455
+    }
+  },
+  "duration_ms": 6177,
+  "duration_api_ms": 6891,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1042,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 2376
+  },
+  "stop_reason": "end_turn",
+  "output": "Pemberton Vale Library System's SPF pass rate rose from 97% to 99.7%. [email_auth.spf_pass_rate]\n\nBlock list entries grew from 645 to 735. [policy.block_list_entries]\n\nMessages scanned over 30 days rose from 18,738,789 to 19,788,161. [usage.messages_scanned_30d]\n\nMessages quarantined over 30 days fell from 657,731 to 611,032. [usage.quarantined_30d]\n\nUser-reported messages over 30 days fell from 814 to 763. [usage.user_reported_30d]\n\nConsultant note:\nDMARC is still at \"none\" with only 7 of 21 domains covered, and DKIM is flat at 85.2%, so it is worth raising a move toward enforcement and wider DMARC coverage. The fraud product is not licensed but shows 18 lookalike domains flagged (up from 15) and 44 unauthorized senders in 30 days (down from 58), which could start a sales conversation. The SPF jump to 99.7% came with no change in domain counts, so it may be worth confirming what drove it."
+}

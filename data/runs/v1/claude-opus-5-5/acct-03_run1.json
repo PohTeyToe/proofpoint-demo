@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "account_id": "acct-03",
+  "model": "claude-opus-5-5",
+  "prompt_version": "v1",
+  "run": 1,
+  "timestamp": "2026-12-11T14:52:58.531Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:52:50.605Z",
+      "finished_at": "2026-12-11T14:52:58.531Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 7926,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-opus-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "1a8fb1f19fc2f35b465a03aab5356d4d380b380333ebac5c984b46e3efa2d6cc",
+  "model_reported": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "total_cost_usd": 0.0307514,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 4,
+      "output_tokens": 26,
+      "cache_read_input_tokens": 2394,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0005074
+    },
+    "claude-opus-5-5": {
+      "input_tokens": 2,
+      "output_tokens": 727,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 1962,
+      "costUSD": 0.030244
+    }
+  },
+  "duration_ms": 6852,
+  "duration_api_ms": 7950,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 727,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1962
+  },
+  "stop_reason": "end_turn",
+  "output": "Between the August 18 and November 17, 2026 health checks, allow-list entries more than doubled from 261 to 587, a 326-entry increase that should be reviewed to confirm each exception is still needed. [policy.allow_list_entries] The phishing simulation click rate improved from 9.6% to 6.5%, even though training completion held steady at 73.9%. [awareness.phish_click_rate, awareness.training_completion_rate] User-reported messages rose from 386 to 448 over the trailing 30 days, which suggests users are more actively reporting suspicious email. [usage.user_reported_30d] DLP incidents fell from 163 to 126, with DLP still unlicensed and running in discovery mode. [dlp.dlp_incidents_30d, dlp.licensed, dlp.mode] Mail volume grew modestly, with messages scanned rising from 13,409,728 to 13,825,430 and quarantined messages rising from 303,060 to 320,637. [usage.messages_scanned_30d, usage.quarantined_30d] Email authentication did not change, with DMARC still at a quarantine policy and published on only 1 of 10 domains, and DKIM pass rate still at 83.6%. [email_auth.dmarc_policy, email_auth.domains_with_dmarc, email_auth.domains_total, email_auth.dkim_pass_rate]"
+}

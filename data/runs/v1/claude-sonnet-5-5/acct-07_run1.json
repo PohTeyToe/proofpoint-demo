@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-07",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v1",
+  "run": 1,
+  "timestamp": "2026-12-11T14:52:16.488Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:52:11.710Z",
+      "finished_at": "2026-12-11T14:52:16.488Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 4778,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "58206a0f5845e8da1f01a4231b3b449c2d8786a08b2960c8adfa743c45c3ed8a",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.014663899999999999,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 643,
+      "cache_read_input_tokens": 2419,
+      "cache_creation_input_tokens": 1995,
+      "costUSD": 0.014663899999999999
+    }
+  },
+  "duration_ms": 3835,
+  "duration_api_ms": 4733,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 621,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1995
+  },
+  "stop_reason": "end_turn",
+  "output": "Between the 2026-08-18 and 2026-11-17 health checks, protected users fell from 11,832 to 8,519, a drop of about 28%, and 30-day messages scanned fell from 13,961,760 to 9,429,170. [usage.protected_users, usage.messages_scanned_30d]\n\nSPF pass rate declined from 96.2% to 92.8%, while the number of domains grew from 3 to 5 and only 1 domain still has DMARC, so DMARC coverage dropped from 1 of 3 domains to 1 of 5. [email_auth.spf_pass_rate, email_auth.domains_total, email_auth.domains_with_dmarc]\n\nThe DMARC policy remains at \"none\" and the DKIM pass rate is unchanged at 95.8%. [email_auth.dmarc_policy, email_auth.dkim_pass_rate]\n\nQuarantined messages in the last 30 days fell from 178,711 to 138,708 and user-reported messages fell from 805 to 541, in line with the lower scanned volume. [usage.quarantined_30d, usage.user_reported_30d]\n\nIn the fraud discovery view, lookalike domains flagged rose from 9 to 13 while unauthorized senders in the last 30 days eased from 157 to 139, and the fraud module is still unlicensed. [fraud.lookalike_domains_flagged, fraud.unauthorized_senders_30d, fraud.licensed]\n\nSecurity awareness training completion improved from 65.1% to 69.8%, but the phish click rate is flat at 6.3%. [awareness.training_completion_rate, awareness.phish_click_rate]\n\nThe block list grew from 1,806 to 2,203 entries, while inbound rules (45) and allow list entries (307) did not change. [policy.block_list_entries, policy.inbound_rules, policy.allow_list_entries]"
+}

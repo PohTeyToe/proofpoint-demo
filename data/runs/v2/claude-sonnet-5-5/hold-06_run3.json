@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "hold-06",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 3,
+  "timestamp": "2026-12-11T15:00:48.710Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T15:00:41.925Z",
+      "finished_at": "2026-12-11T15:00:48.710Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 6785,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "e24ed4c3b0adce923eccb5f3e2c0cd2d26bdcd9c034365f8a0f326dd66527b77",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.0102826,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 977,
+      "cache_read_input_tokens": 5006,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0102826
+    }
+  },
+  "duration_ms": 6104,
+  "duration_api_ms": 6990,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 949,
+    "cache_read_input_tokens": 2288,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "Allow list entries rose from 345 to 849. [policy.allow_list_entries]\n\nInbound rules rose from 15 to 20. [policy.inbound_rules]\n\nMessages scanned over 30 days fell from 4,499,488 to 4,337,506. [usage.messages_scanned_30d]\n\nMessages quarantined over 30 days fell from 46,795 to 43,239. [usage.quarantined_30d]\n\nUser-reported messages over 30 days fell from 166 to 157. [usage.user_reported_30d]\n\nConsultant note:\nThe allow list grew by about 500 entries, so it is worth reviewing for overly broad entries. DMARC is still at \"none\" and only 4 of 19 domains have DMARC, so moving toward enforcement is worth raising. The customer does not license the fraud product, but its numbers rose (lookalike domains flagged 14 to 17, unauthorized senders 120 to 130), which could start a sales conversation."
+}

@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-08",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v1",
+  "run": 3,
+  "timestamp": "2026-12-11T14:52:47.896Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:52:43.422Z",
+      "finished_at": "2026-12-11T14:52:47.896Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 4474,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "5225e5ef6dd144d4bc519693b081851da5dc72a6876f6fd1d650a1ae9034bee0",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.006173199999999999,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 572,
+      "cache_read_input_tokens": 4412,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.006173199999999999
+    }
+  },
+  "duration_ms": 3607,
+  "duration_api_ms": 4322,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 543,
+    "cache_read_input_tokens": 1992,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "The DMARC policy tightened from quarantine to reject between the 2026-08-25 and 2026-11-24 checks. [email_auth.dmarc_policy]\n\nThe number of domains with DMARC configured rose from 2 to 7 out of 15 total domains, though 8 domains still have no DMARC. [email_auth.domains_with_dmarc, email_auth.domains_total]\n\nLookalike domains flagged fell from 7 to 5, while unauthorized senders over 30 days rose slightly from 240 to 249. [fraud.lookalike_domains_flagged, fraud.unauthorized_senders_30d]\n\nMail volume grew, with messages scanned in 30 days rising from 11,005,440 to 11,324,598 and quarantined messages rising from 173,886 to 180,668. [usage.messages_scanned_30d, usage.quarantined_30d]\n\nUser-reported messages in 30 days increased from 788 to 846. [usage.user_reported_30d]\n\nPhish click rate was essentially flat (13.1% to 13.08%) and training completion stayed at 71.8%, so awareness results have not meaningfully improved. [awareness.phish_click_rate, awareness.training_completion_rate]\n\nSPF pass rate (97.8%) and DKIM pass rate (90.3%) were unchanged, as were protected users (14,330) and the policy counts for inbound rules, allow list entries and block list entries. [email_auth.spf_pass_rate, email_auth.dkim_pass_rate, usage.protected_users, policy.inbound_rules, policy.allow_list_entries, policy.block_list_entries]"
+}

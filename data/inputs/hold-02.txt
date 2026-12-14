@@ -1,0 +1,88 @@
+--- Document 1 of 3: health-checks/hold-02/2026-08-11_health_check.json ---
+{
+  "account_id": "hold-02",
+  "account_name": "Ashgrove Tool & Die",
+  "check_date": "2026-08-11",
+  "email_auth": {
+    "dmarc_policy": "none",
+    "spf_pass_rate": 96.1,
+    "dkim_pass_rate": 82.3,
+    "domains_total": 27,
+    "domains_with_dmarc": 17
+  },
+  "policy": {
+    "inbound_rules": 23,
+    "allow_list_entries": 320,
+    "block_list_entries": 630
+  },
+  "usage": {
+    "protected_users": 16304,
+    "messages_scanned_30d": 21733232,
+    "quarantined_30d": 756316,
+    "user_reported_30d": 1174
+  },
+  "dlp": {
+    "licensed": true,
+    "dlp_rules": 15,
+    "dlp_incidents_30d": 53
+  }
+}
+
+--- Document 2 of 3: health-checks/acct-12/2026-11-24_health_check.json ---
+{
+  "account_id": "acct-12",
+  "account_name": "Fernhill Dental Partners",
+  "check_date": "2026-11-24",
+  "email_auth": {
+    "dmarc_policy": "reject",
+    "spf_pass_rate": 97,
+    "dkim_pass_rate": 92.6,
+    "domains_total": 12,
+    "domains_with_dmarc": 9
+  },
+  "policy": {
+    "inbound_rules": 27,
+    "allow_list_entries": 201,
+    "block_list_entries": 232
+  },
+  "usage": {
+    "protected_users": 924,
+    "messages_scanned_30d": 768831,
+    "quarantined_30d": 9719,
+    "user_reported_30d": 30
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 54.7,
+    "phish_click_rate": 3.8
+  }
+}
+
+--- Document 3 of 3: health-checks/hold-02/2026-11-10_health_check.json ---
+{
+  "account_id": "hold-02",
+  "account_name": "Ashgrove Tool & Die",
+  "check_date": "2026-11-10",
+  "email_auth": {
+    "dmarc_policy": "quarantine",
+    "spf_pass_rate": 96.1,
+    "dkim_pass_rate": 82.3,
+    "domains_total": 27,
+    "domains_with_dmarc": 17
+  },
+  "policy": {
+    "inbound_rules": 23,
+    "block_list_entries": 630
+  },
+  "usage": {
+    "protected_users": 16304,
+    "messages_scanned_30d": 20342305,
+    "quarantined_30d": 795644,
+    "user_reported_30d": 1247
+  },
+  "dlp": {
+    "licensed": true,
+    "dlp_rules": 15,
+    "dlp_incidents_30d": 61
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "account_id": "acct-11",
+  "model": "claude-opus-5-5",
+  "prompt_version": "v2",
+  "run": 2,
+  "timestamp": "2026-12-11T14:57:52.013Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:57:40.059Z",
+      "finished_at": "2026-12-11T14:57:52.013Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 11954,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-opus-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "af51e3096517ad51a7f9414ad23bdd05fae4abf9e1434a2889636b28cc33dd35",
+  "model_reported": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "total_cost_usd": 0.0260692,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 4,
+      "output_tokens": 30,
+      "cache_read_input_tokens": 2614,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0005694000000000001
+    },
+    "claude-opus-5-5": {
+      "input_tokens": 2,
+      "output_tokens": 1253,
+      "cache_read_input_tokens": 2159,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0254998
+    }
+  },
+  "duration_ms": 11291,
+  "duration_api_ms": 12092,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1253,
+    "cache_read_input_tokens": 2159,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "Between the August 18 and November 17, 2026 health checks, the SPF pass rate rose from 92.3% to 98.1%. [email_auth.spf_pass_rate] Quarantined messages over the past 30 days increased from 91,853 to 97,180. [usage.quarantined_30d] This increase came while messages scanned over the past 30 days fell slightly, from 2,775,006 to 2,716,731. [usage.messages_scanned_30d, usage.quarantined_30d] Messages reported by users over the past 30 days rose from 217 to 265. [usage.user_reported_30d] Block list entries grew from 1,755 to 2,036. [policy.block_list_entries]\n\nConsultant note:\nThe DKIM pass rate is unchanged at about 86.6% and now trails SPF by more than 11 points. Three of 16 domains still lack DMARC, so both are worth raising as next steps. The quarantine rate rose from about 3.3% to 3.6% of scanned mail, and the block list grew by 281 entries, so it may be worth reviewing which block list additions are still needed. The later export reports DKIM to two decimals (86.58) while the earlier one used one decimal, so the export format may have changed."
+}

@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "account_id": "hold-02",
+  "model": "claude-opus-5-5",
+  "prompt_version": "v1",
+  "run": 2,
+  "timestamp": "2026-12-11T14:59:21.901Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:59:14.701Z",
+      "finished_at": "2026-12-11T14:59:21.901Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 7200,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-opus-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "f271e0a9f7594a6a03a8283c8c700aced0e42943b294cd5fea95dc9e78d782b9",
+  "model_reported": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "total_cost_usd": 0.015737999999999995,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 4,
+      "output_tokens": 26,
+      "cache_read_input_tokens": 2306,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0004986
+    },
+    "claude-opus-5-5": {
+      "input_tokens": 2,
+      "output_tokens": 743,
+      "cache_read_input_tokens": 1857,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.015239399999999997
+    }
+  },
+  "duration_ms": 6556,
+  "duration_api_ms": 7574,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 743,
+    "cache_read_input_tokens": 1857,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "The DMARC policy moved from \"none\" to \"quarantine\" between the 11 August and 10 November 2026 health checks, a meaningful step toward enforcement. [email_auth.dmarc_policy] Quarantined messages over 30 days rose from 756,316 to 795,644, even though messages scanned fell from 21,733,232 to 20,342,305, so the quarantine rate rose from about 3.5% to about 3.9%. [usage.quarantined_30d, usage.messages_scanned_30d] User-reported messages increased from 1,174 to 1,247 over the 30-day window. [usage.user_reported_30d] DLP incidents rose from 53 to 61, while the number of DLP rules stayed at 15. [dlp.dlp_incidents_30d, dlp.dlp_rules] The earlier check recorded 320 allow list entries, but the later export has no allow list figure, so this should be confirmed before the review. [policy.allow_list_entries] SPF and DKIM pass rates held steady at 96.1% and 82.3%, and DMARC coverage remained at 17 of 27 domains. [email_auth.spf_pass_rate, email_auth.dkim_pass_rate, email_auth.domains_with_dmarc, email_auth.domains_total] Inbound rules (23), block list entries (630), and protected users (16,304) were unchanged. [policy.inbound_rules, policy.block_list_entries, usage.protected_users]"
+}

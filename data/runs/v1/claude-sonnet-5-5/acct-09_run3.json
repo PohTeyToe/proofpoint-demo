@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-09",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v1",
+  "run": 3,
+  "timestamp": "2026-12-11T14:52:50.275Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:52:43.595Z",
+      "finished_at": "2026-12-11T14:52:50.275Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 6680,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "000e474d40b1d3ac5fedf9be65214812c62f5e0346e1f54b7c8a99d61ed393c6",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.009587000000000002,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 916,
+      "cache_read_input_tokens": 4150,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.009587000000000002
+    }
+  },
+  "duration_ms": 5899,
+  "duration_api_ms": 6744,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 888,
+    "cache_read_input_tokens": 1852,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "DKIM pass rate rose from 92.4% to 98.1% between the 2026-08-04 and 2026-11-03 health checks. [email_auth.dkim_pass_rate]\n\nThe SPF pass rate was 98% in August but is absent from the November export, so it cannot be compared and should be confirmed before the review. [email_auth.spf_pass_rate]\n\nDMARC enforcement did not progress: the policy is still \"none\" and only 7 of 14 domains have DMARC configured. [email_auth.dmarc_policy, email_auth.domains_total, email_auth.domains_with_dmarc]\n\nDLP rules increased from 36 to 47, while DLP incidents over 30 days were roughly flat, moving from 51 to 49. [dlp.dlp_rules, dlp.dlp_incidents_30d]\n\nAllow list entries fell from 34 to 25, while inbound rules (45) and block list entries (794) stayed the same. [policy.allow_list_entries, policy.inbound_rules, policy.block_list_entries]\n\nMessages scanned over 30 days grew about 18%, from 17,303,091 to 20,417,647, with protected users unchanged at 15,977. [usage.messages_scanned_30d, usage.protected_users]\n\nQuarantined messages edged up from 209,367 to 219,835, while user-reported messages dipped from 1,246 to 1,215. [usage.quarantined_30d, usage.user_reported_30d]"
+}

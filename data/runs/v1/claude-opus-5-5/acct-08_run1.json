@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "account_id": "acct-08",
+  "model": "claude-opus-5-5",
+  "prompt_version": "v1",
+  "run": 1,
+  "timestamp": "2026-12-11T14:53:06.879Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:52:59.306Z",
+      "finished_at": "2026-12-11T14:53:06.879Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 7573,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-opus-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "5225e5ef6dd144d4bc519693b081851da5dc72a6876f6fd1d650a1ae9034bee0",
+  "model_reported": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "total_cost_usd": 0.032872,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 4,
+      "output_tokens": 29,
+      "cache_read_input_tokens": 2420,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.00054
+    },
+    "claude-opus-5-5": {
+      "input_tokens": 2,
+      "output_tokens": 821,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 1988,
+      "costUSD": 0.032332
+    }
+  },
+  "duration_ms": 6757,
+  "duration_api_ms": 7539,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 821,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1988
+  },
+  "stop_reason": "end_turn",
+  "output": "Saltgrass Energy Co-op tightened its DMARC enforcement from quarantine to reject between the August 25 and November 24, 2026 health checks. [email_auth.dmarc_policy] DMARC coverage grew from 2 to 7 of the account's 15 domains, though 8 domains still lack a DMARC record. [email_auth.domains_with_dmarc, email_auth.domains_total] Flagged lookalike domains fell from 7 to 5, while unauthorized senders over 30 days rose slightly from 240 to 249. [fraud.lookalike_domains_flagged, fraud.unauthorized_senders_30d] Mail volume increased about 2.9%, from 11,005,440 to 11,324,598 messages scanned over 30 days, and quarantined messages rose about 3.9%, from 173,886 to 180,668. [usage.messages_scanned_30d, usage.quarantined_30d] User-reported messages climbed from 788 to 846 over 30 days, with protected users holding steady at 14,330. [usage.user_reported_30d, usage.protected_users] The phish click rate was essentially flat at 13.08% versus 13.1%, and training completion stayed at 71.8%. [awareness.phish_click_rate, awareness.training_completion_rate] SPF and DKIM pass rates were unchanged at 97.8% and 90.3%, and the policy configuration stayed the same at 31 inbound rules, 72 allow-list entries, and 1,553 block-list entries. [email_auth.spf_pass_rate, email_auth.dkim_pass_rate, policy.inbound_rules, policy.allow_list_entries, policy.block_list_entries]"
+}

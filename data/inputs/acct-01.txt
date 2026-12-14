@@ -1,0 +1,89 @@
+--- Document 1 of 3: health-checks/acct-12/2026-11-24_health_check.json ---
+{
+  "account_id": "acct-12",
+  "account_name": "Fernhill Dental Partners",
+  "check_date": "2026-11-24",
+  "email_auth": {
+    "dmarc_policy": "reject",
+    "spf_pass_rate": 97,
+    "dkim_pass_rate": 92.6,
+    "domains_total": 12,
+    "domains_with_dmarc": 9
+  },
+  "policy": {
+    "inbound_rules": 27,
+    "allow_list_entries": 201,
+    "block_list_entries": 232
+  },
+  "usage": {
+    "protected_users": 924,
+    "messages_scanned_30d": 768831,
+    "quarantined_30d": 9719,
+    "user_reported_30d": 30
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 54.7,
+    "phish_click_rate": 3.8
+  }
+}
+
+--- Document 2 of 3: health-checks/acct-01/2026-08-04_health_check.json ---
+{
+  "account_id": "acct-01",
+  "account_name": "Larkspur Freight Lines",
+  "check_date": "2026-08-04",
+  "email_auth": {
+    "dmarc_policy": "quarantine",
+    "spf_pass_rate": 94.7,
+    "dkim_pass_rate": 89.9,
+    "domains_total": 16,
+    "domains_with_dmarc": 11
+  },
+  "policy": {
+    "inbound_rules": 19,
+    "allow_list_entries": 281,
+    "block_list_entries": 1129
+  },
+  "usage": {
+    "protected_users": 9829,
+    "messages_scanned_30d": 12531975,
+    "quarantined_30d": 291995,
+    "user_reported_30d": 885
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 86.2,
+    "phish_click_rate": 11.3
+  }
+}
+
+--- Document 3 of 3: health-checks/acct-01/2026-11-03_health_check.json ---
+{
+  "account_id": "acct-01",
+  "account_name": "Larkspur Freight Lines",
+  "check_date": "2026-11-03",
+  "email_auth": {
+    "dmarc_policy": "reject",
+    "spf_pass_rate": 98.5,
+    "dkim_pass_rate": 89.9,
+    "domains_total": 16,
+    "domains_with_dmarc": 11
+  },
+  "policy": {
+    "inbound_rules": 19,
+    "allow_list_entries": 281,
+    "block_list_entries": 1129
+  },
+  "usage": {
+    "protected_users": 9829,
+    "messages_scanned_30d": 13133510,
+    "quarantined_30d": 282359,
+    "user_reported_30d": 918
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 92,
+    "phish_click_rate": 11.3
+  }
+}

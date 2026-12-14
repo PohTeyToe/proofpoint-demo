@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-12",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v1",
+  "run": 3,
+  "timestamp": "2026-12-11T14:52:51.809Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:52:47.896Z",
+      "finished_at": "2026-12-11T14:52:51.809Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 3913,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "1ab1939cecf978d4b22bbde3ddc9cbe2b48e83efd9a5b7f3eed10db185c1b27d",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.0052364,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 487,
+      "cache_read_input_tokens": 3544,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0052364
+    }
+  },
+  "duration_ms": 3137,
+  "duration_api_ms": 4059,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 459,
+    "cache_read_input_tokens": 1526,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "Between the 2026-08-25 and 2026-11-24 health checks, Fernhill Dental Partners tightened its DMARC policy from quarantine to reject. [email_auth.dmarc_policy]\n\nThe number of protected users grew from 757 to 924, an increase of 167 users. [usage.protected_users]\n\nMessages scanned over 30 days rose from 603,329 to 768,831, in line with the larger user base. [usage.messages_scanned_30d]\n\nQuarantined messages over 30 days increased from 8,507 to 9,719, and user-reported messages rose from 25 to 30. [usage.quarantined_30d, usage.user_reported_30d]\n\nSecurity awareness training completion fell from 59.8% to 54.7%, while the phish click rate stayed flat at 3.8%. [awareness.training_completion_rate, awareness.phish_click_rate]\n\nSPF pass rate (97%) and DKIM pass rate (92.6%) were unchanged, and only 9 of 12 domains still have DMARC in place. [email_auth.spf_pass_rate, email_auth.dkim_pass_rate, email_auth.domains_with_dmarc, email_auth.domains_total]\n\nInbound rules (27), allow list entries (201) and block list entries (232) did not change. [policy.inbound_rules, policy.allow_list_entries, policy.block_list_entries]"
+}

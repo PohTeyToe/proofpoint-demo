@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "hold-07",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v1",
+  "run": 2,
+  "timestamp": "2026-12-11T14:58:40.710Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:58:36.368Z",
+      "finished_at": "2026-12-11T14:58:40.710Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 4342,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "7c6f3c1193105e66258a0f6a7fc1019c624169d06b3bd9dfffc2bf2790bb2257",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.0055490999999999995,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 512,
+      "cache_read_input_tokens": 4171,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0055490999999999995
+    }
+  },
+  "duration_ms": 3537,
+  "duration_api_ms": 4550,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 487,
+    "cache_read_input_tokens": 1864,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "SPF pass rate rose from 88.9% to 91.8% between the 2026-08-18 and 2026-11-17 health checks. [email_auth.spf_pass_rate]\nThe block list grew from 1,779 to 2,224 entries, an increase of 445. [policy.block_list_entries]\nMessages scanned over 30 days increased from 14,089,413 to 14,934,778, while quarantined messages rose from 302,922 to 317,462. [usage.messages_scanned_30d, usage.quarantined_30d]\nUser-reported messages over 30 days fell slightly from 567 to 535. [usage.user_reported_30d]\nArchive storage grew from 6,530 GB to 7.12 TB (about 7,120 GB at the same scale, roughly 9% growth), and the export now reports this in terabytes under a renamed field. [archive.archive_storage_gb, archive.archive_storage_tb]\nDMARC policy remains \"none\" with 18 of 25 domains covered, and DKIM pass rate is unchanged at 91.5%. [email_auth.dmarc_policy, email_auth.domains_with_dmarc, email_auth.domains_total, email_auth.dkim_pass_rate]\nProtected users (10,491), inbound rules (60), allow list entries (96), and archive retention policies (7) were all unchanged. [usage.protected_users, policy.inbound_rules, policy.allow_list_entries, archive.retention_policies]"
+}

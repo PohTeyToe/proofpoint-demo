@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-01",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v1",
+  "run": 1,
+  "timestamp": "2026-12-11T14:52:11.471Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:52:07.464Z",
+      "finished_at": "2026-12-11T14:52:11.471Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 4006,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "64951a351705f5621bc8348a3889f4d1deed72d15a3af790a05bcf20690fdc1a",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.015507,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 494,
+      "cache_read_input_tokens": 1140,
+      "cache_creation_input_tokens": 3052,
+      "costUSD": 0.015507
+    }
+  },
+  "duration_ms": 3040,
+  "duration_api_ms": 3851,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 467,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1874
+  },
+  "stop_reason": "end_turn",
+  "output": "The DMARC policy for Larkspur Freight Lines was tightened from quarantine to reject between the 2026-08-04 and 2026-11-03 health checks. [email_auth.dmarc_policy]\n\nSPF pass rate rose from 94.7% to 98.5%. [email_auth.spf_pass_rate]\n\nTraining completion rate increased from 86.2% to 92%, although the phish click rate was unchanged at 11.3%. [awareness.training_completion_rate, awareness.phish_click_rate]\n\nMessages scanned over 30 days grew from 12,531,975 to 13,133,510, while quarantined messages fell from 291,995 to 282,359. [usage.messages_scanned_30d, usage.quarantined_30d]\n\nUser-reported messages over 30 days rose from 885 to 918. [usage.user_reported_30d]\n\nDKIM pass rate stayed at 89.9%, and only 11 of 16 domains have DMARC in place, unchanged since the earlier check. [email_auth.dkim_pass_rate, email_auth.domains_with_dmarc, email_auth.domains_total]\n\nPolicy configuration was also unchanged, with 19 inbound rules, 281 allow list entries and 1,129 block list entries, and protected users remained at 9,829. [policy.inbound_rules, policy.allow_list_entries, policy.block_list_entries, usage.protected_users]"
+}

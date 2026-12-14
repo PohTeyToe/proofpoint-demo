@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "account_id": "acct-03",
+  "model": "claude-opus-5-5",
+  "prompt_version": "v1",
+  "run": 2,
+  "timestamp": "2026-12-11T14:53:22.688Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:53:14.062Z",
+      "finished_at": "2026-12-11T14:53:22.688Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 8626,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-opus-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "1a8fb1f19fc2f35b465a03aab5356d4d380b380333ebac5c984b46e3efa2d6cc",
+  "model_reported": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "total_cost_usd": 0.019237800000000003,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 4,
+      "output_tokens": 23,
+      "cache_read_input_tokens": 2394,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0004774
+    },
+    "claude-opus-5-5": {
+      "input_tokens": 2,
+      "output_tokens": 918,
+      "cache_read_input_tokens": 1962,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.018760400000000003
+    }
+  },
+  "duration_ms": 7719,
+  "duration_api_ms": 8584,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 918,
+    "cache_read_input_tokens": 1962,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "Between the August 18 and November 17, 2026 health checks, allow list entries more than doubled from 261 to 587, which widens the set of senders that bypass filtering and should be reviewed. [policy.allow_list_entries] The phish click rate improved from 9.6% to 6.5%, even though training completion stayed flat at 73.9%. [awareness.phish_click_rate, awareness.training_completion_rate] User-reported messages rose from 386 to 448 over the 30-day window, suggesting users are more engaged in flagging suspicious mail. [usage.user_reported_30d] Quarantined messages increased from 303,060 to 320,637, while messages scanned grew more modestly from 13,409,728 to 13,825,430. [usage.quarantined_30d, usage.messages_scanned_30d] DLP incidents fell from 163 to 126, though DLP remains unlicensed and in discovery mode. [dlp.dlp_incidents_30d, dlp.licensed, dlp.mode] Email authentication did not change: DMARC is published on only 1 of 10 domains at a quarantine policy, SPF pass rate is 96.5%, and DKIM pass rate is 83.6%. [email_auth.domains_with_dmarc, email_auth.domains_total, email_auth.dmarc_policy, email_auth.spf_pass_rate, email_auth.dkim_pass_rate] Protected users, inbound rules, and block list entries were unchanged at 17,552, 49, and 1,733. [usage.protected_users, policy.inbound_rules, policy.block_list_entries]"
+}

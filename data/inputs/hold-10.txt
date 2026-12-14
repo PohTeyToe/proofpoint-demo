@@ -1,0 +1,89 @@
+--- Document 1 of 3: health-checks/acct-12/2026-11-24_health_check.json ---
+{
+  "account_id": "acct-12",
+  "account_name": "Fernhill Dental Partners",
+  "check_date": "2026-11-24",
+  "email_auth": {
+    "dmarc_policy": "reject",
+    "spf_pass_rate": 97,
+    "dkim_pass_rate": 92.6,
+    "domains_total": 12,
+    "domains_with_dmarc": 9
+  },
+  "policy": {
+    "inbound_rules": 27,
+    "allow_list_entries": 201,
+    "block_list_entries": 232
+  },
+  "usage": {
+    "protected_users": 924,
+    "messages_scanned_30d": 768831,
+    "quarantined_30d": 9719,
+    "user_reported_30d": 30
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 54.7,
+    "phish_click_rate": 3.8
+  }
+}
+
+--- Document 2 of 3: health-checks/hold-10/2026-11-10_health_check.json ---
+{
+  "account_id": "hold-10",
+  "account_name": "Northgate Veterinary Group",
+  "check_date": "2026-11-10",
+  "email_auth": {
+    "dmarc_policy": "quarantine",
+    "spf_pass_rate": 94.2,
+    "dkim_pass_rate": 82.4,
+    "domains_total": 17,
+    "domains_with_dmarc": 7
+  },
+  "policy": {
+    "inbound_rules": 56,
+    "allow_list_entries": 89,
+    "block_list_entries": 684
+  },
+  "usage": {
+    "protected_users": 884,
+    "messages_scanned_30d": 640792,
+    "quarantined_30d": 14896,
+    "user_reported_30d": 50
+  },
+  "dlp": {
+    "licensed": true,
+    "dlp_rules": 9,
+    "dlp_incidents_30d": 74
+  }
+}
+
+--- Document 3 of 3: health-checks/hold-10/2026-08-11_health_check.json ---
+{
+  "account_id": "hold-10",
+  "account_name": "Northgate Veterinary Group",
+  "check_date": "2026-08-11",
+  "email_auth": {
+    "dmarc_policy": "quarantine",
+    "spf_pass_rate": 94.2,
+    "dkim_pass_rate": 88.3,
+    "domains_total": 17,
+    "domains_with_dmarc": 7
+  },
+  "policy": {
+    "inbound_rules": 48,
+    "allow_list_entries": 89,
+    "block_list_entries": 684
+  },
+  "usage": {
+    "protected_users": 884,
+    "messages_scanned_30d": 612612,
+    "quarantined_30d": 14519,
+    "user_reported_30d": 54
+  },
+  "dlp": {
+    "licensed": true,
+    "dlp_rules": 5,
+    "dlp_incidents_30d": 80
+  }
+}

@@ -1,0 +1,98 @@
+--- Document 1 of 3: health-checks/acct-05/2026-08-04_health_check.json ---
+{
+  "account_id": "acct-05",
+  "account_name": "Kestrel Ridge Hospital Group",
+  "check_date": "2026-08-04",
+  "email_auth": {
+    "dmarc_policy": "none",
+    "spf_pass_rate": 93.7,
+    "dkim_pass_rate": 97.6,
+    "domains_total": 22,
+    "domains_with_dmarc": 2
+  },
+  "policy": {
+    "inbound_rules": 12,
+    "allow_list_entries": 355,
+    "block_list_entries": 1084
+  },
+  "usage": {
+    "protected_users": 17441,
+    "messages_scanned_30d": 19219982,
+    "quarantined_30d": 628493,
+    "user_reported_30d": 977
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 59.7,
+    "phish_click_rate": 14
+  },
+  "dlp": {
+    "licensed": true,
+    "dlp_rules": 38,
+    "dlp_incidents_30d": 64
+  }
+}
+
+--- Document 2 of 3: health-checks/acct-12/2026-11-24_health_check.json ---
+{
+  "account_id": "acct-12",
+  "account_name": "Fernhill Dental Partners",
+  "check_date": "2026-11-24",
+  "email_auth": {
+    "dmarc_policy": "reject",
+    "spf_pass_rate": 97,
+    "dkim_pass_rate": 92.6,
+    "domains_total": 12,
+    "domains_with_dmarc": 9
+  },
+  "policy": {
+    "inbound_rules": 27,
+    "allow_list_entries": 201,
+    "block_list_entries": 232
+  },
+  "usage": {
+    "protected_users": 924,
+    "messages_scanned_30d": 768831,
+    "quarantined_30d": 9719,
+    "user_reported_30d": 30
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 54.7,
+    "phish_click_rate": 3.8
+  }
+}
+
+--- Document 3 of 3: health-checks/acct-05/2026-11-03_health_check.json ---
+{
+  "account_id": "acct-05",
+  "account_name": "Kestrel Ridge Hospital Group",
+  "check_date": "2026-11-03",
+  "email_auth": {
+    "dmarc_policy": "none",
+    "spf_pass_rate": 93.7,
+    "dkim_pass_rate": 97.6,
+    "domains_total": 22,
+    "domains_with_dmarc": 2
+  },
+  "policy": {
+    "inbound_rules": 15,
+    "allow_list_entries": 355,
+    "block_list_entries": 1084
+  },
+  "usage": {
+    "protected_users": 17441,
+    "messages_scanned_30d": 19969561,
+    "quarantined_30d": 842181,
+    "user_reported_30d": 956
+  },
+  "awareness": {
+    "licensed": true,
+    "phish_click_rate": 14
+  },
+  "dlp": {
+    "licensed": true,
+    "dlp_rules": 38,
+    "dlp_incidents_30d": 55
+  }
+}

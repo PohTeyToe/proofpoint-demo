@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "hold-02",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v1",
+  "run": 3,
+  "timestamp": "2026-12-11T14:58:47.457Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:58:41.116Z",
+      "finished_at": "2026-12-11T14:58:47.457Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 6341,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "f271e0a9f7594a6a03a8283c8c700aced0e42943b294cd5fea95dc9e78d782b9",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.0092087,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 878,
+      "cache_read_input_tokens": 4167,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0092087
+    }
+  },
+  "duration_ms": 5596,
+  "duration_api_ms": 6395,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 852,
+    "cache_read_input_tokens": 1861,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "Ashgrove's DMARC policy moved from none to quarantine between the 11 August and 10 November 2026 health checks, which is the most significant improvement in the period. [email_auth.dmarc_policy]\n\nHowever, DMARC coverage did not change, with only 17 of 27 domains still having DMARC records. [email_auth.domains_with_dmarc, email_auth.domains_total]\n\nSPF pass rate held at 96.1% and DKIM pass rate held at 82.3%, so DKIM remains the weaker authentication area. [email_auth.spf_pass_rate, email_auth.dkim_pass_rate]\n\nDLP incidents over 30 days rose from 53 to 61, while the number of DLP rules stayed at 15. [dlp.dlp_incidents_30d, dlp.dlp_rules]\n\nQuarantined messages rose about 5.2%, from 756,316 to 795,644, even though messages scanned fell about 6.4%, from 21,733,232 to 20,342,305. [usage.quarantined_30d, usage.messages_scanned_30d]\n\nUser-reported messages increased from 1,174 to 1,247. [usage.user_reported_30d]\n\nProtected users (16,304), inbound rules (23) and block list entries (630) were unchanged. [usage.protected_users, policy.inbound_rules, policy.block_list_entries]\n\nThe allow list count (320 in August) is missing from the November export, so any change there cannot be assessed. [policy.allow_list_entries]"
+}

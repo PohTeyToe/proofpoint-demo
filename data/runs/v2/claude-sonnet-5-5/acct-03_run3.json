@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-03",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 3,
+  "timestamp": "2026-12-11T14:56:39.089Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:56:31.435Z",
+      "finished_at": "2026-12-11T14:56:39.089Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 7654,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "8dab01763c1aebc9c532d32e64fb500c8a08c65d1db60d4efb2aa14bd498eeac",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.0114641,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 1094,
+      "cache_read_input_tokens": 5121,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0114641
+    }
+  },
+  "duration_ms": 6864,
+  "duration_api_ms": 8006,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1068,
+    "cache_read_input_tokens": 2351,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "Customer text:\nPhish click rate fell from 9.6% to 6.5%. [awareness.phish_click_rate] Training completion rate stayed at 73.9% over the same period. [awareness.training_completion_rate] Messages reported by users in the last 30 days rose from 386 to 448. [usage.user_reported_30d] Allow list entries grew from 261 to 587. [policy.allow_list_entries] Messages scanned in the last 30 days rose from 13,409,728 to 13,825,430. [usage.messages_scanned_30d] Messages quarantined in the last 30 days rose from 303,060 to 320,637. [usage.quarantined_30d] The number of protected users stayed at 17,552. [usage.protected_users]\n\nConsultant note:\nAllow list grew by 326 entries, so it is worth reviewing for overly broad entries. DMARC is on only 1 of 10 domains and DKIM pass rate is 83.6%, which is a good conversation about email authentication. DLP is not licensed, but discovery mode logged 126 incidents in the last 30 days (163 earlier), which could start a sales conversation. The click rate improved with no change in training completion, so the cause is unclear."
+}

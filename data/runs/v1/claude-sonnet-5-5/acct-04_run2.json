@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-04",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v1",
+  "run": 2,
+  "timestamp": "2026-12-11T14:52:26.587Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:52:22.253Z",
+      "finished_at": "2026-12-11T14:52:26.587Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 4334,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "2b4fb91f0c3b05a31085d4ee0a3710f78de289aeb464b7fdc5f3e7212cc12bc3",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.0059564,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 551,
+      "cache_read_input_tokens": 4344,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0059564
+    }
+  },
+  "duration_ms": 3597,
+  "duration_api_ms": 4712,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 528,
+    "cache_read_input_tokens": 1958,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "The DMARC policy was tightened from quarantine to reject between the 2026-08-25 and 2026-11-24 checks. [email_auth.dmarc_policy] However, only 5 of 24 domains have DMARC configured, unchanged since August, so the stricter policy does not yet cover most of the estate. [email_auth.domains_with_dmarc, email_auth.domains_total] DKIM pass rate declined from 91.7% to 88.8%, and SPF pass rate was essentially flat at 93.5% (93.46% in November). [email_auth.dkim_pass_rate, email_auth.spf_pass_rate] DLP rules increased from 33 to 43, while DLP incidents dipped slightly from 48 to 45. [dlp.dlp_rules, dlp.dlp_incidents_30d] Archive storage grew from 8,094 GB to 10,198 GB, with retention policies unchanged at 7. [archive.archive_storage_gb, archive.retention_policies] Messages scanned over 30 days rose from 10,261,420 to 10,589,785 and quarantined messages rose from 190,862 to 205,940, while user-reported messages fell from 1,316 to 1,262. [usage.messages_scanned_30d, usage.quarantined_30d, usage.user_reported_30d] Protected users (15,860) and all policy counts (13 inbound rules, 132 allow-list entries, 684 block-list entries) were unchanged. [usage.protected_users, policy.inbound_rules, policy.allow_list_entries, policy.block_list_entries]"
+}

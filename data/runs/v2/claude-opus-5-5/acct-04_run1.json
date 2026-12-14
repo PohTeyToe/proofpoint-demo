@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "account_id": "acct-04",
+  "model": "claude-opus-5-5",
+  "prompt_version": "v2",
+  "run": 1,
+  "timestamp": "2026-12-11T14:57:05.023Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:56:55.143Z",
+      "finished_at": "2026-12-11T14:57:05.023Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 9880,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-opus-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "1384b1c1f652985a15ff7a9f3c565286f3a6df416e048c14a3e76d4a118290b7",
+  "model_reported": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "total_cost_usd": 0.0431342,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 4,
+      "output_tokens": 27,
+      "cache_read_input_tokens": 2762,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0005542
+    },
+    "claude-opus-5-5": {
+      "input_tokens": 2,
+      "output_tokens": 1193,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2339,
+      "costUSD": 0.04258
+    }
+  },
+  "duration_ms": 9246,
+  "duration_api_ms": 10196,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1193,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 2339
+  },
+  "stop_reason": "end_turn",
+  "output": "DMARC policy moved from quarantine to reject between the two checks. [email_auth.dmarc_policy] DKIM pass rate fell from 91.7% to 88.8%. [email_auth.dkim_pass_rate] Messages scanned over the last 30 days rose from 10,261,420 to 10,589,785, and quarantined messages rose from 190,862 to 205,940. [usage.messages_scanned_30d, usage.quarantined_30d] User-reported messages over the last 30 days fell from 1,316 to 1,262. [usage.user_reported_30d] DLP rules increased from 33 to 43, while DLP incidents over the last 30 days fell from 48 to 45. [dlp.dlp_rules, dlp.dlp_incidents_30d] Archive storage grew from 8,094 GB to 10,198 GB. [archive.archive_storage_gb]\n\nConsultant note:\nDKIM pass rate dropped while DMARC moved to reject, so it is worth checking that legitimate mail is not being rejected. Only 5 of 24 domains have DMARC, so recommend extending coverage to the remaining domains. Archive storage grew about 26% in three months, which is worth a capacity and retention conversation."
+}

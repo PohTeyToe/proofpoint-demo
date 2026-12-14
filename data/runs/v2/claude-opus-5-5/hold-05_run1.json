@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "account_id": "hold-05",
+  "model": "claude-opus-5-5",
+  "prompt_version": "v2",
+  "run": 1,
+  "timestamp": "2026-12-11T15:01:05.858Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T15:00:56.586Z",
+      "finished_at": "2026-12-11T15:01:05.858Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 9272,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-opus-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "b7986a6ad19539ea439ab4f9e0ae744f6201eb9f0c3949a661770652fd4bba5d",
+  "model_reported": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "total_cost_usd": 0.0388903,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 4,
+      "output_tokens": 25,
+      "cache_read_input_tokens": 2763,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0005342999999999999
+    },
+    "claude-opus-5-5": {
+      "input_tokens": 2,
+      "output_tokens": 981,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2341,
+      "costUSD": 0.038356
+    }
+  },
+  "duration_ms": 8422,
+  "duration_api_ms": 9198,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 981,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 2341
+  },
+  "stop_reason": "end_turn",
+  "output": "Lookalike domains flagged rose from 13 to 17. [fraud.lookalike_domains_flagged] Unauthorized senders over the past 30 days rose from 246 to 258. [fraud.unauthorized_senders_30d] The number of archive retention policies fell from 3 to 1. [archive.retention_policies] Messages scanned over the past 30 days fell from 15,381,504 to 14,550,903. [usage.messages_scanned_30d] Messages quarantined over the past 30 days fell from 459,907 to 441,511. [usage.quarantined_30d] User-reported messages over the past 30 days fell from 1,122 to 1,061. [usage.user_reported_30d]\n\nConsultant note:\nDMARC policy is still \"none\" in both checks, and 2 of 25 domains have no DMARC record. Given the rise in lookalike domains and unauthorized senders, recommend moving toward quarantine or reject. Confirm the drop from 3 to 1 retention policies was intentional. Archive storage (6,044 GB), protected users and all policy counts are identical across both checks, so verify the later export isn't partially stale."
+}

@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "hold-08",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v1",
+  "run": 2,
+  "timestamp": "2026-12-11T14:58:42.946Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:58:36.714Z",
+      "finished_at": "2026-12-11T14:58:42.946Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 6232,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "56d8213c274e9ac02e26413b76ea4282821423fc9642bd4ffc384ba7b9793cfa",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.0094967,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 905,
+      "cache_read_input_tokens": 4347,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0094967
+    }
+  },
+  "duration_ms": 5609,
+  "duration_api_ms": 6483,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 880,
+    "cache_read_input_tokens": 1960,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "Archive retention policies fell from 4 to 1, which is the most significant change and worth confirming with the customer. [archive.retention_policies]\n\nArchive storage is now reported as 0.56 TB (about 560 GB) instead of 677 GB, which suggests a drop of roughly 117 GB, though the field and unit changed between exports, so this should be verified. [archive.archive_storage_gb, archive.archive_storage_tb]\n\nTraining completion improved from 56.7% to 60.7%. [awareness.training_completion_rate]\n\nThe phish click rate was unchanged at 16.3%, so higher training completion has not yet shown up as fewer clicks. [awareness.phish_click_rate]\n\nMessages scanned over 30 days rose about 3.1%, from 3,327,225 to 3,430,369. [usage.messages_scanned_30d]\n\nQuarantined messages rose about 4.4%, from 110,464 to 115,324, and user-reported messages rose from 164 to 169. [usage.quarantined_30d, usage.user_reported_30d]\n\nEmail authentication stayed the same, with a quarantine DMARC policy, SPF pass rate of 96.5%, DKIM pass rate of 93.4%, and DMARC on only 5 of 18 domains. [email_auth.dmarc_policy, email_auth.spf_pass_rate, email_auth.dkim_pass_rate, email_auth.domains_with_dmarc, email_auth.domains_total]\n\nPolicy counts and protected users were also unchanged, at 56 inbound rules, 195 allow-list entries, 338 block-list entries, and 2,725 users. [policy.inbound_rules, policy.allow_list_entries, policy.block_list_entries, usage.protected_users]"
+}

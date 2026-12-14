@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "account_id": "hold-07",
+  "model": "claude-opus-5-5",
+  "prompt_version": "v2",
+  "run": 3,
+  "timestamp": "2026-12-11T15:01:57.660Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T15:01:46.932Z",
+      "finished_at": "2026-12-11T15:01:57.660Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 10728,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-opus-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "fa1f2c7d7c093b0de615961ab62e7a21e1bbd0c0dbda6ad3647d7e0928f955ef",
+  "model_reported": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "total_cost_usd": 0.023263300000000004,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 4,
+      "output_tokens": 25,
+      "cache_read_input_tokens": 2683,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0005262999999999999
+    },
+    "claude-opus-5-5": {
+      "input_tokens": 2,
+      "output_tokens": 1114,
+      "cache_read_input_tokens": 2245,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.022737000000000004
+    }
+  },
+  "duration_ms": 9955,
+  "duration_api_ms": 10729,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1114,
+    "cache_read_input_tokens": 2245,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "SPF pass rate rose from 88.9% to 91.8%. [email_auth.spf_pass_rate] Block list entries grew from 1,779 to 2,224. [policy.block_list_entries] Messages quarantined in the last 30 days rose from 302,922 to 317,462. [usage.quarantined_30d] Messages scanned in the last 30 days rose from 14,089,413 to 14,934,778. [usage.messages_scanned_30d] User-reported messages in the last 30 days fell from 567 to 535. [usage.user_reported_30d] The later check does not include archive storage in gigabytes, which was 6,530 GB in the earlier check. [archive.archive_storage_gb]\n\nConsultant note:\nDMARC is still at \"none\" and 7 of 25 domains still have no DMARC record, so recommend covering those domains and moving toward quarantine or reject. Archive storage moved from archive_storage_gb (6,530) to a new archive_storage_tb field (7.12), so confirm the unit change before quoting any growth. Block list entries grew about 25% in three months, which is worth a hygiene review. Security awareness training appears in the exports but this customer does not own it, which could open a sales conversation."
+}

@@ -1,0 +1,89 @@
+--- Document 1 of 3: health-checks/hold-09/2026-11-03_health_check.json ---
+{
+  "account_id": "hold-09",
+  "account_name": "Okafor & Reyes Accounting",
+  "check_date": "2026-11-03",
+  "email_auth": {
+    "dmarc_policy": "quarantine",
+    "spf_pass_rate": 94.1,
+    "dkim_pass_rate": 82.1,
+    "domains_total": 4,
+    "domains_with_dmarc": 1
+  },
+  "policy": {
+    "inbound_rules": 29,
+    "allow_list_entries": 337,
+    "block_list_entries": 1166
+  },
+  "usage": {
+    "protected_users": 21896,
+    "messages_scanned_30d": 26925489,
+    "quarantined_30d": 576330,
+    "user_reported_30d": 1879
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 85.7,
+    "phish_click_rate": 11.5
+  }
+}
+
+--- Document 2 of 3: health-checks/hold-09/2026-08-04_health_check.json ---
+{
+  "account_id": "hold-09",
+  "account_name": "Okafor & Reyes Accounting",
+  "check_date": "2026-08-04",
+  "email_auth": {
+    "dmarc_policy": "none",
+    "spf_pass_rate": 94.1,
+    "dkim_pass_rate": 82.1,
+    "domains_total": 4,
+    "domains_with_dmarc": 1
+  },
+  "policy": {
+    "inbound_rules": 29,
+    "allow_list_entries": 337,
+    "block_list_entries": 1166
+  },
+  "usage": {
+    "protected_users": 17517,
+    "messages_scanned_30d": 20302203,
+    "quarantined_30d": 444618,
+    "user_reported_30d": 1401
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 85.7,
+    "phish_click_rate": 15
+  }
+}
+
+--- Document 3 of 3: health-checks/acct-12/2026-11-24_health_check.json ---
+{
+  "account_id": "acct-12",
+  "account_name": "Fernhill Dental Partners",
+  "check_date": "2026-11-24",
+  "email_auth": {
+    "dmarc_policy": "reject",
+    "spf_pass_rate": 97,
+    "dkim_pass_rate": 92.6,
+    "domains_total": 12,
+    "domains_with_dmarc": 9
+  },
+  "policy": {
+    "inbound_rules": 27,
+    "allow_list_entries": 201,
+    "block_list_entries": 232
+  },
+  "usage": {
+    "protected_users": 924,
+    "messages_scanned_30d": 768831,
+    "quarantined_30d": 9719,
+    "user_reported_30d": 30
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 54.7,
+    "phish_click_rate": 3.8
+  }
+}

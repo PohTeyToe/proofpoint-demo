@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-09",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 2,
+  "timestamp": "2026-12-11T14:56:25.804Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:56:18.369Z",
+      "finished_at": "2026-12-11T14:56:25.804Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 7435,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "70b01543534cb48dc099d1965722849daa4ad512de398b27dcfd23ba5823e671",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.010223100000000002,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 972,
+      "cache_read_input_tokens": 4911,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.010223100000000002
+    }
+  },
+  "duration_ms": 6891,
+  "duration_api_ms": 7615,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 943,
+    "cache_read_input_tokens": 2237,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "DKIM pass rate rose from 92.4% to 98.1% between the 2026-08-04 and 2026-11-03 checks. [email_auth.dkim_pass_rate]\nMessages scanned over 30 days grew from 17,303,091 to 20,417,647, and messages quarantined over 30 days rose from 209,367 to 219,835. [usage.messages_scanned_30d, usage.quarantined_30d]\nDLP rules increased from 36 to 47, while DLP incidents over 30 days eased from 51 to 49. [dlp.dlp_rules, dlp.dlp_incidents_30d]\nAllow list entries decreased from 34 to 25. [policy.allow_list_entries]\nUser-reported messages over 30 days edged down from 1,246 to 1,215. [usage.user_reported_30d]\nThe later health check does not include the SPF pass rate that was reported in the earlier check. [email_auth.spf_pass_rate]\n\nConsultant note:\nDMARC policy is still \"none\" and only 7 of 14 domains have DMARC, so moving toward enforcement is worth raising. SPF pass rate is missing from the November export (it was 98% in August), so check whether that is a collection gap before the CBR. The allow list shrank by 9 entries while the block list stayed at 794, which may be worth confirming was intentional."
+}

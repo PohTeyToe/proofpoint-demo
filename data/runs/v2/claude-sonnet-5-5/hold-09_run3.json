@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "hold-09",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 3,
+  "timestamp": "2026-12-11T15:00:55.774Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T15:00:48.488Z",
+      "finished_at": "2026-12-11T15:00:55.774Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 7286,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "edb72193e171a09a730af3581e1ec04da795b788699e5eb12600cfba5a0f0294",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.010368800000000001,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 986,
+      "cache_read_input_tokens": 4968,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.010368800000000001
+    }
+  },
+  "duration_ms": 6527,
+  "duration_api_ms": 7552,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 956,
+    "cache_read_input_tokens": 2267,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "The DMARC policy changed from none to quarantine. [email_auth.dmarc_policy]\n\nThe phishing click rate fell from 15% to 11.5%. [awareness.phish_click_rate]\n\nProtected users grew from 17,517 to 21,896. [usage.protected_users]\n\nMessages scanned over 30 days rose from 20,302,203 to 26,925,489. [usage.messages_scanned_30d]\n\nMessages quarantined over 30 days rose from 444,618 to 576,330. [usage.quarantined_30d]\n\nUser-reported messages over 30 days rose from 1,401 to 1,879. [usage.user_reported_30d]\n\nConsultant note:\nOnly 1 of 4 domains has DMARC, so consider raising DMARC rollout to the other three domains, and DKIM pass rate is still low at 82.1%. The click rate dropped even though training completion stayed at 85.7%, so the cause of the improvement is unclear. Volumes rose roughly 25–30% alongside protected users, so the increases may largely reflect user growth."
+}

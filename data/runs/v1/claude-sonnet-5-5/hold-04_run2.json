@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "hold-04",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v1",
+  "run": 2,
+  "timestamp": "2026-12-11T14:58:36.367Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:58:32.114Z",
+      "finished_at": "2026-12-11T14:58:36.367Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 4253,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "6d539d9074fb511462e677276ed5c8027817b3580fe343959364ec66550999d1",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.0060049,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 556,
+      "cache_read_input_tokens": 4329,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0060049
+    }
+  },
+  "duration_ms": 3518,
+  "duration_api_ms": 4281,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 530,
+    "cache_read_input_tokens": 1950,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "Protected users grew from 17,252 to 21,738 between the 2026-08-25 and 2026-11-24 health checks. [usage.protected_users]\n\nMessages scanned over 30 days rose from 14,767,712 to 17,193,541, and quarantined messages rose from 268,772 to 338,653. [usage.messages_scanned_30d, usage.quarantined_30d]\n\nUser-reported messages increased from 1,242 to 1,609 over the same period. [usage.user_reported_30d]\n\nThe domains_with_dmarc field, which showed 1 of 12 domains with DMARC in August, is absent from the November export, so DMARC coverage cannot be compared. [email_auth.domains_with_dmarc]\n\nDKIM pass rate improved from 89.2% to 91.7%, while SPF pass rate was unchanged at 89.3% and the DMARC policy remained \"reject\". [email_auth.dkim_pass_rate, email_auth.spf_pass_rate, email_auth.dmarc_policy]\n\nDLP incidents in discovery mode rose from 93 to 130, and DLP remains unlicensed. [dlp.dlp_incidents_30d, dlp.mode, dlp.licensed]\n\nPolicy counts were unchanged (31 inbound rules, 250 allow-list entries, 192 block-list entries). [policy.inbound_rules, policy.allow_list_entries, policy.block_list_entries]\n\nTraining completion (83.1%) and phish click rate (10.1%) were also unchanged. [awareness.training_completion_rate, awareness.phish_click_rate]"
+}

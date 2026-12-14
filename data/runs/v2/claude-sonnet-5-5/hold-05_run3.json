@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "hold-05",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 3,
+  "timestamp": "2026-12-11T15:00:48.486Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T15:00:40.439Z",
+      "finished_at": "2026-12-11T15:00:48.486Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 8047,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "b7986a6ad19539ea439ab4f9e0ae744f6201eb9f0c3949a661770652fd4bba5d",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.0112128,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 1069,
+      "cache_read_input_tokens": 5108,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0112128
+    }
+  },
+  "duration_ms": 7415,
+  "duration_api_ms": 8728,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1044,
+    "cache_read_input_tokens": 2345,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "Customer text:\n\nThe number of archive retention policies fell from 3 to 1 between the 4 August 2026 and 3 November 2026 checks. [archive.retention_policies] Lookalike domains flagged rose from 13 to 17. [fraud.lookalike_domains_flagged] Unauthorized senders over the last 30 days rose from 246 to 258. [fraud.unauthorized_senders_30d] Messages scanned in the last 30 days fell from 15,381,504 to 14,550,903, while the number of protected users stayed at 13,352. [usage.messages_scanned_30d, usage.protected_users] Messages quarantined in the last 30 days decreased from 459,907 to 441,511. [usage.quarantined_30d] User-reported messages in the last 30 days decreased from 1,122 to 1,061. [usage.user_reported_30d]\n\nConsultant note:\nCheck why archive retention policies dropped from 3 to 1, as it may be an unintended change. Lookalike domains and unauthorized senders both rose, so it is worth discussing fraud protection. DMARC policy is still \"none\" with 23 of 25 domains covered, so moving toward an enforcing policy is worth raising."
+}

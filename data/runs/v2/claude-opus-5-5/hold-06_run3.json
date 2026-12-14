@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "account_id": "hold-06",
+  "model": "claude-opus-5-5",
+  "prompt_version": "v2",
+  "run": 3,
+  "timestamp": "2026-12-11T15:01:55.892Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T15:01:45.541Z",
+      "finished_at": "2026-12-11T15:01:55.892Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 10351,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-opus-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "e24ed4c3b0adce923eccb5f3e2c0cd2d26bdcd9c034365f8a0f326dd66527b77",
+  "model_reported": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "total_cost_usd": 0.022604600000000002,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 4,
+      "output_tokens": 28,
+      "cache_read_input_tokens": 2718,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0005598
+    },
+    "claude-opus-5-5": {
+      "input_tokens": 2,
+      "output_tokens": 1079,
+      "cache_read_input_tokens": 2284,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.022044800000000003
+    }
+  },
+  "duration_ms": 9640,
+  "duration_api_ms": 10482,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1079,
+    "cache_read_input_tokens": 2284,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "The allow list more than doubled between the two checks, growing from 345 to 849 entries. [policy.allow_list_entries] Inbound rules increased from 15 to 20. [policy.inbound_rules] Messages quarantined in the last 30 days fell from 46,795 to 43,239. [usage.quarantined_30d] Messages scanned in the last 30 days decreased from 4,499,488 to 4,337,506. [usage.messages_scanned_30d] User-reported messages in the last 30 days dropped from 166 to 157. [usage.user_reported_30d]\n\nConsultant note:\nThe allow list grew by 504 entries in one quarter, so review it with the customer for overly broad entries that could let threats bypass filtering. DMARC is still at \"none\" with only 4 of 19 domains covered, so recommend a plan to move to enforcement. The unlicensed fraud product flagged more lookalike domains (14 to 17) and more unauthorized senders (120 to 130), which could open a sales conversation. The later DKIM value is reported to two decimals (97.13) while the earlier one had one decimal, so confirm the export format is consistent."
+}

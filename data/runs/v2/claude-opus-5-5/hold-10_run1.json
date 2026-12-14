@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "account_id": "hold-10",
+  "model": "claude-opus-5-5",
+  "prompt_version": "v2",
+  "run": 1,
+  "timestamp": "2026-12-11T15:01:15.986Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T15:01:07.861Z",
+      "finished_at": "2026-12-11T15:01:15.986Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 8125,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-opus-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "a24fbb611c67b4c6acac1b2da16f0fe9714d0768eebda23e5f91f60207162347",
+  "model_reported": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "total_cost_usd": 0.036344800000000003,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 4,
+      "output_tokens": 28,
+      "cache_read_input_tokens": 2688,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0005567999999999999
+    },
+    "claude-opus-5-5": {
+      "input_tokens": 2,
+      "output_tokens": 889,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2250,
+      "costUSD": 0.035788
+    }
+  },
+  "duration_ms": 7368,
+  "duration_api_ms": 8251,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 889,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 2250
+  },
+  "stop_reason": "end_turn",
+  "output": "DKIM pass rate fell from 88.3% to 82.4% between the 2026-08-11 and 2026-11-10 checks. [email_auth.dkim_pass_rate] The number of DLP rules rose from 5 to 9, and DLP incidents in the last 30 days fell from 80 to 74. [dlp.dlp_rules, dlp.dlp_incidents_30d] Inbound rules increased from 48 to 56. [policy.inbound_rules] Messages scanned in the last 30 days rose from 612,612 to 640,792, and quarantined messages rose from 14,519 to 14,896. [usage.messages_scanned_30d, usage.quarantined_30d] User-reported messages in the last 30 days dropped from 54 to 50. [usage.user_reported_30d]\n\nConsultant note:\nThe DKIM pass rate dropped almost 6 points while SPF stayed flat at 94.2%, so check for new or misconfigured sending sources or key rotation issues. DMARC still covers only 7 of 17 domains at a \"quarantine\" policy. Recommend extending DMARC to the remaining domains and planning a move to \"reject\"."
+}

@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-12",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 2,
+  "timestamp": "2026-12-11T14:56:31.978Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:56:25.804Z",
+      "finished_at": "2026-12-11T14:56:31.978Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 6174,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "978dbb7d2fb25e1c59c7e96fdb665018beabd18f518895df7078bbb3545d299a",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.0081725,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 773,
+      "cache_read_input_tokens": 4305,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0081725
+    }
+  },
+  "duration_ms": 5493,
+  "duration_api_ms": 6498,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 745,
+    "cache_read_input_tokens": 1911,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "**Customer text**\n\nThe DMARC policy moved from quarantine to reject. [email_auth.dmarc_policy] Training completion fell from 59.8% to 54.7%. [awareness.training_completion_rate] Protected users grew from 757 to 924. [usage.protected_users] Messages scanned over 30 days rose from 603,329 to 768,831. [usage.messages_scanned_30d] Messages quarantined over 30 days rose from 8,507 to 9,719. [usage.quarantined_30d] User-reported messages over 30 days increased from 25 to 30. [usage.user_reported_30d]\n\nConsultant note:\nOnly 9 of 12 domains have DMARC, so the move to reject covers only part of the domain estate, and it is worth raising the remaining three. Training completion dropped as the user base grew by about 22%, which may point to newly added users not yet being trained, while the phish click rate stayed flat. [email_auth.domains_with_dmarc]"
+}

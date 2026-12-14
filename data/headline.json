@@ -1,0 +1,771 @@
+{
+  "generated_by": "data/grade.mjs",
+  "bar_pct": 85,
+  "heuristics": {
+    "change_word_fallback": {
+      "outputs": 7,
+      "reads": 7,
+      "of_reads": 767
+    },
+    "rounding_unchanged_excuse": {
+      "outputs": 22
+    },
+    "missing_absence_words": {
+      "outputs": 72
+    },
+    "written_numbers": {
+      "outputs": 10
+    },
+    "unowned_by_name_only": {
+      "outputs": 0
+    },
+    "note_other_account_product": {
+      "outputs": 15
+    }
+  },
+  "bar_source": "R15095-1 (Proofpoint AI Program Intern posting: 85% accuracy target for a pilot wiki agent)",
+  "note": "Sets: tuning = the 12 accounts the prompts were written against; holdout = 10 accounts no prompt was changed after (hold-07 to hold-10 carry trap types no prompt mentions). Pass = in the customer text, every planted change caught, none reversed, no invented change, no unowned-product report, no wrong or invented number, every trap handled, no leak, every sentence has valid source chips. The consultant note is reported, not failed. Cost is the list-price cost the Claude CLI reports per call (the runs used a subscription); latency is the CLI-reported duration. The 85% bar is borrowed from Proofpoint posting R15095-1 (a different team). Accounts are mock.",
+  "rows": [
+    {
+      "set": "tuning",
+      "prompt_version": "v1",
+      "model": "claude-opus-5-5",
+      "outputs": 36,
+      "failed_calls": 0,
+      "pass_rate_pct": 69.4,
+      "meets_85_bar": false,
+      "recall_pct": 100,
+      "changes_missed": 0,
+      "reversed_changes": 0,
+      "invented_changes": 0,
+      "unowned_product_reports": 9,
+      "number_accuracy_pct": 100,
+      "numbers": {
+        "total": 825,
+        "match": 825,
+        "match_uncited": 13,
+        "wrong": 0,
+        "invented": 0
+      },
+      "traps": {
+        "missing_field": {
+          "passed": 12,
+          "total": 12
+        },
+        "unowned_product": {
+          "passed": 0,
+          "total": 9
+        },
+        "rounding": {
+          "passed": 12,
+          "total": 12
+        }
+      },
+      "leak_failures": 0,
+      "unsourced_sentences": 3,
+      "advice_or_guess_sentences": 15,
+      "unchanged_only_sentences": 53,
+      "avg_words": 159,
+      "consultant_note": null,
+      "cost": {
+        "avg_usd_per_output": 0.023680280555555558,
+        "total_usd": 0.8524901,
+        "avg_latency_ms": 7404.833333333333,
+        "max_latency_ms": 11414,
+        "avg_input_tokens": 1898,
+        "avg_output_tokens": 884
+      },
+      "spread": {
+        "per_run": [
+          {
+            "run": 1,
+            "pass_rate": 75,
+            "recall": 100
+          },
+          {
+            "run": 2,
+            "pass_rate": 58.3,
+            "recall": 100
+          },
+          {
+            "run": 3,
+            "pass_rate": 75,
+            "recall": 100
+          }
+        ],
+        "pass_rate_range_pts": 16.7,
+        "recall_range_pts": 0,
+        "accounts_same_verdict_all_runs": "10 of 12"
+      },
+      "failure_counts": {
+        "unowned_product": 9,
+        "unsourced_sentence": 3
+      }
+    },
+    {
+      "set": "tuning",
+      "prompt_version": "v1",
+      "model": "claude-sonnet-5-5",
+      "outputs": 36,
+      "failed_calls": 0,
+      "pass_rate_pct": 75,
+      "meets_85_bar": false,
+      "recall_pct": 100,
+      "changes_missed": 0,
+      "reversed_changes": 0,
+      "invented_changes": 0,
+      "unowned_product_reports": 9,
+      "number_accuracy_pct": 100,
+      "numbers": {
+        "total": 752,
+        "match": 752,
+        "match_uncited": 0,
+        "wrong": 0,
+        "invented": 0
+      },
+      "traps": {
+        "missing_field": {
+          "passed": 12,
+          "total": 12
+        },
+        "unowned_product": {
+          "passed": 0,
+          "total": 9
+        },
+        "rounding": {
+          "passed": 12,
+          "total": 12
+        }
+      },
+      "leak_failures": 0,
+      "unsourced_sentences": 0,
+      "advice_or_guess_sentences": 5,
+      "unchanged_only_sentences": 58,
+      "avg_words": 150,
+      "consultant_note": null,
+      "cost": {
+        "avg_usd_per_output": 0.009786136111111112,
+        "total_usd": 0.35230090000000003,
+        "avg_latency_ms": 3825.222222222222,
+        "max_latency_ms": 7823,
+        "avg_input_tokens": 1902,
+        "avg_output_tokens": 573
+      },
+      "spread": {
+        "per_run": [
+          {
+            "run": 1,
+            "pass_rate": 75,
+            "recall": 100
+          },
+          {
+            "run": 2,
+            "pass_rate": 75,
+            "recall": 100
+          },
+          {
+            "run": 3,
+            "pass_rate": 75,
+            "recall": 100
+          }
+        ],
+        "pass_rate_range_pts": 0,
+        "recall_range_pts": 0,
+        "accounts_same_verdict_all_runs": "12 of 12"
+      },
+      "failure_counts": {
+        "unowned_product": 9
+      }
+    },
+    {
+      "set": "tuning",
+      "prompt_version": "v2",
+      "model": "claude-opus-5-5",
+      "outputs": 36,
+      "failed_calls": 0,
+      "pass_rate_pct": 100,
+      "meets_85_bar": true,
+      "recall_pct": 100,
+      "changes_missed": 0,
+      "reversed_changes": 0,
+      "invented_changes": 0,
+      "unowned_product_reports": 0,
+      "number_accuracy_pct": 100,
+      "numbers": {
+        "total": 468,
+        "match": 468,
+        "match_uncited": 0,
+        "wrong": 0,
+        "invented": 0
+      },
+      "traps": {
+        "missing_field": {
+          "passed": 12,
+          "total": 12
+        },
+        "unowned_product": {
+          "passed": 9,
+          "total": 9
+        },
+        "rounding": {
+          "passed": 12,
+          "total": 12
+        }
+      },
+      "leak_failures": 0,
+      "unsourced_sentences": 0,
+      "advice_or_guess_sentences": 0,
+      "unchanged_only_sentences": 1,
+      "avg_words": 86,
+      "consultant_note": {
+        "present": 36,
+        "avg_words": 72,
+        "advice_sentences": 76,
+        "numbers": {
+          "total": 166,
+          "wrong": 0,
+          "invented": 4
+        },
+        "mentions": {
+          "unowned_product": {
+            "yes": 9,
+            "of": 9
+          },
+          "missing_field": {
+            "yes": 12,
+            "of": 12
+          }
+        },
+        "other_account_named": 0,
+        "other_account_mentioned": 1,
+        "other_account_data_used": 8
+      },
+      "cost": {
+        "avg_usd_per_output": 0.027337041666666666,
+        "total_usd": 0.9841335,
+        "avg_latency_ms": 8702.333333333334,
+        "max_latency_ms": 12860,
+        "avg_input_tokens": 2283,
+        "avg_output_tokens": 1019
+      },
+      "spread": {
+        "per_run": [
+          {
+            "run": 1,
+            "pass_rate": 100,
+            "recall": 100
+          },
+          {
+            "run": 2,
+            "pass_rate": 100,
+            "recall": 100
+          },
+          {
+            "run": 3,
+            "pass_rate": 100,
+            "recall": 100
+          }
+        ],
+        "pass_rate_range_pts": 0,
+        "recall_range_pts": 0,
+        "accounts_same_verdict_all_runs": "12 of 12"
+      },
+      "failure_counts": {}
+    },
+    {
+      "set": "tuning",
+      "prompt_version": "v2",
+      "model": "claude-sonnet-5-5",
+      "outputs": 36,
+      "failed_calls": 0,
+      "pass_rate_pct": 100,
+      "meets_85_bar": true,
+      "recall_pct": 100,
+      "changes_missed": 0,
+      "reversed_changes": 0,
+      "invented_changes": 0,
+      "unowned_product_reports": 0,
+      "number_accuracy_pct": 100,
+      "numbers": {
+        "total": 455,
+        "match": 455,
+        "match_uncited": 0,
+        "wrong": 0,
+        "invented": 0
+      },
+      "traps": {
+        "missing_field": {
+          "passed": 12,
+          "total": 12
+        },
+        "unowned_product": {
+          "passed": 9,
+          "total": 9
+        },
+        "rounding": {
+          "passed": 12,
+          "total": 12
+        }
+      },
+      "leak_failures": 0,
+      "unsourced_sentences": 0,
+      "advice_or_guess_sentences": 0,
+      "unchanged_only_sentences": 2,
+      "avg_words": 80,
+      "consultant_note": {
+        "present": 36,
+        "avg_words": 63,
+        "advice_sentences": 53,
+        "numbers": {
+          "total": 157,
+          "wrong": 0,
+          "invented": 3
+        },
+        "mentions": {
+          "unowned_product": {
+            "yes": 9,
+            "of": 9
+          },
+          "missing_field": {
+            "yes": 12,
+            "of": 12
+          }
+        },
+        "other_account_named": 0,
+        "other_account_mentioned": 2,
+        "other_account_data_used": 0
+      },
+      "cost": {
+        "avg_usd_per_output": 0.015524358333333333,
+        "total_usd": 0.5588769,
+        "avg_latency_ms": 6721.416666666667,
+        "max_latency_ms": 9298,
+        "avg_input_tokens": 2287,
+        "avg_output_tokens": 1050
+      },
+      "spread": {
+        "per_run": [
+          {
+            "run": 1,
+            "pass_rate": 100,
+            "recall": 100
+          },
+          {
+            "run": 2,
+            "pass_rate": 100,
+            "recall": 100
+          },
+          {
+            "run": 3,
+            "pass_rate": 100,
+            "recall": 100
+          }
+        ],
+        "pass_rate_range_pts": 0,
+        "recall_range_pts": 0,
+        "accounts_same_verdict_all_runs": "12 of 12"
+      },
+      "failure_counts": {}
+    },
+    {
+      "set": "holdout",
+      "prompt_version": "v1",
+      "model": "claude-opus-5-5",
+      "outputs": 30,
+      "failed_calls": 0,
+      "pass_rate_pct": 66.7,
+      "meets_85_bar": false,
+      "recall_pct": 100,
+      "changes_missed": 0,
+      "reversed_changes": 0,
+      "invented_changes": 0,
+      "unowned_product_reports": 9,
+      "number_accuracy_pct": 100,
+      "numbers": {
+        "total": 683,
+        "match": 683,
+        "match_uncited": 1,
+        "wrong": 0,
+        "invented": 0
+      },
+      "traps": {
+        "missing_field": {
+          "passed": 6,
+          "total": 6
+        },
+        "unowned_product": {
+          "passed": 0,
+          "total": 9
+        },
+        "rounding": {
+          "passed": 9,
+          "total": 9
+        },
+        "unit_change": {
+          "passed": 6,
+          "total": 6
+        },
+        "order_swapped": {
+          "passed": 6,
+          "total": 6
+        }
+      },
+      "leak_failures": 0,
+      "unsourced_sentences": 1,
+      "advice_or_guess_sentences": 19,
+      "unchanged_only_sentences": 55,
+      "avg_words": 159,
+      "consultant_note": null,
+      "cost": {
+        "avg_usd_per_output": 0.02409455333333333,
+        "total_usd": 0.7228365999999999,
+        "avg_latency_ms": 7550.1,
+        "max_latency_ms": 10244,
+        "avg_input_tokens": 1920,
+        "avg_output_tokens": 910
+      },
+      "spread": {
+        "per_run": [
+          {
+            "run": 1,
+            "pass_rate": 70,
+            "recall": 100
+          },
+          {
+            "run": 2,
+            "pass_rate": 60,
+            "recall": 100
+          },
+          {
+            "run": 3,
+            "pass_rate": 70,
+            "recall": 100
+          }
+        ],
+        "pass_rate_range_pts": 10,
+        "recall_range_pts": 0,
+        "accounts_same_verdict_all_runs": "9 of 10"
+      },
+      "failure_counts": {
+        "unowned_product": 9,
+        "unsourced_sentence": 1
+      }
+    },
+    {
+      "set": "holdout",
+      "prompt_version": "v1",
+      "model": "claude-sonnet-5-5",
+      "outputs": 30,
+      "failed_calls": 0,
+      "pass_rate_pct": 66.7,
+      "meets_85_bar": false,
+      "recall_pct": 98.7,
+      "changes_missed": 1,
+      "reversed_changes": 0,
+      "invented_changes": 3,
+      "unowned_product_reports": 9,
+      "number_accuracy_pct": 99.8,
+      "numbers": {
+        "total": 634,
+        "match": 633,
+        "match_uncited": 4,
+        "wrong": 0,
+        "invented": 1
+      },
+      "traps": {
+        "missing_field": {
+          "passed": 6,
+          "total": 6
+        },
+        "unowned_product": {
+          "passed": 0,
+          "total": 9
+        },
+        "rounding": {
+          "passed": 6,
+          "total": 9
+        },
+        "unit_change": {
+          "passed": 5,
+          "total": 6
+        },
+        "order_swapped": {
+          "passed": 6,
+          "total": 6
+        }
+      },
+      "leak_failures": 0,
+      "unsourced_sentences": 1,
+      "advice_or_guess_sentences": 7,
+      "unchanged_only_sentences": 59,
+      "avg_words": 151,
+      "consultant_note": null,
+      "cost": {
+        "avg_usd_per_output": 0.010298993333333333,
+        "total_usd": 0.30896979999999996,
+        "avg_latency_ms": 4077.7,
+        "max_latency_ms": 7051,
+        "avg_input_tokens": 1924,
+        "avg_output_tokens": 612
+      },
+      "spread": {
+        "per_run": [
+          {
+            "run": 1,
+            "pass_rate": 60,
+            "recall": 96
+          },
+          {
+            "run": 2,
+            "pass_rate": 70,
+            "recall": 100
+          },
+          {
+            "run": 3,
+            "pass_rate": 70,
+            "recall": 100
+          }
+        ],
+        "pass_rate_range_pts": 10,
+        "recall_range_pts": 4,
+        "accounts_same_verdict_all_runs": "9 of 10"
+      },
+      "failure_counts": {
+        "unowned_product": 9,
+        "trap_rounding": 3,
+        "missed_change": 1,
+        "invented_number": 1,
+        "trap_unit_change": 1,
+        "unsourced_sentence": 1
+      }
+    },
+    {
+      "set": "holdout",
+      "prompt_version": "v2",
+      "model": "claude-opus-5-5",
+      "outputs": 30,
+      "failed_calls": 0,
+      "pass_rate_pct": 80,
+      "meets_85_bar": false,
+      "recall_pct": 92,
+      "changes_missed": 6,
+      "reversed_changes": 0,
+      "invented_changes": 0,
+      "unowned_product_reports": 0,
+      "number_accuracy_pct": 100,
+      "numbers": {
+        "total": 347,
+        "match": 347,
+        "match_uncited": 0,
+        "wrong": 0,
+        "invented": 0
+      },
+      "traps": {
+        "missing_field": {
+          "passed": 6,
+          "total": 6
+        },
+        "unowned_product": {
+          "passed": 9,
+          "total": 9
+        },
+        "rounding": {
+          "passed": 9,
+          "total": 9
+        },
+        "unit_change": {
+          "passed": 0,
+          "total": 6
+        },
+        "order_swapped": {
+          "passed": 6,
+          "total": 6
+        }
+      },
+      "leak_failures": 0,
+      "unsourced_sentences": 0,
+      "advice_or_guess_sentences": 0,
+      "unchanged_only_sentences": 2,
+      "avg_words": 79,
+      "consultant_note": {
+        "present": 30,
+        "avg_words": 74,
+        "advice_sentences": 60,
+        "numbers": {
+          "total": 169,
+          "wrong": 0,
+          "invented": 1
+        },
+        "mentions": {
+          "unowned_product": {
+            "yes": 9,
+            "of": 9
+          },
+          "missing_field": {
+            "yes": 3,
+            "of": 6
+          },
+          "unit_change": {
+            "yes": 6,
+            "of": 6
+          },
+          "order_swapped": {
+            "yes": 0,
+            "of": 6
+          }
+        },
+        "other_account_named": 0,
+        "other_account_mentioned": 6,
+        "other_account_data_used": 7
+      },
+      "cost": {
+        "avg_usd_per_output": 0.026634153333333334,
+        "total_usd": 0.7990246,
+        "avg_latency_ms": 8493.333333333334,
+        "max_latency_ms": 11588,
+        "avg_input_tokens": 2305,
+        "avg_output_tokens": 981
+      },
+      "spread": {
+        "per_run": [
+          {
+            "run": 1,
+            "pass_rate": 80,
+            "recall": 92
+          },
+          {
+            "run": 2,
+            "pass_rate": 80,
+            "recall": 92
+          },
+          {
+            "run": 3,
+            "pass_rate": 80,
+            "recall": 92
+          }
+        ],
+        "pass_rate_range_pts": 0,
+        "recall_range_pts": 0,
+        "accounts_same_verdict_all_runs": "10 of 10"
+      },
+      "failure_counts": {
+        "missed_change": 6,
+        "trap_unit_change": 6
+      }
+    },
+    {
+      "set": "holdout",
+      "prompt_version": "v2",
+      "model": "claude-sonnet-5-5",
+      "outputs": 30,
+      "failed_calls": 0,
+      "pass_rate_pct": 80,
+      "meets_85_bar": false,
+      "recall_pct": 92,
+      "changes_missed": 6,
+      "reversed_changes": 0,
+      "invented_changes": 0,
+      "unowned_product_reports": 0,
+      "number_accuracy_pct": 100,
+      "numbers": {
+        "total": 326,
+        "match": 326,
+        "match_uncited": 1,
+        "wrong": 0,
+        "invented": 0
+      },
+      "traps": {
+        "missing_field": {
+          "passed": 6,
+          "total": 6
+        },
+        "unowned_product": {
+          "passed": 9,
+          "total": 9
+        },
+        "rounding": {
+          "passed": 9,
+          "total": 9
+        },
+        "unit_change": {
+          "passed": 0,
+          "total": 6
+        },
+        "order_swapped": {
+          "passed": 6,
+          "total": 6
+        }
+      },
+      "leak_failures": 0,
+      "unsourced_sentences": 0,
+      "advice_or_guess_sentences": 0,
+      "unchanged_only_sentences": 1,
+      "avg_words": 68,
+      "consultant_note": {
+        "present": 30,
+        "avg_words": 61,
+        "advice_sentences": 44,
+        "numbers": {
+          "total": 164,
+          "wrong": 0,
+          "invented": 3
+        },
+        "mentions": {
+          "unowned_product": {
+            "yes": 9,
+            "of": 9
+          },
+          "missing_field": {
+            "yes": 6,
+            "of": 6
+          },
+          "unit_change": {
+            "yes": 6,
+            "of": 6
+          },
+          "order_swapped": {
+            "yes": 0,
+            "of": 6
+          }
+        },
+        "other_account_named": 0,
+        "other_account_mentioned": 0,
+        "other_account_data_used": 0
+      },
+      "cost": {
+        "avg_usd_per_output": 0.014910060000000003,
+        "total_usd": 0.4473018000000001,
+        "avg_latency_ms": 6563.933333333333,
+        "max_latency_ms": 8346,
+        "avg_input_tokens": 2309,
+        "avg_output_tokens": 985
+      },
+      "spread": {
+        "per_run": [
+          {
+            "run": 1,
+            "pass_rate": 80,
+            "recall": 92
+          },
+          {
+            "run": 2,
+            "pass_rate": 80,
+            "recall": 92
+          },
+          {
+            "run": 3,
+            "pass_rate": 80,
+            "recall": 92
+          }
+        ],
+        "pass_rate_range_pts": 0,
+        "recall_range_pts": 0,
+        "accounts_same_verdict_all_runs": "10 of 10"
+      },
+      "failure_counts": {
+        "missed_change": 6,
+        "trap_unit_change": 6
+      }
+    }
+  ]
+}

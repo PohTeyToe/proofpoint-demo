@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-03",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 1,
+  "timestamp": "2026-12-11T14:55:51.965Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:55:45.990Z",
+      "finished_at": "2026-12-11T14:55:51.965Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 5975,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "8dab01763c1aebc9c532d32e64fb500c8a08c65d1db60d4efb2aa14bd498eeac",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.021285,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 768,
+      "cache_read_input_tokens": 1140,
+      "cache_creation_input_tokens": 3981,
+      "costUSD": 0.021285
+    }
+  },
+  "duration_ms": 5040,
+  "duration_api_ms": 5923,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 742,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 2351
+  },
+  "stop_reason": "end_turn",
+  "output": "The phishing click rate in awareness testing fell from 9.6% to 6.5%. [awareness.phish_click_rate]\n\nUser-reported messages in the last 30 days rose from 386 to 448. [usage.user_reported_30d]\n\nAllow list entries grew from 261 to 587. [policy.allow_list_entries]\n\nMessages scanned in the last 30 days rose from 13,409,728 to 13,825,430. [usage.messages_scanned_30d]\n\nMessages quarantined in the last 30 days rose from 303,060 to 320,637. [usage.quarantined_30d]\n\nConsultant note: Allow list entries more than doubled, so it is worth reviewing them with the customer. Only 1 of 10 domains has DMARC, and DKIM pass rate is 83.6%, so email authentication is a good topic to raise. Training completion stayed at 73.9% while the click rate dropped. DLP is not licensed, but it shows incidents falling from 163 to 126 in discovery mode, which could start a sales conversation."
+}

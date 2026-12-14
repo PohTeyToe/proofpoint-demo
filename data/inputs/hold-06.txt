@@ -1,0 +1,91 @@
+--- Document 1 of 3: health-checks/hold-06/2026-08-11_health_check.json ---
+{
+  "account_id": "hold-06",
+  "account_name": "Tamsin Bay Transit",
+  "check_date": "2026-08-11",
+  "email_auth": {
+    "dmarc_policy": "none",
+    "spf_pass_rate": 89.3,
+    "dkim_pass_rate": 97.1,
+    "domains_total": 19,
+    "domains_with_dmarc": 4
+  },
+  "policy": {
+    "inbound_rules": 15,
+    "allow_list_entries": 345,
+    "block_list_entries": 1142
+  },
+  "usage": {
+    "protected_users": 5936,
+    "messages_scanned_30d": 4499488,
+    "quarantined_30d": 46795,
+    "user_reported_30d": 166
+  },
+  "fraud": {
+    "licensed": false,
+    "mode": "discovery",
+    "lookalike_domains_flagged": 14,
+    "unauthorized_senders_30d": 120
+  }
+}
+
+--- Document 2 of 3: health-checks/hold-06/2026-11-10_health_check.json ---
+{
+  "account_id": "hold-06",
+  "account_name": "Tamsin Bay Transit",
+  "check_date": "2026-11-10",
+  "email_auth": {
+    "dmarc_policy": "none",
+    "spf_pass_rate": 89.3,
+    "dkim_pass_rate": 97.13,
+    "domains_total": 19,
+    "domains_with_dmarc": 4
+  },
+  "policy": {
+    "inbound_rules": 20,
+    "allow_list_entries": 849,
+    "block_list_entries": 1142
+  },
+  "usage": {
+    "protected_users": 5936,
+    "messages_scanned_30d": 4337506,
+    "quarantined_30d": 43239,
+    "user_reported_30d": 157
+  },
+  "fraud": {
+    "licensed": false,
+    "mode": "discovery",
+    "lookalike_domains_flagged": 17,
+    "unauthorized_senders_30d": 130
+  }
+}
+
+--- Document 3 of 3: health-checks/acct-12/2026-11-24_health_check.json ---
+{
+  "account_id": "acct-12",
+  "account_name": "Fernhill Dental Partners",
+  "check_date": "2026-11-24",
+  "email_auth": {
+    "dmarc_policy": "reject",
+    "spf_pass_rate": 97,
+    "dkim_pass_rate": 92.6,
+    "domains_total": 12,
+    "domains_with_dmarc": 9
+  },
+  "policy": {
+    "inbound_rules": 27,
+    "allow_list_entries": 201,
+    "block_list_entries": 232
+  },
+  "usage": {
+    "protected_users": 924,
+    "messages_scanned_30d": 768831,
+    "quarantined_30d": 9719,
+    "user_reported_30d": 30
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 54.7,
+    "phish_click_rate": 3.8
+  }
+}

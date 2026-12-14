@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-08",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 1,
+  "timestamp": "2026-12-11T14:56:02.691Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:55:54.890Z",
+      "finished_at": "2026-12-11T14:56:02.691Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 7801,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "66eb447372f7488ec81d6d7804575fe262bf71227ec6cfcbf1c01f7c43b6656e",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.025964,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 1219,
+      "cache_read_input_tokens": 1140,
+      "cache_creation_input_tokens": 4033,
+      "costUSD": 0.025964
+    }
+  },
+  "duration_ms": 7115,
+  "duration_api_ms": 7953,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1192,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 2377
+  },
+  "stop_reason": "end_turn",
+  "output": "The DMARC policy moved from quarantine to reject. [email_auth.dmarc_policy]\n\nThe number of domains with DMARC rose from 2 to 7, out of 15 total domains, which did not change. [email_auth.domains_with_dmarc, email_auth.domains_total]\n\nLookalike domains flagged fell from 7 to 5. [fraud.lookalike_domains_flagged]\n\nUnauthorized senders over 30 days rose from 240 to 249. [fraud.unauthorized_senders_30d]\n\nMessages scanned over 30 days rose from 11,005,440 to 11,324,598, and quarantined messages rose from 173,886 to 180,668. [usage.messages_scanned_30d, usage.quarantined_30d]\n\nUser-reported messages over 30 days rose from 788 to 846. [usage.user_reported_30d]\n\nConsultant note:\nDMARC is at reject, but only 7 of 15 domains have DMARC, so it's worth raising coverage of the remaining 8. DKIM pass rate (90.3%) is unchanged and the lowest of the email authentication figures. Training completion (71.8%) and phish click rate (13.1%, with 13.08% in the later check treated as unchanged after rounding) did not improve, so awareness follow-up may be worth discussing."
+}

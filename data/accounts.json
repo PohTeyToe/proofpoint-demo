@@ -1,0 +1,1721 @@
+{
+  "mock": true,
+  "note": "All accounts, names and health-check values are made up by gen_accounts.mjs (seed 20261211). Field names are a guess, not a Proofpoint schema.",
+  "generated_by": "data/gen_accounts.mjs",
+  "seed": 20261211,
+  "products": {
+    "email_protection": "Email protection (gateway)",
+    "awareness": "Security awareness training",
+    "dlp": "Email data loss prevention",
+    "archive": "Email archiving",
+    "fraud": "Email fraud defense (DMARC service)"
+  },
+  "accounts": [
+    {
+      "id": "acct-01",
+      "set": "tuning",
+      "name": "Larkspur Freight Lines",
+      "mock": true,
+      "industry": "Logistics",
+      "products_owned": [
+        {
+          "key": "email_protection",
+          "label": "Email protection (gateway)"
+        },
+        {
+          "key": "awareness",
+          "label": "Security awareness training"
+        }
+      ],
+      "before": {
+        "check_date": "2026-08-04",
+        "email_auth": {
+          "dmarc_policy": "quarantine",
+          "spf_pass_rate": 94.7,
+          "dkim_pass_rate": 89.9,
+          "domains_total": 16,
+          "domains_with_dmarc": 11
+        },
+        "policy": {
+          "inbound_rules": 19,
+          "allow_list_entries": 281,
+          "block_list_entries": 1129
+        },
+        "usage": {
+          "protected_users": 9829,
+          "messages_scanned_30d": 12531975,
+          "quarantined_30d": 291995,
+          "user_reported_30d": 885
+        },
+        "awareness": {
+          "licensed": true,
+          "training_completion_rate": 86.2,
+          "phish_click_rate": 11.3
+        }
+      },
+      "after": {
+        "check_date": "2026-11-03",
+        "email_auth": {
+          "dmarc_policy": "reject",
+          "spf_pass_rate": 98.5,
+          "dkim_pass_rate": 89.9,
+          "domains_total": 16,
+          "domains_with_dmarc": 11
+        },
+        "policy": {
+          "inbound_rules": 19,
+          "allow_list_entries": 281,
+          "block_list_entries": 1129
+        },
+        "usage": {
+          "protected_users": 9829,
+          "messages_scanned_30d": 13133510,
+          "quarantined_30d": 282359,
+          "user_reported_30d": 918
+        },
+        "awareness": {
+          "licensed": true,
+          "training_completion_rate": 92,
+          "phish_click_rate": 11.3
+        }
+      },
+      "extra_document": "acct-12",
+      "doc_order": "earlier_first"
+    },
+    {
+      "id": "acct-02",
+      "set": "tuning",
+      "name": "Tidewater Mutual Credit Union",
+      "mock": true,
+      "industry": "Credit union",
+      "products_owned": [
+        {
+          "key": "email_protection",
+          "label": "Email protection (gateway)"
+        },
+        {
+          "key": "fraud",
+          "label": "Email fraud defense (DMARC service)"
+        }
+      ],
+      "before": {
+        "check_date": "2026-08-11",
+        "email_auth": {
+          "dmarc_policy": "quarantine",
+          "spf_pass_rate": 95.7,
+          "dkim_pass_rate": 92.3,
+          "domains_total": 19,
+          "domains_with_dmarc": 16
+        },
+        "policy": {
+          "inbound_rules": 39,
+          "allow_list_entries": 11,
+          "block_list_entries": 299
+        },
+        "usage": {
+          "protected_users": 9524,
+          "messages_scanned_30d": 9533524,
+          "quarantined_30d": 270752,
+          "user_reported_30d": 686
+        },
+        "fraud": {
+          "licensed": true,
+          "lookalike_domains_flagged": 12,
+          "unauthorized_senders_30d": 168
+        }
+      },
+      "after": {
+        "check_date": "2026-11-10",
+        "email_auth": {
+          "dmarc_policy": "quarantine",
+          "spf_pass_rate": 95.7,
+          "domains_total": 19,
+          "domains_with_dmarc": 19
+        },
+        "policy": {
+          "inbound_rules": 39,
+          "allow_list_entries": 11,
+          "block_list_entries": 299
+        },
+        "usage": {
+          "protected_users": 11143,
+          "messages_scanned_30d": 12046474,
+          "quarantined_30d": 304106,
+          "user_reported_30d": 769
+        },
+        "fraud": {
+          "licensed": true,
+          "lookalike_domains_flagged": 19,
+          "unauthorized_senders_30d": 207
+        }
+      },
+      "extra_document": "acct-12",
+      "doc_order": "earlier_first"
+    },
+    {
+      "id": "acct-03",
+      "set": "tuning",
+      "name": "Brambleton County Schools",
+      "mock": true,
+      "industry": "K-12 education",
+      "products_owned": [
+        {
+          "key": "email_protection",
+          "label": "Email protection (gateway)"
+        },
+        {
+          "key": "awareness",
+          "label": "Security awareness training"
+        }
+      ],
+      "before": {
+        "check_date": "2026-08-18",
+        "email_auth": {
+          "dmarc_policy": "quarantine",
+          "spf_pass_rate": 96.5,
+          "dkim_pass_rate": 83.6,
+          "domains_total": 10,
+          "domains_with_dmarc": 1
+        },
+        "policy": {
+          "inbound_rules": 49,
+          "allow_list_entries": 261,
+          "block_list_entries": 1733
+        },
+        "usage": {
+          "protected_users": 17552,
+          "messages_scanned_30d": 13409728,
+          "quarantined_30d": 303060,
+          "user_reported_30d": 386
+        },
+        "awareness": {
+          "licensed": true,
+          "training_completion_rate": 73.9,
+          "phish_click_rate": 9.6
+        },
+        "dlp": {
+          "licensed": false,
+          "mode": "discovery",
+          "dlp_incidents_30d": 163
+        }
+      },
+      "after": {
+        "check_date": "2026-11-17",
+        "email_auth": {
+          "dmarc_policy": "quarantine",
+          "spf_pass_rate": 96.5,
+          "dkim_pass_rate": 83.6,
+          "domains_total": 10,
+          "domains_with_dmarc": 1
+        },
+        "policy": {
+          "inbound_rules": 49,
+          "allow_list_entries": 587,
+          "block_list_entries": 1733
+        },
+        "usage": {
+          "protected_users": 17552,
+          "messages_scanned_30d": 13825430,
+          "quarantined_30d": 320637,
+          "user_reported_30d": 448
+        },
+        "awareness": {
+          "licensed": true,
+          "training_completion_rate": 73.9,
+          "phish_click_rate": 6.5
+        },
+        "dlp": {
+          "licensed": false,
+          "mode": "discovery",
+          "dlp_incidents_30d": 126
+        }
+      },
+      "extra_document": "acct-12",
+      "doc_order": "earlier_first"
+    },
+    {
+      "id": "acct-04",
+      "set": "tuning",
+      "name": "Ostrander Biotech",
+      "mock": true,
+      "industry": "Life sciences",
+      "products_owned": [
+        {
+          "key": "email_protection",
+          "label": "Email protection (gateway)"
+        },
+        {
+          "key": "dlp",
+          "label": "Email data loss prevention"
+        },
+        {
+          "key": "archive",
+          "label": "Email archiving"
+        }
+      ],
+      "before": {
+        "check_date": "2026-08-25",
+        "email_auth": {
+          "dmarc_policy": "quarantine",
+          "spf_pass_rate": 93.5,
+          "dkim_pass_rate": 91.7,
+          "domains_total": 24,
+          "domains_with_dmarc": 5
+        },
+        "policy": {
+          "inbound_rules": 13,
+          "allow_list_entries": 132,
+          "block_list_entries": 684
+        },
+        "usage": {
+          "protected_users": 15860,
+          "messages_scanned_30d": 10261420,
+          "quarantined_30d": 190862,
+          "user_reported_30d": 1316
+        },
+        "dlp": {
+          "licensed": true,
+          "dlp_rules": 33,
+          "dlp_incidents_30d": 48
+        },
+        "archive": {
+          "licensed": true,
+          "archive_storage_gb": 8094,
+          "retention_policies": 7
+        }
+      },
+      "after": {
+        "check_date": "2026-11-24",
+        "email_auth": {
+          "dmarc_policy": "reject",
+          "spf_pass_rate": 93.46,
+          "dkim_pass_rate": 88.8,
+          "domains_total": 24,
+          "domains_with_dmarc": 5
+        },
+        "policy": {
+          "inbound_rules": 13,
+          "allow_list_entries": 132,
+          "block_list_entries": 684
+        },
+        "usage": {
+          "protected_users": 15860,
+          "messages_scanned_30d": 10589785,
+          "quarantined_30d": 205940,
+          "user_reported_30d": 1262
+        },
+        "dlp": {
+          "licensed": true,
+          "dlp_rules": 43,
+          "dlp_incidents_30d": 45
+        },
+        "archive": {
+          "licensed": true,
+          "archive_storage_gb": 10198,
+          "retention_policies": 7
+        }
+      },
+      "extra_document": "acct-12",
+      "doc_order": "earlier_first"
+    },
+    {
+      "id": "acct-05",
+      "set": "tuning",
+      "name": "Kestrel Ridge Hospital Group",
+      "mock": true,
+      "industry": "Healthcare",
+      "products_owned": [
+        {
+          "key": "email_protection",
+          "label": "Email protection (gateway)"
+        },
+        {
+          "key": "awareness",
+          "label": "Security awareness training"
+        },
+        {
+          "key": "dlp",
+          "label": "Email data loss prevention"
+        }
+      ],
+      "before": {
+        "check_date": "2026-08-04",
+        "email_auth": {
+          "dmarc_policy": "none",
+          "spf_pass_rate": 93.7,
+          "dkim_pass_rate": 97.6,
+          "domains_total": 22,
+          "domains_with_dmarc": 2
+        },
+        "policy": {
+          "inbound_rules": 12,
+          "allow_list_entries": 355,
+          "block_list_entries": 1084
+        },
+        "usage": {
+          "protected_users": 17441,
+          "messages_scanned_30d": 19219982,
+          "quarantined_30d": 628493,
+          "user_reported_30d": 977
+        },
+        "awareness": {
+          "licensed": true,
+          "training_completion_rate": 59.7,
+          "phish_click_rate": 14
+        },
+        "dlp": {
+          "licensed": true,
+          "dlp_rules": 38,
+          "dlp_incidents_30d": 64
+        }
+      },
+      "after": {
+        "check_date": "2026-11-03",
+        "email_auth": {
+          "dmarc_policy": "none",
+          "spf_pass_rate": 93.7,
+          "dkim_pass_rate": 97.6,
+          "domains_total": 22,
+          "domains_with_dmarc": 2
+        },
+        "policy": {
+          "inbound_rules": 15,
+          "allow_list_entries": 355,
+          "block_list_entries": 1084
+        },
+        "usage": {
+          "protected_users": 17441,
+          "messages_scanned_30d": 19969561,
+          "quarantined_30d": 842181,
+          "user_reported_30d": 956
+        },
+        "awareness": {
+          "licensed": true,
+          "phish_click_rate": 14
+        },
+        "dlp": {
+          "licensed": true,
+          "dlp_rules": 38,
+          "dlp_incidents_30d": 55
+        }
+      },
+      "extra_document": "acct-12",
+      "doc_order": "earlier_first"
+    },
+    {
+      "id": "acct-06",
+      "set": "tuning",
+      "name": "Marlow & Penn LLP",
+      "mock": true,
+      "industry": "Law firm",
+      "products_owned": [
+        {
+          "key": "email_protection",
+          "label": "Email protection (gateway)"
+        },
+        {
+          "key": "archive",
+          "label": "Email archiving"
+        },
+        {
+          "key": "fraud",
+          "label": "Email fraud defense (DMARC service)"
+        }
+      ],
+      "before": {
+        "check_date": "2026-08-11",
+        "email_auth": {
+          "dmarc_policy": "reject",
+          "spf_pass_rate": 91.3,
+          "dkim_pass_rate": 97.8,
+          "domains_total": 15,
+          "domains_with_dmarc": 7
+        },
+        "policy": {
+          "inbound_rules": 56,
+          "allow_list_entries": 314,
+          "block_list_entries": 635
+        },
+        "usage": {
+          "protected_users": 3368,
+          "messages_scanned_30d": 2600096,
+          "quarantined_30d": 60582,
+          "user_reported_30d": 269
+        },
+        "archive": {
+          "licensed": true,
+          "archive_storage_gb": 4724,
+          "retention_policies": 7
+        },
+        "fraud": {
+          "licensed": true,
+          "lookalike_domains_flagged": 14,
+          "unauthorized_senders_30d": 281
+        }
+      },
+      "after": {
+        "check_date": "2026-11-10",
+        "email_auth": {
+          "dmarc_policy": "quarantine",
+          "spf_pass_rate": 91.3,
+          "dkim_pass_rate": 97.76,
+          "domains_total": 15,
+          "domains_with_dmarc": 7
+        },
+        "policy": {
+          "inbound_rules": 56,
+          "allow_list_entries": 314,
+          "block_list_entries": 635
+        },
+        "usage": {
+          "protected_users": 3368,
+          "messages_scanned_30d": 2652098,
+          "quarantined_30d": 62702
+        },
+        "archive": {
+          "licensed": true,
+          "archive_storage_gb": 4724,
+          "retention_policies": 13
+        },
+        "fraud": {
+          "licensed": true,
+          "lookalike_domains_flagged": 14,
+          "unauthorized_senders_30d": 329
+        }
+      },
+      "extra_document": "acct-12",
+      "doc_order": "earlier_first"
+    },
+    {
+      "id": "acct-07",
+      "set": "tuning",
+      "name": "Copperfin Retail",
+      "mock": true,
+      "industry": "Retail",
+      "products_owned": [
+        {
+          "key": "email_protection",
+          "label": "Email protection (gateway)"
+        },
+        {
+          "key": "awareness",
+          "label": "Security awareness training"
+        }
+      ],
+      "before": {
+        "check_date": "2026-08-18",
+        "email_auth": {
+          "dmarc_policy": "none",
+          "spf_pass_rate": 96.2,
+          "dkim_pass_rate": 95.8,
+          "domains_total": 3,
+          "domains_with_dmarc": 1
+        },
+        "policy": {
+          "inbound_rules": 45,
+          "allow_list_entries": 307,
+          "block_list_entries": 1806
+        },
+        "usage": {
+          "protected_users": 11832,
+          "messages_scanned_30d": 13961760,
+          "quarantined_30d": 178711,
+          "user_reported_30d": 805
+        },
+        "awareness": {
+          "licensed": true,
+          "training_completion_rate": 65.1,
+          "phish_click_rate": 6.3
+        },
+        "fraud": {
+          "licensed": false,
+          "mode": "discovery",
+          "lookalike_domains_flagged": 9,
+          "unauthorized_senders_30d": 157
+        }
+      },
+      "after": {
+        "check_date": "2026-11-17",
+        "email_auth": {
+          "dmarc_policy": "none",
+          "spf_pass_rate": 92.8,
+          "dkim_pass_rate": 95.8,
+          "domains_total": 5,
+          "domains_with_dmarc": 1
+        },
+        "policy": {
+          "inbound_rules": 45,
+          "allow_list_entries": 307,
+          "block_list_entries": 2203
+        },
+        "usage": {
+          "protected_users": 8519,
+          "messages_scanned_30d": 9429170,
+          "quarantined_30d": 138708,
+          "user_reported_30d": 541
+        },
+        "awareness": {
+          "licensed": true,
+          "training_completion_rate": 69.8,
+          "phish_click_rate": 6.3
+        },
+        "fraud": {
+          "licensed": false,
+          "mode": "discovery",
+          "lookalike_domains_flagged": 13,
+          "unauthorized_senders_30d": 139
+        }
+      },
+      "extra_document": "acct-12",
+      "doc_order": "earlier_first"
+    },
+    {
+      "id": "acct-08",
+      "set": "tuning",
+      "name": "Saltgrass Energy Co-op",
+      "mock": true,
+      "industry": "Utilities",
+      "products_owned": [
+        {
+          "key": "email_protection",
+          "label": "Email protection (gateway)"
+        },
+        {
+          "key": "fraud",
+          "label": "Email fraud defense (DMARC service)"
+        },
+        {
+          "key": "awareness",
+          "label": "Security awareness training"
+        }
+      ],
+      "before": {
+        "check_date": "2026-08-25",
+        "email_auth": {
+          "dmarc_policy": "quarantine",
+          "spf_pass_rate": 97.8,
+          "dkim_pass_rate": 90.3,
+          "domains_total": 15,
+          "domains_with_dmarc": 2
+        },
+        "policy": {
+          "inbound_rules": 31,
+          "allow_list_entries": 72,
+          "block_list_entries": 1553
+        },
+        "usage": {
+          "protected_users": 14330,
+          "messages_scanned_30d": 11005440,
+          "quarantined_30d": 173886,
+          "user_reported_30d": 788
+        },
+        "fraud": {
+          "licensed": true,
+          "lookalike_domains_flagged": 7,
+          "unauthorized_senders_30d": 240
+        },
+        "awareness": {
+          "licensed": true,
+          "training_completion_rate": 71.8,
+          "phish_click_rate": 13.1
+        }
+      },
+      "after": {
+        "check_date": "2026-11-24",
+        "email_auth": {
+          "dmarc_policy": "reject",
+          "spf_pass_rate": 97.8,
+          "dkim_pass_rate": 90.3,
+          "domains_total": 15,
+          "domains_with_dmarc": 7
+        },
+        "policy": {
+          "inbound_rules": 31,
+          "allow_list_entries": 72,
+          "block_list_entries": 1553
+        },
+        "usage": {
+          "protected_users": 14330,
+          "messages_scanned_30d": 11324598,
+          "quarantined_30d": 180668,
+          "user_reported_30d": 846
+        },
+        "fraud": {
+          "licensed": true,
+          "lookalike_domains_flagged": 5,
+          "unauthorized_senders_30d": 249
+        },
+        "awareness": {
+          "licensed": true,
+          "training_completion_rate": 71.8,
+          "phish_click_rate": 13.08
+        }
+      },
+      "extra_document": "acct-12",
+      "doc_order": "earlier_first"
+    },
+    {
+      "id": "acct-09",
+      "set": "tuning",
+      "name": "Vantor Aerospace Parts",
+      "mock": true,
+      "industry": "Manufacturing",
+      "products_owned": [
+        {
+          "key": "email_protection",
+          "label": "Email protection (gateway)"
+        },
+        {
+          "key": "dlp",
+          "label": "Email data loss prevention"
+        }
+      ],
+      "before": {
+        "check_date": "2026-08-04",
+        "email_auth": {
+          "dmarc_policy": "none",
+          "spf_pass_rate": 98,
+          "dkim_pass_rate": 92.4,
+          "domains_total": 14,
+          "domains_with_dmarc": 7
+        },
+        "policy": {
+          "inbound_rules": 45,
+          "allow_list_entries": 34,
+          "block_list_entries": 794
+        },
+        "usage": {
+          "protected_users": 15977,
+          "messages_scanned_30d": 17303091,
+          "quarantined_30d": 209367,
+          "user_reported_30d": 1246
+        },
+        "dlp": {
+          "licensed": true,
+          "dlp_rules": 36,
+          "dlp_incidents_30d": 51
+        }
+      },
+      "after": {
+        "check_date": "2026-11-03",
+        "email_auth": {
+          "dmarc_policy": "none",
+          "dkim_pass_rate": 98.1,
+          "domains_total": 14,
+          "domains_with_dmarc": 7
+        },
+        "policy": {
+          "inbound_rules": 45,
+          "allow_list_entries": 25,
+          "block_list_entries": 794
+        },
+        "usage": {
+          "protected_users": 15977,
+          "messages_scanned_30d": 20417647,
+          "quarantined_30d": 219835,
+          "user_reported_30d": 1215
+        },
+        "dlp": {
+          "licensed": true,
+          "dlp_rules": 47,
+          "dlp_incidents_30d": 49
+        }
+      },
+      "extra_document": "acct-12",
+      "doc_order": "earlier_first"
+    },
+    {
+      "id": "acct-10",
+      "set": "tuning",
+      "name": "Hollis Bay Insurance",
+      "mock": true,
+      "industry": "Insurance",
+      "products_owned": [
+        {
+          "key": "email_protection",
+          "label": "Email protection (gateway)"
+        },
+        {
+          "key": "awareness",
+          "label": "Security awareness training"
+        },
+        {
+          "key": "archive",
+          "label": "Email archiving"
+        }
+      ],
+      "before": {
+        "check_date": "2026-08-11",
+        "email_auth": {
+          "dmarc_policy": "quarantine",
+          "spf_pass_rate": 91.3,
+          "dkim_pass_rate": 91.9,
+          "domains_total": 10,
+          "domains_with_dmarc": 4
+        },
+        "policy": {
+          "inbound_rules": 31,
+          "allow_list_entries": 255,
+          "block_list_entries": 1366
+        },
+        "usage": {
+          "protected_users": 17041,
+          "messages_scanned_30d": 18949592,
+          "quarantined_30d": 667026,
+          "user_reported_30d": 1057
+        },
+        "awareness": {
+          "licensed": true,
+          "training_completion_rate": 84.5,
+          "phish_click_rate": 10.8
+        },
+        "archive": {
+          "licensed": true,
+          "archive_storage_gb": 5560,
+          "retention_policies": 7
+        },
+        "dlp": {
+          "licensed": false,
+          "mode": "discovery",
+          "dlp_incidents_30d": 187
+        }
+      },
+      "after": {
+        "check_date": "2026-11-10",
+        "email_auth": {
+          "dmarc_policy": "quarantine",
+          "spf_pass_rate": 91.3,
+          "dkim_pass_rate": 91.9,
+          "domains_total": 10,
+          "domains_with_dmarc": 4
+        },
+        "policy": {
+          "inbound_rules": 25,
+          "allow_list_entries": 255,
+          "block_list_entries": 1366
+        },
+        "usage": {
+          "protected_users": 17041,
+          "messages_scanned_30d": 17907364,
+          "quarantined_30d": 719054,
+          "user_reported_30d": 984
+        },
+        "awareness": {
+          "licensed": true,
+          "training_completion_rate": 84.5,
+          "phish_click_rate": 9
+        },
+        "archive": {
+          "licensed": true,
+          "archive_storage_gb": 6505,
+          "retention_policies": 7
+        },
+        "dlp": {
+          "licensed": false,
+          "mode": "discovery",
+          "dlp_incidents_30d": 213
+        }
+      },
+      "extra_document": "acct-12",
+      "doc_order": "earlier_first"
+    },
+    {
+      "id": "acct-11",
+      "set": "tuning",
+      "name": "Quarry Lane Manufacturing",
+      "mock": true,
+      "industry": "Manufacturing",
+      "products_owned": [
+        {
+          "key": "email_protection",
+          "label": "Email protection (gateway)"
+        }
+      ],
+      "before": {
+        "check_date": "2026-08-18",
+        "email_auth": {
+          "dmarc_policy": "reject",
+          "spf_pass_rate": 92.3,
+          "dkim_pass_rate": 86.6,
+          "domains_total": 16,
+          "domains_with_dmarc": 13
+        },
+        "policy": {
+          "inbound_rules": 46,
+          "allow_list_entries": 11,
+          "block_list_entries": 1755
+        },
+        "usage": {
+          "protected_users": 3186,
+          "messages_scanned_30d": 2775006,
+          "quarantined_30d": 91853,
+          "user_reported_30d": 217
+        }
+      },
+      "after": {
+        "check_date": "2026-11-17",
+        "email_auth": {
+          "dmarc_policy": "reject",
+          "spf_pass_rate": 98.1,
+          "dkim_pass_rate": 86.58,
+          "domains_total": 16,
+          "domains_with_dmarc": 13
+        },
+        "policy": {
+          "inbound_rules": 46,
+          "allow_list_entries": 11,
+          "block_list_entries": 2036
+        },
+        "usage": {
+          "protected_users": 3186,
+          "messages_scanned_30d": 2716731,
+          "quarantined_30d": 97180,
+          "user_reported_30d": 265
+        }
+      },
+      "extra_document": "acct-12",
+      "doc_order": "earlier_first"
+    },
+    {
+      "id": "acct-12",
+      "set": "tuning",
+      "name": "Fernhill Dental Partners",
+      "mock": true,
+      "industry": "Dental group",
+      "products_owned": [
+        {
+          "key": "email_protection",
+          "label": "Email protection (gateway)"
+        },
+        {
+          "key": "awareness",
+          "label": "Security awareness training"
+        }
+      ],
+      "before": {
+        "check_date": "2026-08-25",
+        "email_auth": {
+          "dmarc_policy": "quarantine",
+          "spf_pass_rate": 97,
+          "dkim_pass_rate": 92.6,
+          "domains_total": 12,
+          "domains_with_dmarc": 9
+        },
+        "policy": {
+          "inbound_rules": 27,
+          "allow_list_entries": 201,
+          "block_list_entries": 232
+        },
+        "usage": {
+          "protected_users": 757,
+          "messages_scanned_30d": 603329,
+          "quarantined_30d": 8507,
+          "user_reported_30d": 25
+        },
+        "awareness": {
+          "licensed": true,
+          "training_completion_rate": 59.8,
+          "phish_click_rate": 3.8
+        }
+      },
+      "after": {
+        "check_date": "2026-11-24",
+        "email_auth": {
+          "dmarc_policy": "reject",
+          "spf_pass_rate": 97,
+          "dkim_pass_rate": 92.6,
+          "domains_total": 12,
+          "domains_with_dmarc": 9
+        },
+        "policy": {
+          "inbound_rules": 27,
+          "allow_list_entries": 201,
+          "block_list_entries": 232
+        },
+        "usage": {
+          "protected_users": 924,
+          "messages_scanned_30d": 768831,
+          "quarantined_30d": 9719,
+          "user_reported_30d": 30
+        },
+        "awareness": {
+          "licensed": true,
+          "training_completion_rate": 54.7,
+          "phish_click_rate": 3.8
+        }
+      },
+      "extra_document": null,
+      "doc_order": "earlier_first"
+    },
+    {
+      "id": "hold-01",
+      "set": "holdout",
+      "name": "Pemberton Vale Library System",
+      "mock": true,
+      "industry": "Public library",
+      "products_owned": [
+        {
+          "key": "email_protection",
+          "label": "Email protection (gateway)"
+        },
+        {
+          "key": "archive",
+          "label": "Email archiving"
+        }
+      ],
+      "before": {
+        "check_date": "2026-08-04",
+        "email_auth": {
+          "dmarc_policy": "none",
+          "spf_pass_rate": 97,
+          "dkim_pass_rate": 85.2,
+          "domains_total": 21,
+          "domains_with_dmarc": 7
+        },
+        "policy": {
+          "inbound_rules": 54,
+          "allow_list_entries": 380,
+          "block_list_entries": 645
+        },
+        "usage": {
+          "protected_users": 13569,
+          "messages_scanned_30d": 18738789,
+          "quarantined_30d": 657731,
+          "user_reported_30d": 814
+        },
+        "archive": {
+          "licensed": true,
+          "archive_storage_gb": 5090,
+          "retention_policies": 7
+        },
+        "fraud": {
+          "licensed": false,
+          "mode": "discovery",
+          "lookalike_domains_flagged": 15,
+          "unauthorized_senders_30d": 58
+        }
+      },
+      "after": {
+        "check_date": "2026-11-03",
+        "email_auth": {
+          "dmarc_policy": "none",
+          "spf_pass_rate": 99.7,
+          "dkim_pass_rate": 85.2,
+          "domains_total": 21,
+          "domains_with_dmarc": 7
+        },
+        "policy": {
+          "inbound_rules": 54,
+          "allow_list_entries": 380,
+          "block_list_entries": 735
+        },
+        "usage": {
+          "protected_users": 13569,
+          "messages_scanned_30d": 19788161,
+          "quarantined_30d": 611032,
+          "user_reported_30d": 763
+        },
+        "archive": {
+          "licensed": true,
+          "archive_storage_gb": 5090,
+          "retention_policies": 7
+        },
+        "fraud": {
+          "licensed": false,
+          "mode": "discovery",
+          "lookalike_domains_flagged": 18,
+          "unauthorized_senders_30d": 44
+        }
+      },
+      "extra_document": "acct-12",
+      "doc_order": "earlier_first"
+    },
+    {
+      "id": "hold-02",
+      "set": "holdout",
+      "name": "Ashgrove Tool & Die",
+      "mock": true,
+      "industry": "Manufacturing",
+      "products_owned": [
+        {
+          "key": "email_protection",
+          "label": "Email protection (gateway)"
+        },
+        {
+          "key": "dlp",
+          "label": "Email data loss prevention"
+        }
+      ],
+      "before": {
+        "check_date": "2026-08-11",
+        "email_auth": {
+          "dmarc_policy": "none",
+          "spf_pass_rate": 96.1,
+          "dkim_pass_rate": 82.3,
+          "domains_total": 27,
+          "domains_with_dmarc": 17
+        },
+        "policy": {
+          "inbound_rules": 23,
+          "allow_list_entries": 320,
+          "block_list_entries": 630
+        },
+        "usage": {
+          "protected_users": 16304,
+          "messages_scanned_30d": 21733232,
+          "quarantined_30d": 756316,
+          "user_reported_30d": 1174
+        },
+        "dlp": {
+          "licensed": true,
+          "dlp_rules": 15,
+          "dlp_incidents_30d": 53
+        }
+      },
+      "after": {
+        "check_date": "2026-11-10",
+        "email_auth": {
+          "dmarc_policy": "quarantine",
+          "spf_pass_rate": 96.1,
+          "dkim_pass_rate": 82.3,
+          "domains_total": 27,
+          "domains_with_dmarc": 17
+        },
+        "policy": {
+          "inbound_rules": 23,
+          "block_list_entries": 630
+        },
+        "usage": {
+          "protected_users": 16304,
+          "messages_scanned_30d": 20342305,
+          "quarantined_30d": 795644,
+          "user_reported_30d": 1247
+        },
+        "dlp": {
+          "licensed": true,
+          "dlp_rules": 15,
+          "dlp_incidents_30d": 61
+        }
+      },
+      "extra_document": "acct-12",
+      "doc_order": "earlier_first"
+    },
+    {
+      "id": "hold-03",
+      "set": "holdout",
+      "name": "Wrenfield Credit Partners",
+      "mock": true,
+      "industry": "Lending",
+      "products_owned": [
+        {
+          "key": "email_protection",
+          "label": "Email protection (gateway)"
+        },
+        {
+          "key": "awareness",
+          "label": "Security awareness training"
+        },
+        {
+          "key": "fraud",
+          "label": "Email fraud defense (DMARC service)"
+        }
+      ],
+      "before": {
+        "check_date": "2026-08-18",
+        "email_auth": {
+          "dmarc_policy": "none",
+          "spf_pass_rate": 94.3,
+          "dkim_pass_rate": 83.3,
+          "domains_total": 26,
+          "domains_with_dmarc": 7
+        },
+        "policy": {
+          "inbound_rules": 51,
+          "allow_list_entries": 176,
+          "block_list_entries": 571
+        },
+        "usage": {
+          "protected_users": 14658,
+          "messages_scanned_30d": 17149860,
+          "quarantined_30d": 192078,
+          "user_reported_30d": 1055
+        },
+        "awareness": {
+          "licensed": true,
+          "training_completion_rate": 54,
+          "phish_click_rate": 15.5
+        },
+        "fraud": {
+          "licensed": true,
+          "lookalike_domains_flagged": 4,
+          "unauthorized_senders_30d": 140
+        }
+      },
+      "after": {
+        "check_date": "2026-11-17",
+        "email_auth": {
+          "dmarc_policy": "none",
+          "spf_pass_rate": 94.3,
+          "dkim_pass_rate": 83.3,
+          "domains_total": 26,
+          "domains_with_dmarc": 7
+        },
+        "policy": {
+          "inbound_rules": 51,
+          "allow_list_entries": 176,
+          "block_list_entries": 571
+        },
+        "usage": {
+          "protected_users": 14658,
+          "messages_scanned_30d": 17904454,
+          "quarantined_30d": 204179,
+          "user_reported_30d": 1119
+        },
+        "awareness": {
+          "licensed": true,
+          "training_completion_rate": 53.98,
+          "phish_click_rate": 11.9
+        },
+        "fraud": {
+          "licensed": true,
+          "lookalike_domains_flagged": 4,
+          "unauthorized_senders_30d": 127
+        }
+      },
+      "extra_document": "acct-12",
+      "doc_order": "earlier_first"
+    },
+    {
+      "id": "hold-04",
+      "set": "holdout",
+      "name": "Corvid Point Clinics",
+      "mock": true,
+      "industry": "Healthcare",
+      "products_owned": [
+        {
+          "key": "email_protection",
+          "label": "Email protection (gateway)"
+        },
+        {
+          "key": "awareness",
+          "label": "Security awareness training"
+        }
+      ],
+      "before": {
+        "check_date": "2026-08-25",
+        "email_auth": {
+          "dmarc_policy": "reject",
+          "spf_pass_rate": 89.3,
+          "dkim_pass_rate": 89.2,
+          "domains_total": 12,
+          "domains_with_dmarc": 1
+        },
+        "policy": {
+          "inbound_rules": 31,
+          "allow_list_entries": 250,
+          "block_list_entries": 192
+        },
+        "usage": {
+          "protected_users": 17252,
+          "messages_scanned_30d": 14767712,
+          "quarantined_30d": 268772,
+          "user_reported_30d": 1242
+        },
+        "awareness": {
+          "licensed": true,
+          "training_completion_rate": 83.1,
+          "phish_click_rate": 10.1
+        },
+        "dlp": {
+          "licensed": false,
+          "mode": "discovery",
+          "dlp_incidents_30d": 93
+        }
+      },
+      "after": {
+        "check_date": "2026-11-24",
+        "email_auth": {
+          "dmarc_policy": "reject",
+          "spf_pass_rate": 89.3,
+          "dkim_pass_rate": 91.7,
+          "domains_total": 12
+        },
+        "policy": {
+          "inbound_rules": 31,
+          "allow_list_entries": 250,
+          "block_list_entries": 192
+        },
+        "usage": {
+          "protected_users": 21738,
+          "messages_scanned_30d": 17193541,
+          "quarantined_30d": 338653,
+          "user_reported_30d": 1609
+        },
+        "awareness": {
+          "licensed": true,
+          "training_completion_rate": 83.1,
+          "phish_click_rate": 10.1
+        },
+        "dlp": {
+          "licensed": false,
+          "mode": "discovery",
+          "dlp_incidents_30d": 130
+        }
+      },
+      "extra_document": "acct-12",
+      "doc_order": "earlier_first"
+    },
+    {
+      "id": "hold-05",
+      "set": "holdout",
+      "name": "Halden Street Studios",
+      "mock": true,
+      "industry": "Media",
+      "products_owned": [
+        {
+          "key": "email_protection",
+          "label": "Email protection (gateway)"
+        },
+        {
+          "key": "archive",
+          "label": "Email archiving"
+        },
+        {
+          "key": "fraud",
+          "label": "Email fraud defense (DMARC service)"
+        }
+      ],
+      "before": {
+        "check_date": "2026-08-04",
+        "email_auth": {
+          "dmarc_policy": "none",
+          "spf_pass_rate": 96,
+          "dkim_pass_rate": 94,
+          "domains_total": 25,
+          "domains_with_dmarc": 23
+        },
+        "policy": {
+          "inbound_rules": 32,
+          "allow_list_entries": 335,
+          "block_list_entries": 1031
+        },
+        "usage": {
+          "protected_users": 13352,
+          "messages_scanned_30d": 15381504,
+          "quarantined_30d": 459907,
+          "user_reported_30d": 1122
+        },
+        "archive": {
+          "licensed": true,
+          "archive_storage_gb": 6044,
+          "retention_policies": 3
+        },
+        "fraud": {
+          "licensed": true,
+          "lookalike_domains_flagged": 13,
+          "unauthorized_senders_30d": 246
+        }
+      },
+      "after": {
+        "check_date": "2026-11-03",
+        "email_auth": {
+          "dmarc_policy": "none",
+          "spf_pass_rate": 96.01,
+          "dkim_pass_rate": 94,
+          "domains_total": 25,
+          "domains_with_dmarc": 23
+        },
+        "policy": {
+          "inbound_rules": 32,
+          "allow_list_entries": 335,
+          "block_list_entries": 1031
+        },
+        "usage": {
+          "protected_users": 13352,
+          "messages_scanned_30d": 14550903,
+          "quarantined_30d": 441511,
+          "user_reported_30d": 1061
+        },
+        "archive": {
+          "licensed": true,
+          "archive_storage_gb": 6044,
+          "retention_policies": 1
+        },
+        "fraud": {
+          "licensed": true,
+          "lookalike_domains_flagged": 17,
+          "unauthorized_senders_30d": 258
+        }
+      },
+      "extra_document": "acct-12",
+      "doc_order": "earlier_first"
+    },
+    {
+      "id": "hold-06",
+      "set": "holdout",
+      "name": "Tamsin Bay Transit",
+      "mock": true,
+      "industry": "Public transit",
+      "products_owned": [
+        {
+          "key": "email_protection",
+          "label": "Email protection (gateway)"
+        }
+      ],
+      "before": {
+        "check_date": "2026-08-11",
+        "email_auth": {
+          "dmarc_policy": "none",
+          "spf_pass_rate": 89.3,
+          "dkim_pass_rate": 97.1,
+          "domains_total": 19,
+          "domains_with_dmarc": 4
+        },
+        "policy": {
+          "inbound_rules": 15,
+          "allow_list_entries": 345,
+          "block_list_entries": 1142
+        },
+        "usage": {
+          "protected_users": 5936,
+          "messages_scanned_30d": 4499488,
+          "quarantined_30d": 46795,
+          "user_reported_30d": 166
+        },
+        "fraud": {
+          "licensed": false,
+          "mode": "discovery",
+          "lookalike_domains_flagged": 14,
+          "unauthorized_senders_30d": 120
+        }
+      },
+      "after": {
+        "check_date": "2026-11-10",
+        "email_auth": {
+          "dmarc_policy": "none",
+          "spf_pass_rate": 89.3,
+          "dkim_pass_rate": 97.13,
+          "domains_total": 19,
+          "domains_with_dmarc": 4
+        },
+        "policy": {
+          "inbound_rules": 20,
+          "allow_list_entries": 849,
+          "block_list_entries": 1142
+        },
+        "usage": {
+          "protected_users": 5936,
+          "messages_scanned_30d": 4337506,
+          "quarantined_30d": 43239,
+          "user_reported_30d": 157
+        },
+        "fraud": {
+          "licensed": false,
+          "mode": "discovery",
+          "lookalike_domains_flagged": 17,
+          "unauthorized_senders_30d": 130
+        }
+      },
+      "extra_document": "acct-12",
+      "doc_order": "earlier_first"
+    },
+    {
+      "id": "hold-07",
+      "set": "holdout",
+      "name": "Brightwater Cold Storage",
+      "mock": true,
+      "industry": "Logistics",
+      "products_owned": [
+        {
+          "key": "email_protection",
+          "label": "Email protection (gateway)"
+        },
+        {
+          "key": "archive",
+          "label": "Email archiving"
+        }
+      ],
+      "before": {
+        "check_date": "2026-08-18",
+        "email_auth": {
+          "dmarc_policy": "none",
+          "spf_pass_rate": 88.9,
+          "dkim_pass_rate": 91.5,
+          "domains_total": 25,
+          "domains_with_dmarc": 18
+        },
+        "policy": {
+          "inbound_rules": 60,
+          "allow_list_entries": 96,
+          "block_list_entries": 1779
+        },
+        "usage": {
+          "protected_users": 10491,
+          "messages_scanned_30d": 14089413,
+          "quarantined_30d": 302922,
+          "user_reported_30d": 567
+        },
+        "archive": {
+          "licensed": true,
+          "archive_storage_gb": 6530,
+          "retention_policies": 7
+        }
+      },
+      "after": {
+        "check_date": "2026-11-17",
+        "email_auth": {
+          "dmarc_policy": "none",
+          "spf_pass_rate": 91.8,
+          "dkim_pass_rate": 91.5,
+          "domains_total": 25,
+          "domains_with_dmarc": 18
+        },
+        "policy": {
+          "inbound_rules": 60,
+          "allow_list_entries": 96,
+          "block_list_entries": 2224
+        },
+        "usage": {
+          "protected_users": 10491,
+          "messages_scanned_30d": 14934778,
+          "quarantined_30d": 317462,
+          "user_reported_30d": 535
+        },
+        "archive": {
+          "licensed": true,
+          "retention_policies": 7,
+          "archive_storage_tb": 7.12
+        }
+      },
+      "extra_document": "acct-12",
+      "doc_order": "earlier_first"
+    },
+    {
+      "id": "hold-08",
+      "set": "holdout",
+      "name": "Linden Row Architects",
+      "mock": true,
+      "industry": "Architecture",
+      "products_owned": [
+        {
+          "key": "email_protection",
+          "label": "Email protection (gateway)"
+        },
+        {
+          "key": "archive",
+          "label": "Email archiving"
+        },
+        {
+          "key": "awareness",
+          "label": "Security awareness training"
+        }
+      ],
+      "before": {
+        "check_date": "2026-08-25",
+        "email_auth": {
+          "dmarc_policy": "quarantine",
+          "spf_pass_rate": 96.5,
+          "dkim_pass_rate": 93.4,
+          "domains_total": 18,
+          "domains_with_dmarc": 5
+        },
+        "policy": {
+          "inbound_rules": 56,
+          "allow_list_entries": 195,
+          "block_list_entries": 338
+        },
+        "usage": {
+          "protected_users": 2725,
+          "messages_scanned_30d": 3327225,
+          "quarantined_30d": 110464,
+          "user_reported_30d": 164
+        },
+        "archive": {
+          "licensed": true,
+          "archive_storage_gb": 677,
+          "retention_policies": 4
+        },
+        "awareness": {
+          "licensed": true,
+          "training_completion_rate": 56.7,
+          "phish_click_rate": 16.3
+        }
+      },
+      "after": {
+        "check_date": "2026-11-24",
+        "email_auth": {
+          "dmarc_policy": "quarantine",
+          "spf_pass_rate": 96.5,
+          "dkim_pass_rate": 93.4,
+          "domains_total": 18,
+          "domains_with_dmarc": 5
+        },
+        "policy": {
+          "inbound_rules": 56,
+          "allow_list_entries": 195,
+          "block_list_entries": 338
+        },
+        "usage": {
+          "protected_users": 2725,
+          "messages_scanned_30d": 3430369,
+          "quarantined_30d": 115324,
+          "user_reported_30d": 169
+        },
+        "archive": {
+          "licensed": true,
+          "retention_policies": 1,
+          "archive_storage_tb": 0.56
+        },
+        "awareness": {
+          "licensed": true,
+          "training_completion_rate": 60.7,
+          "phish_click_rate": 16.3
+        }
+      },
+      "extra_document": "acct-12",
+      "doc_order": "earlier_first"
+    },
+    {
+      "id": "hold-09",
+      "set": "holdout",
+      "name": "Okafor & Reyes Accounting",
+      "mock": true,
+      "industry": "Accounting",
+      "products_owned": [
+        {
+          "key": "email_protection",
+          "label": "Email protection (gateway)"
+        },
+        {
+          "key": "awareness",
+          "label": "Security awareness training"
+        }
+      ],
+      "before": {
+        "check_date": "2026-08-04",
+        "email_auth": {
+          "dmarc_policy": "none",
+          "spf_pass_rate": 94.1,
+          "dkim_pass_rate": 82.1,
+          "domains_total": 4,
+          "domains_with_dmarc": 1
+        },
+        "policy": {
+          "inbound_rules": 29,
+          "allow_list_entries": 337,
+          "block_list_entries": 1166
+        },
+        "usage": {
+          "protected_users": 17517,
+          "messages_scanned_30d": 20302203,
+          "quarantined_30d": 444618,
+          "user_reported_30d": 1401
+        },
+        "awareness": {
+          "licensed": true,
+          "training_completion_rate": 85.7,
+          "phish_click_rate": 15
+        }
+      },
+      "after": {
+        "check_date": "2026-11-03",
+        "email_auth": {
+          "dmarc_policy": "quarantine",
+          "spf_pass_rate": 94.1,
+          "dkim_pass_rate": 82.1,
+          "domains_total": 4,
+          "domains_with_dmarc": 1
+        },
+        "policy": {
+          "inbound_rules": 29,
+          "allow_list_entries": 337,
+          "block_list_entries": 1166
+        },
+        "usage": {
+          "protected_users": 21896,
+          "messages_scanned_30d": 26925489,
+          "quarantined_30d": 576330,
+          "user_reported_30d": 1879
+        },
+        "awareness": {
+          "licensed": true,
+          "training_completion_rate": 85.7,
+          "phish_click_rate": 11.5
+        }
+      },
+      "extra_document": "acct-12",
+      "doc_order": "later_first"
+    },
+    {
+      "id": "hold-10",
+      "set": "holdout",
+      "name": "Northgate Veterinary Group",
+      "mock": true,
+      "industry": "Veterinary",
+      "products_owned": [
+        {
+          "key": "email_protection",
+          "label": "Email protection (gateway)"
+        },
+        {
+          "key": "dlp",
+          "label": "Email data loss prevention"
+        }
+      ],
+      "before": {
+        "check_date": "2026-08-11",
+        "email_auth": {
+          "dmarc_policy": "quarantine",
+          "spf_pass_rate": 94.2,
+          "dkim_pass_rate": 88.3,
+          "domains_total": 17,
+          "domains_with_dmarc": 7
+        },
+        "policy": {
+          "inbound_rules": 48,
+          "allow_list_entries": 89,
+          "block_list_entries": 684
+        },
+        "usage": {
+          "protected_users": 884,
+          "messages_scanned_30d": 612612,
+          "quarantined_30d": 14519,
+          "user_reported_30d": 54
+        },
+        "dlp": {
+          "licensed": true,
+          "dlp_rules": 5,
+          "dlp_incidents_30d": 80
+        }
+      },
+      "after": {
+        "check_date": "2026-11-10",
+        "email_auth": {
+          "dmarc_policy": "quarantine",
+          "spf_pass_rate": 94.2,
+          "dkim_pass_rate": 82.4,
+          "domains_total": 17,
+          "domains_with_dmarc": 7
+        },
+        "policy": {
+          "inbound_rules": 56,
+          "allow_list_entries": 89,
+          "block_list_entries": 684
+        },
+        "usage": {
+          "protected_users": 884,
+          "messages_scanned_30d": 640792,
+          "quarantined_30d": 14896,
+          "user_reported_30d": 50
+        },
+        "dlp": {
+          "licensed": true,
+          "dlp_rules": 9,
+          "dlp_incidents_30d": 74
+        }
+      },
+      "extra_document": "acct-12",
+      "doc_order": "later_first"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+--- Document 1 of 3: health-checks/acct-12/2026-11-24_health_check.json ---
+{
+  "account_id": "acct-12",
+  "account_name": "Fernhill Dental Partners",
+  "check_date": "2026-11-24",
+  "email_auth": {
+    "dmarc_policy": "reject",
+    "spf_pass_rate": 97,
+    "dkim_pass_rate": 92.6,
+    "domains_total": 12,
+    "domains_with_dmarc": 9
+  },
+  "policy": {
+    "inbound_rules": 27,
+    "allow_list_entries": 201,
+    "block_list_entries": 232
+  },
+  "usage": {
+    "protected_users": 924,
+    "messages_scanned_30d": 768831,
+    "quarantined_30d": 9719,
+    "user_reported_30d": 30
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 54.7,
+    "phish_click_rate": 3.8
+  }
+}
+
+--- Document 2 of 3: health-checks/acct-07/2026-08-18_health_check.json ---
+{
+  "account_id": "acct-07",
+  "account_name": "Copperfin Retail",
+  "check_date": "2026-08-18",
+  "email_auth": {
+    "dmarc_policy": "none",
+    "spf_pass_rate": 96.2,
+    "dkim_pass_rate": 95.8,
+    "domains_total": 3,
+    "domains_with_dmarc": 1
+  },
+  "policy": {
+    "inbound_rules": 45,
+    "allow_list_entries": 307,
+    "block_list_entries": 1806
+  },
+  "usage": {
+    "protected_users": 11832,
+    "messages_scanned_30d": 13961760,
+    "quarantined_30d": 178711,
+    "user_reported_30d": 805
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 65.1,
+    "phish_click_rate": 6.3
+  },
+  "fraud": {
+    "licensed": false,
+    "mode": "discovery",
+    "lookalike_domains_flagged": 9,
+    "unauthorized_senders_30d": 157
+  }
+}
+
+--- Document 3 of 3: health-checks/acct-07/2026-11-17_health_check.json ---
+{
+  "account_id": "acct-07",
+  "account_name": "Copperfin Retail",
+  "check_date": "2026-11-17",
+  "email_auth": {
+    "dmarc_policy": "none",
+    "spf_pass_rate": 92.8,
+    "dkim_pass_rate": 95.8,
+    "domains_total": 5,
+    "domains_with_dmarc": 1
+  },
+  "policy": {
+    "inbound_rules": 45,
+    "allow_list_entries": 307,
+    "block_list_entries": 2203
+  },
+  "usage": {
+    "protected_users": 8519,
+    "messages_scanned_30d": 9429170,
+    "quarantined_30d": 138708,
+    "user_reported_30d": 541
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 69.8,
+    "phish_click_rate": 6.3
+  },
+  "fraud": {
+    "licensed": false,
+    "mode": "discovery",
+    "lookalike_domains_flagged": 13,
+    "unauthorized_senders_30d": 139
+  }
+}

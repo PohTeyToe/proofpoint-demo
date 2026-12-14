@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "hold-02",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 2,
+  "timestamp": "2026-12-11T15:00:21.569Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T15:00:13.916Z",
+      "finished_at": "2026-12-11T15:00:21.569Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 7653,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "d8023001875d159faf21bfc61fe4bc1e88eb7bad6e3ce61cf657b1229d852b2b",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.0114448,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 1094,
+      "cache_read_input_tokens": 4928,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0114448
+    }
+  },
+  "duration_ms": 6992,
+  "duration_api_ms": 7795,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1065,
+    "cache_read_input_tokens": 2246,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "Ashgrove Tool & Die's DMARC policy changed from none to quarantine between the two checks. [email_auth.dmarc_policy] Messages quarantined over 30 days rose from 756,316 to 795,644, even though messages scanned fell from 21,733,232 to 20,342,305. [usage.quarantined_30d, usage.messages_scanned_30d] DLP incidents over 30 days rose from 53 to 61 while the number of DLP rules stayed at 15. [dlp.dlp_incidents_30d, dlp.dlp_rules] User-reported messages over 30 days rose from 1,174 to 1,247. [usage.user_reported_30d] The later check does not include the allow list entries field. [policy.allow_list_entries]\n\nConsultant note: DMARC is now at quarantine, but only 17 of 27 domains have DMARC and DKIM pass rate is still 82.3%, so consider discussing DKIM fixes, covering the remaining domains, and a path to reject. The missing allow list field may be an export gap, so confirm it before the review. DLP incidents are trending up with no rule changes, which may be worth a rule review."
+}

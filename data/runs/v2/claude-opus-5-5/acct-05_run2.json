@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "account_id": "acct-05",
+  "model": "claude-opus-5-5",
+  "prompt_version": "v2",
+  "run": 2,
+  "timestamp": "2026-12-11T14:57:35.572Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:57:28.000Z",
+      "finished_at": "2026-12-11T14:57:35.572Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 7572,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-opus-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "fc6588a41196e78e8d883b7285ac695c04bbb0075b7cb4b1dd56e368129ec03f",
+  "model_reported": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "total_cost_usd": 0.0176614,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 4,
+      "output_tokens": 32,
+      "cache_read_input_tokens": 2768,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0006048
+    },
+    "claude-opus-5-5": {
+      "input_tokens": 2,
+      "output_tokens": 829,
+      "cache_read_input_tokens": 2343,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0170566
+    }
+  },
+  "duration_ms": 7029,
+  "duration_api_ms": 8056,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 829,
+    "cache_read_input_tokens": 2343,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "Messages quarantined in the last 30 days rose from 628,493 to 842,181, an increase of about 34%. [usage.quarantined_30d] Over the same period, messages scanned rose more modestly, from 19,219,982 to 19,969,561, so the share of scanned mail that was quarantined grew from about 3.3% to about 4.2%. [usage.messages_scanned_30d, usage.quarantined_30d] Inbound rules increased from 12 to 15. [policy.inbound_rules] DLP incidents in the last 30 days fell from 64 to 55, while the number of DLP rules stayed at 38. [dlp.dlp_incidents_30d, dlp.dlp_rules] User-reported messages in the last 30 days decreased slightly, from 977 to 956. [usage.user_reported_30d] The later check does not include the training completion rate. [awareness.training_completion_rate]\n\nConsultant note: DMARC is still set to \"none\" and covers only 2 of 22 domains, so moving toward DMARC enforcement is worth raising. The training completion rate is missing from the November export; confirm whether this is an export issue before the review. It may also help to look at what drove the rise in quarantined mail, possibly the three new inbound rules."
+}

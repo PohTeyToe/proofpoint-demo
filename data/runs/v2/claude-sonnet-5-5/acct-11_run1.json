@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-11",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 1,
+  "timestamp": "2026-12-11T14:56:09.198Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:56:02.693Z",
+      "finished_at": "2026-12-11T14:56:09.198Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 6505,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "af51e3096517ad51a7f9414ad23bdd05fae4abf9e1434a2889636b28cc33dd35",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.021803,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 934,
+      "cache_read_input_tokens": 1140,
+      "cache_creation_input_tokens": 3637,
+      "costUSD": 0.021803
+    }
+  },
+  "duration_ms": 5761,
+  "duration_api_ms": 6638,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 904,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 2163
+  },
+  "stop_reason": "end_turn",
+  "output": "Quarry Lane Manufacturing's SPF pass rate rose from 92.3% to 98.1% between the 2026-08-18 and 2026-11-17 health checks. [email_auth.spf_pass_rate]\nBlock list entries grew from 1,755 to 2,036. [policy.block_list_entries]\nMessages quarantined in the last 30 days rose from 91,853 to 97,180. [usage.quarantined_30d]\nUser-reported messages in the last 30 days rose from 217 to 265. [usage.user_reported_30d]\nMessages scanned in the last 30 days fell from 2,775,006 to 2,716,731. [usage.messages_scanned_30d]\n\nConsultant note:\nDKIM pass rate is flat at about 86.6% and is well below SPF, and 3 of 16 domains still have no DMARC, so both are worth raising. Quarantined volume rose while scanned volume fell, which is worth a look. The exports show no other products for this account to raise."
+}

@@ -1,0 +1,99 @@
+--- Document 1 of 3: health-checks/hold-08/2026-08-25_health_check.json ---
+{
+  "account_id": "hold-08",
+  "account_name": "Linden Row Architects",
+  "check_date": "2026-08-25",
+  "email_auth": {
+    "dmarc_policy": "quarantine",
+    "spf_pass_rate": 96.5,
+    "dkim_pass_rate": 93.4,
+    "domains_total": 18,
+    "domains_with_dmarc": 5
+  },
+  "policy": {
+    "inbound_rules": 56,
+    "allow_list_entries": 195,
+    "block_list_entries": 338
+  },
+  "usage": {
+    "protected_users": 2725,
+    "messages_scanned_30d": 3327225,
+    "quarantined_30d": 110464,
+    "user_reported_30d": 164
+  },
+  "archive": {
+    "licensed": true,
+    "archive_storage_gb": 677,
+    "retention_policies": 4
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 56.7,
+    "phish_click_rate": 16.3
+  }
+}
+
+--- Document 2 of 3: health-checks/acct-12/2026-11-24_health_check.json ---
+{
+  "account_id": "acct-12",
+  "account_name": "Fernhill Dental Partners",
+  "check_date": "2026-11-24",
+  "email_auth": {
+    "dmarc_policy": "reject",
+    "spf_pass_rate": 97,
+    "dkim_pass_rate": 92.6,
+    "domains_total": 12,
+    "domains_with_dmarc": 9
+  },
+  "policy": {
+    "inbound_rules": 27,
+    "allow_list_entries": 201,
+    "block_list_entries": 232
+  },
+  "usage": {
+    "protected_users": 924,
+    "messages_scanned_30d": 768831,
+    "quarantined_30d": 9719,
+    "user_reported_30d": 30
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 54.7,
+    "phish_click_rate": 3.8
+  }
+}
+
+--- Document 3 of 3: health-checks/hold-08/2026-11-24_health_check.json ---
+{
+  "account_id": "hold-08",
+  "account_name": "Linden Row Architects",
+  "check_date": "2026-11-24",
+  "email_auth": {
+    "dmarc_policy": "quarantine",
+    "spf_pass_rate": 96.5,
+    "dkim_pass_rate": 93.4,
+    "domains_total": 18,
+    "domains_with_dmarc": 5
+  },
+  "policy": {
+    "inbound_rules": 56,
+    "allow_list_entries": 195,
+    "block_list_entries": 338
+  },
+  "usage": {
+    "protected_users": 2725,
+    "messages_scanned_30d": 3430369,
+    "quarantined_30d": 115324,
+    "user_reported_30d": 169
+  },
+  "archive": {
+    "licensed": true,
+    "retention_policies": 1,
+    "archive_storage_tb": 0.56
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 60.7,
+    "phish_click_rate": 16.3
+  }
+}

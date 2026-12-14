@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "hold-01",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v1",
+  "run": 2,
+  "timestamp": "2026-12-11T14:58:32.113Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:58:28.016Z",
+      "finished_at": "2026-12-11T14:58:32.113Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 4097,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "683dcf4f28decb6b43d50b653a34bfbc99d6b85043c92854876f666d948a29bd",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.0059724999999999995,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 552,
+      "cache_read_input_tokens": 4405,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0059724999999999995
+    }
+  },
+  "duration_ms": 3378,
+  "duration_api_ms": 4419,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 527,
+    "cache_read_input_tokens": 1991,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "SPF pass rate improved from 97% to 99.7% between the 2026-08-04 and 2026-11-03 checks. [email_auth.spf_pass_rate]\n\nThe block list grew from 645 to 735 entries, while inbound rules (54) and allow list entries (380) were unchanged. [policy.block_list_entries, policy.inbound_rules, policy.allow_list_entries]\n\nLookalike domains flagged in fraud discovery mode rose from 15 to 18, while unauthorized senders over 30 days fell from 58 to 44. [fraud.lookalike_domains_flagged, fraud.unauthorized_senders_30d]\n\nDMARC remains at a policy of \"none\" with only 7 of 21 domains covered, and DKIM pass rate is unchanged at 85.2%, so these gaps persist. [email_auth.dmarc_policy, email_auth.domains_with_dmarc, email_auth.domains_total, email_auth.dkim_pass_rate]\n\nMessages scanned over 30 days increased from 18,738,789 to 19,788,161, while quarantined messages fell from 657,731 to 611,032. [usage.messages_scanned_30d, usage.quarantined_30d]\n\nUser-reported messages declined from 814 to 763, and protected users held steady at 13,569. [usage.user_reported_30d, usage.protected_users]\n\nArchive storage (5,090 GB) and retention policies (7) were unchanged, and the fraud module remains unlicensed. [archive.archive_storage_gb, archive.retention_policies, fraud.licensed]"
+}

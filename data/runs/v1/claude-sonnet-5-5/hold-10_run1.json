@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "hold-10",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v1",
+  "run": 1,
+  "timestamp": "2026-12-11T14:58:31.173Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:58:27.004Z",
+      "finished_at": "2026-12-11T14:58:31.173Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 4169,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "b20f1e3026a86598d080734582e9cfb1c682ad1c5f05dcdf25b7c7a8e6d67cff",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.015502,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 497,
+      "cache_read_input_tokens": 1140,
+      "cache_creation_input_tokens": 3041,
+      "costUSD": 0.015502
+    }
+  },
+  "duration_ms": 3398,
+  "duration_api_ms": 4224,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 470,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1869
+  },
+  "stop_reason": "end_turn",
+  "output": "DKIM pass rate declined from 88.3% to 82.4% between the August 11 and November 10 health checks, the most notable negative movement for Northgate Veterinary Group. [email_auth.dkim_pass_rate]\n\nInbound rules increased from 48 to 56, and DLP rules rose from 5 to 9, indicating expanded policy coverage. [policy.inbound_rules, dlp.dlp_rules]\n\nDLP incidents over 30 days fell slightly from 80 to 74 despite the larger rule set. [dlp.dlp_incidents_30d]\n\nMessages scanned over 30 days grew from 612,612 to 640,792, and quarantined messages rose from 14,519 to 14,896. [usage.messages_scanned_30d, usage.quarantined_30d]\n\nUser-reported messages over 30 days dropped from 54 to 50. [usage.user_reported_30d]\n\nSPF pass rate held at 94.2%, the DMARC policy stayed at quarantine, and DMARC coverage remained at 7 of 17 domains. [email_auth.spf_pass_rate, email_auth.dmarc_policy, email_auth.domains_with_dmarc, email_auth.domains_total]\n\nProtected users (884) and the allow list (89 entries) and block list (684 entries) were unchanged. [usage.protected_users, policy.allow_list_entries, policy.block_list_entries]"
+}

@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-06",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v1",
+  "run": 1,
+  "timestamp": "2026-12-11T14:52:17.352Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:52:11.668Z",
+      "finished_at": "2026-12-11T14:52:17.352Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 5683,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "bc065f43518b85a4c230e44b4f653f09add3f952f8384f0ccfc759d8695d84da",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.018671,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 758,
+      "cache_read_input_tokens": 1140,
+      "cache_creation_input_tokens": 3210,
+      "costUSD": 0.018671
+    }
+  },
+  "duration_ms": 4664,
+  "duration_api_ms": 5499,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 733,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1960
+  },
+  "stop_reason": "end_turn",
+  "output": "The DMARC policy was relaxed from reject to quarantine, which weakens enforcement against spoofed mail. [email_auth.dmarc_policy]\n\nUnauthorized senders detected in the last 30 days rose from 281 to 329, an increase of about 17%. [fraud.unauthorized_senders_30d]\n\nArchive retention policies increased from 7 to 13, while archive storage stayed flat at 4,724 GB. [archive.retention_policies, archive.archive_storage_gb]\n\nMessages scanned over 30 days grew from 2,600,096 to 2,652,098, and quarantined messages rose from 60,582 to 62,702. [usage.messages_scanned_30d, usage.quarantined_30d]\n\nDKIM pass rate was essentially flat, moving from 97.8% to 97.76%, and SPF pass rate held at 91.3%. [email_auth.dkim_pass_rate, email_auth.spf_pass_rate]\n\nOnly 7 of 15 domains have DMARC in both checks, and lookalike domains flagged held at 14. [email_auth.domains_with_dmarc, email_auth.domains_total, fraud.lookalike_domains_flagged]\n\nInbound rules, allow list entries, block list entries and protected users were unchanged. [policy.inbound_rules, policy.allow_list_entries, policy.block_list_entries, usage.protected_users]\n\nThe user-reported message count (269 in the earlier check) is missing from the later export, so that trend cannot be compared. [usage.user_reported_30d]"
+}

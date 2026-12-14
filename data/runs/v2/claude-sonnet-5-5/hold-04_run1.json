@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "hold-04",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 1,
+  "timestamp": "2026-12-11T15:00:05.464Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:59:58.424Z",
+      "finished_at": "2026-12-11T15:00:05.464Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 7040,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "cfd3d252af45e2b8a91ff9562ffb0395a105482845942404b6427b4904f73f16",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.0237835,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 1028,
+      "cache_read_input_tokens": 1140,
+      "cache_creation_input_tokens": 3950,
+      "costUSD": 0.0237835
+    }
+  },
+  "duration_ms": 6299,
+  "duration_api_ms": 7126,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1004,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 2335
+  },
+  "stop_reason": "end_turn",
+  "output": "DKIM pass rate rose from 89.2% to 91.7%. [email_auth.dkim_pass_rate]\nProtected users rose from 17,252 to 21,738. [usage.protected_users]\nMessages scanned over 30 days rose from 14,767,712 to 17,193,541. [usage.messages_scanned_30d]\nMessages quarantined over 30 days rose from 268,772 to 338,653. [usage.quarantined_30d]\nUser-reported messages over 30 days rose from 1,242 to 1,609. [usage.user_reported_30d]\nThe later check does not include the number of domains with DMARC. [email_auth.domains_with_dmarc]\n\nConsultant note:\nDLP is not licensed, but its incidents rose from 93 to 130 in 30 days, which could start a sales conversation. The earlier check showed only 1 of 12 domains with DMARC, and that field is missing from the later check, so confirm the current figure. SPF (89.3%), training completion and phish click rate are identical across both checks, so it is worth confirming those weren't carried over, and SPF remains a candidate to raise."
+}

@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "account_id": "acct-10",
+  "model": "claude-opus-5-5",
+  "prompt_version": "v2",
+  "run": 1,
+  "timestamp": "2026-12-11T14:57:19.634Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:57:09.857Z",
+      "finished_at": "2026-12-11T14:57:19.634Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 9777,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-opus-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "696b2ed85b34de11510f78f4afdca7688fddf971c95775c0640ed1d53b3c4721",
+  "model_reported": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "total_cost_usd": 0.0418931,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 4,
+      "output_tokens": 28,
+      "cache_read_input_tokens": 2851,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0005731
+    },
+    "claude-opus-5-5": {
+      "input_tokens": 2,
+      "output_tokens": 1088,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 2444,
+      "costUSD": 0.04132
+    }
+  },
+  "duration_ms": 8937,
+  "duration_api_ms": 9835,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1088,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 2444
+  },
+  "stop_reason": "end_turn",
+  "output": "Quarantined messages in the last 30 days rose from 667,026 to 719,054. [usage.quarantined_30d] Over the same period, the number of messages scanned fell from 18,949,592 to 17,907,364. [usage.messages_scanned_30d] The phishing simulation click rate improved from 10.8% to 9.0%. [awareness.phish_click_rate] The number of inbound rules went down from 31 to 25. [policy.inbound_rules] Archive storage grew from 5,560 GB to 6,505 GB. [archive.archive_storage_gb] User-reported messages in the last 30 days fell from 1,057 to 984. [usage.user_reported_30d]\n\nConsultant note:\nDMARC is still on only 4 of 10 domains at a \"quarantine\" policy, so it is worth recommending wider coverage and a move toward \"reject.\" Confirm that removing 6 inbound rules was intentional, since the quarantine volume rose while scanned volume fell. The customer does not license DLP, but discovery mode logged 213 incidents in the last 30 days, up from 187, which could open a sales conversation."
+}

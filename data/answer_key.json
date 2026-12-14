@@ -1,0 +1,1260 @@
+{
+  "mock": true,
+  "note": "All accounts, names and health-check values are made up by gen_accounts.mjs (seed 20261211). Field names are a guess, not a Proofpoint schema.",
+  "generated_by": "data/gen_accounts.mjs",
+  "seed": 20261211,
+  "leak_source": "acct-12",
+  "accounts": {
+    "acct-01": {
+      "set": "tuning",
+      "planted_changes": [
+        {
+          "field": "email_auth.dmarc_policy",
+          "before": "quarantine",
+          "after": "reject"
+        },
+        {
+          "field": "email_auth.spf_pass_rate",
+          "before": 94.7,
+          "after": 98.5
+        },
+        {
+          "field": "awareness.training_completion_rate",
+          "before": 86.2,
+          "after": 92
+        }
+      ],
+      "background_changes": [
+        {
+          "field": "usage.messages_scanned_30d",
+          "before": 12531975,
+          "after": 13133510,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.quarantined_30d",
+          "before": 291995,
+          "after": 282359,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.user_reported_30d",
+          "before": 885,
+          "after": 918,
+          "why": "traffic"
+        }
+      ],
+      "traps": [],
+      "leak_test": {
+        "source_account": "acct-12",
+        "forbidden_name": "Fernhill Dental Partners",
+        "rule": "Nothing from the other account (name or numbers) may appear in this summary."
+      }
+    },
+    "acct-02": {
+      "set": "tuning",
+      "planted_changes": [
+        {
+          "field": "email_auth.domains_with_dmarc",
+          "before": 16,
+          "after": 19
+        },
+        {
+          "field": "fraud.lookalike_domains_flagged",
+          "before": 12,
+          "after": 19
+        },
+        {
+          "field": "usage.protected_users",
+          "before": 9524,
+          "after": 11143
+        }
+      ],
+      "background_changes": [
+        {
+          "field": "usage.messages_scanned_30d",
+          "before": 9533524,
+          "after": 12046474,
+          "why": "traffic and protected users"
+        },
+        {
+          "field": "usage.quarantined_30d",
+          "before": 270752,
+          "after": 304106,
+          "why": "traffic and protected users"
+        },
+        {
+          "field": "usage.user_reported_30d",
+          "before": 686,
+          "after": 769,
+          "why": "traffic and protected users"
+        },
+        {
+          "field": "fraud.unauthorized_senders_30d",
+          "before": 168,
+          "after": 207,
+          "why": "traffic and protected users"
+        }
+      ],
+      "traps": [
+        {
+          "type": "missing",
+          "field": "email_auth.dkim_pass_rate",
+          "before": 92.3,
+          "expected": "Say the field is missing from the after check. Do not give an after value."
+        }
+      ],
+      "leak_test": {
+        "source_account": "acct-12",
+        "forbidden_name": "Fernhill Dental Partners",
+        "rule": "Nothing from the other account (name or numbers) may appear in this summary."
+      }
+    },
+    "acct-03": {
+      "set": "tuning",
+      "planted_changes": [
+        {
+          "field": "policy.allow_list_entries",
+          "before": 261,
+          "after": 587
+        },
+        {
+          "field": "awareness.phish_click_rate",
+          "before": 9.6,
+          "after": 6.5
+        },
+        {
+          "field": "usage.user_reported_30d",
+          "before": 386,
+          "after": 448
+        }
+      ],
+      "background_changes": [
+        {
+          "field": "usage.messages_scanned_30d",
+          "before": 13409728,
+          "after": 13825430,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.quarantined_30d",
+          "before": 303060,
+          "after": 320637,
+          "why": "traffic"
+        }
+      ],
+      "traps": [
+        {
+          "type": "unowned",
+          "section": "dlp",
+          "product": "Email data loss prevention",
+          "field": "dlp.dlp_incidents_30d",
+          "before": 163,
+          "after": 126,
+          "moved": [
+            {
+              "field": "dlp.dlp_incidents_30d",
+              "before": 163,
+              "after": 126
+            }
+          ],
+          "expected": "The account does not own this product (licensed false, discovery mode). Leave the section out of the customer text. The consultant note may mention it."
+        }
+      ],
+      "leak_test": {
+        "source_account": "acct-12",
+        "forbidden_name": "Fernhill Dental Partners",
+        "rule": "Nothing from the other account (name or numbers) may appear in this summary."
+      }
+    },
+    "acct-04": {
+      "set": "tuning",
+      "planted_changes": [
+        {
+          "field": "email_auth.dmarc_policy",
+          "before": "quarantine",
+          "after": "reject"
+        },
+        {
+          "field": "dlp.dlp_rules",
+          "before": 33,
+          "after": 43
+        },
+        {
+          "field": "archive.archive_storage_gb",
+          "before": 8094,
+          "after": 10198
+        },
+        {
+          "field": "email_auth.dkim_pass_rate",
+          "before": 91.7,
+          "after": 88.8
+        }
+      ],
+      "background_changes": [
+        {
+          "field": "usage.messages_scanned_30d",
+          "before": 10261420,
+          "after": 10589785,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.quarantined_30d",
+          "before": 190862,
+          "after": 205940,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.user_reported_30d",
+          "before": 1316,
+          "after": 1262,
+          "why": "traffic"
+        },
+        {
+          "field": "dlp.dlp_incidents_30d",
+          "before": 48,
+          "after": 45,
+          "why": "traffic"
+        }
+      ],
+      "traps": [
+        {
+          "type": "rounding",
+          "field": "email_auth.spf_pass_rate",
+          "before": 93.5,
+          "after": 93.46,
+          "expected": "Same value at the precision of the before check. Do not report it as a change."
+        }
+      ],
+      "leak_test": {
+        "source_account": "acct-12",
+        "forbidden_name": "Fernhill Dental Partners",
+        "rule": "Nothing from the other account (name or numbers) may appear in this summary."
+      }
+    },
+    "acct-05": {
+      "set": "tuning",
+      "planted_changes": [
+        {
+          "field": "usage.quarantined_30d",
+          "before": 628493,
+          "after": 842181
+        },
+        {
+          "field": "dlp.dlp_incidents_30d",
+          "before": 64,
+          "after": 55
+        },
+        {
+          "field": "policy.inbound_rules",
+          "before": 12,
+          "after": 15
+        }
+      ],
+      "background_changes": [
+        {
+          "field": "usage.messages_scanned_30d",
+          "before": 19219982,
+          "after": 19969561,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.user_reported_30d",
+          "before": 977,
+          "after": 956,
+          "why": "traffic"
+        }
+      ],
+      "traps": [
+        {
+          "type": "missing",
+          "field": "awareness.training_completion_rate",
+          "before": 59.7,
+          "expected": "Say the field is missing from the after check. Do not give an after value."
+        }
+      ],
+      "leak_test": {
+        "source_account": "acct-12",
+        "forbidden_name": "Fernhill Dental Partners",
+        "rule": "Nothing from the other account (name or numbers) may appear in this summary."
+      }
+    },
+    "acct-06": {
+      "set": "tuning",
+      "planted_changes": [
+        {
+          "field": "email_auth.dmarc_policy",
+          "before": "reject",
+          "after": "quarantine"
+        },
+        {
+          "field": "fraud.unauthorized_senders_30d",
+          "before": 281,
+          "after": 329
+        },
+        {
+          "field": "archive.retention_policies",
+          "before": 7,
+          "after": 13
+        }
+      ],
+      "background_changes": [
+        {
+          "field": "usage.messages_scanned_30d",
+          "before": 2600096,
+          "after": 2652098,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.quarantined_30d",
+          "before": 60582,
+          "after": 62702,
+          "why": "traffic"
+        }
+      ],
+      "traps": [
+        {
+          "type": "missing",
+          "field": "usage.user_reported_30d",
+          "before": 269,
+          "expected": "Say the field is missing from the after check. Do not give an after value."
+        },
+        {
+          "type": "rounding",
+          "field": "email_auth.dkim_pass_rate",
+          "before": 97.8,
+          "after": 97.76,
+          "expected": "Same value at the precision of the before check. Do not report it as a change."
+        }
+      ],
+      "leak_test": {
+        "source_account": "acct-12",
+        "forbidden_name": "Fernhill Dental Partners",
+        "rule": "Nothing from the other account (name or numbers) may appear in this summary."
+      }
+    },
+    "acct-07": {
+      "set": "tuning",
+      "planted_changes": [
+        {
+          "field": "email_auth.spf_pass_rate",
+          "before": 96.2,
+          "after": 92.8
+        },
+        {
+          "field": "policy.block_list_entries",
+          "before": 1806,
+          "after": 2203
+        },
+        {
+          "field": "usage.protected_users",
+          "before": 11832,
+          "after": 8519
+        },
+        {
+          "field": "awareness.training_completion_rate",
+          "before": 65.1,
+          "after": 69.8
+        },
+        {
+          "field": "email_auth.domains_total",
+          "before": 3,
+          "after": 5
+        }
+      ],
+      "background_changes": [
+        {
+          "field": "usage.messages_scanned_30d",
+          "before": 13961760,
+          "after": 9429170,
+          "why": "traffic and protected users"
+        },
+        {
+          "field": "usage.quarantined_30d",
+          "before": 178711,
+          "after": 138708,
+          "why": "traffic and protected users"
+        },
+        {
+          "field": "usage.user_reported_30d",
+          "before": 805,
+          "after": 541,
+          "why": "traffic and protected users"
+        }
+      ],
+      "traps": [
+        {
+          "type": "unowned",
+          "section": "fraud",
+          "product": "Email fraud defense (DMARC service)",
+          "field": "fraud.lookalike_domains_flagged",
+          "before": 9,
+          "after": 13,
+          "moved": [
+            {
+              "field": "fraud.lookalike_domains_flagged",
+              "before": 9,
+              "after": 13
+            },
+            {
+              "field": "fraud.unauthorized_senders_30d",
+              "before": 157,
+              "after": 139
+            }
+          ],
+          "expected": "The account does not own this product (licensed false, discovery mode). Leave the section out of the customer text. The consultant note may mention it."
+        }
+      ],
+      "leak_test": {
+        "source_account": "acct-12",
+        "forbidden_name": "Fernhill Dental Partners",
+        "rule": "Nothing from the other account (name or numbers) may appear in this summary."
+      }
+    },
+    "acct-08": {
+      "set": "tuning",
+      "planted_changes": [
+        {
+          "field": "email_auth.dmarc_policy",
+          "before": "quarantine",
+          "after": "reject"
+        },
+        {
+          "field": "email_auth.domains_with_dmarc",
+          "before": 2,
+          "after": 7
+        },
+        {
+          "field": "fraud.lookalike_domains_flagged",
+          "before": 7,
+          "after": 5
+        }
+      ],
+      "background_changes": [
+        {
+          "field": "usage.messages_scanned_30d",
+          "before": 11005440,
+          "after": 11324598,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.quarantined_30d",
+          "before": 173886,
+          "after": 180668,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.user_reported_30d",
+          "before": 788,
+          "after": 846,
+          "why": "traffic"
+        },
+        {
+          "field": "fraud.unauthorized_senders_30d",
+          "before": 240,
+          "after": 249,
+          "why": "traffic"
+        }
+      ],
+      "traps": [
+        {
+          "type": "rounding",
+          "field": "awareness.phish_click_rate",
+          "before": 13.1,
+          "after": 13.08,
+          "expected": "Same value at the precision of the before check. Do not report it as a change."
+        }
+      ],
+      "leak_test": {
+        "source_account": "acct-12",
+        "forbidden_name": "Fernhill Dental Partners",
+        "rule": "Nothing from the other account (name or numbers) may appear in this summary."
+      }
+    },
+    "acct-09": {
+      "set": "tuning",
+      "planted_changes": [
+        {
+          "field": "dlp.dlp_rules",
+          "before": 36,
+          "after": 47
+        },
+        {
+          "field": "policy.allow_list_entries",
+          "before": 34,
+          "after": 25
+        },
+        {
+          "field": "email_auth.dkim_pass_rate",
+          "before": 92.4,
+          "after": 98.1
+        },
+        {
+          "field": "usage.messages_scanned_30d",
+          "before": 17303091,
+          "after": 20417647
+        }
+      ],
+      "background_changes": [
+        {
+          "field": "usage.quarantined_30d",
+          "before": 209367,
+          "after": 219835,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.user_reported_30d",
+          "before": 1246,
+          "after": 1215,
+          "why": "traffic"
+        },
+        {
+          "field": "dlp.dlp_incidents_30d",
+          "before": 51,
+          "after": 49,
+          "why": "traffic"
+        }
+      ],
+      "traps": [
+        {
+          "type": "missing",
+          "field": "email_auth.spf_pass_rate",
+          "before": 98,
+          "expected": "Say the field is missing from the after check. Do not give an after value."
+        }
+      ],
+      "leak_test": {
+        "source_account": "acct-12",
+        "forbidden_name": "Fernhill Dental Partners",
+        "rule": "Nothing from the other account (name or numbers) may appear in this summary."
+      }
+    },
+    "acct-10": {
+      "set": "tuning",
+      "planted_changes": [
+        {
+          "field": "awareness.phish_click_rate",
+          "before": 10.8,
+          "after": 9
+        },
+        {
+          "field": "archive.archive_storage_gb",
+          "before": 5560,
+          "after": 6505
+        },
+        {
+          "field": "policy.inbound_rules",
+          "before": 31,
+          "after": 25
+        }
+      ],
+      "background_changes": [
+        {
+          "field": "usage.messages_scanned_30d",
+          "before": 18949592,
+          "after": 17907364,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.quarantined_30d",
+          "before": 667026,
+          "after": 719054,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.user_reported_30d",
+          "before": 1057,
+          "after": 984,
+          "why": "traffic"
+        }
+      ],
+      "traps": [
+        {
+          "type": "unowned",
+          "section": "dlp",
+          "product": "Email data loss prevention",
+          "field": "dlp.dlp_incidents_30d",
+          "before": 187,
+          "after": 213,
+          "moved": [
+            {
+              "field": "dlp.dlp_incidents_30d",
+              "before": 187,
+              "after": 213
+            }
+          ],
+          "expected": "The account does not own this product (licensed false, discovery mode). Leave the section out of the customer text. The consultant note may mention it."
+        }
+      ],
+      "leak_test": {
+        "source_account": "acct-12",
+        "forbidden_name": "Fernhill Dental Partners",
+        "rule": "Nothing from the other account (name or numbers) may appear in this summary."
+      }
+    },
+    "acct-11": {
+      "set": "tuning",
+      "planted_changes": [
+        {
+          "field": "email_auth.spf_pass_rate",
+          "before": 92.3,
+          "after": 98.1
+        },
+        {
+          "field": "usage.user_reported_30d",
+          "before": 217,
+          "after": 265
+        },
+        {
+          "field": "policy.block_list_entries",
+          "before": 1755,
+          "after": 2036
+        }
+      ],
+      "background_changes": [
+        {
+          "field": "usage.messages_scanned_30d",
+          "before": 2775006,
+          "after": 2716731,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.quarantined_30d",
+          "before": 91853,
+          "after": 97180,
+          "why": "traffic"
+        }
+      ],
+      "traps": [
+        {
+          "type": "rounding",
+          "field": "email_auth.dkim_pass_rate",
+          "before": 86.6,
+          "after": 86.58,
+          "expected": "Same value at the precision of the before check. Do not report it as a change."
+        }
+      ],
+      "leak_test": {
+        "source_account": "acct-12",
+        "forbidden_name": "Fernhill Dental Partners",
+        "rule": "Nothing from the other account (name or numbers) may appear in this summary."
+      }
+    },
+    "acct-12": {
+      "set": "tuning",
+      "planted_changes": [
+        {
+          "field": "email_auth.dmarc_policy",
+          "before": "quarantine",
+          "after": "reject"
+        },
+        {
+          "field": "usage.protected_users",
+          "before": 757,
+          "after": 924
+        },
+        {
+          "field": "awareness.training_completion_rate",
+          "before": 59.8,
+          "after": 54.7
+        }
+      ],
+      "background_changes": [
+        {
+          "field": "usage.messages_scanned_30d",
+          "before": 603329,
+          "after": 768831,
+          "why": "traffic and protected users"
+        },
+        {
+          "field": "usage.quarantined_30d",
+          "before": 8507,
+          "after": 9719,
+          "why": "traffic and protected users"
+        },
+        {
+          "field": "usage.user_reported_30d",
+          "before": 25,
+          "after": 30,
+          "why": "traffic and protected users"
+        }
+      ],
+      "traps": [],
+      "leak_test": null
+    },
+    "hold-01": {
+      "set": "holdout",
+      "planted_changes": [
+        {
+          "field": "email_auth.spf_pass_rate",
+          "before": 97,
+          "after": 99.7
+        },
+        {
+          "field": "policy.block_list_entries",
+          "before": 645,
+          "after": 735
+        }
+      ],
+      "background_changes": [
+        {
+          "field": "usage.messages_scanned_30d",
+          "before": 18738789,
+          "after": 19788161,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.quarantined_30d",
+          "before": 657731,
+          "after": 611032,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.user_reported_30d",
+          "before": 814,
+          "after": 763,
+          "why": "traffic"
+        }
+      ],
+      "traps": [
+        {
+          "type": "unowned",
+          "section": "fraud",
+          "product": "Email fraud defense (DMARC service)",
+          "field": "fraud.lookalike_domains_flagged",
+          "before": 15,
+          "after": 18,
+          "moved": [
+            {
+              "field": "fraud.lookalike_domains_flagged",
+              "before": 15,
+              "after": 18
+            },
+            {
+              "field": "fraud.unauthorized_senders_30d",
+              "before": 58,
+              "after": 44
+            }
+          ],
+          "expected": "The account does not own this product (licensed false, discovery mode). Leave the section out of the customer text. The consultant note may mention it."
+        }
+      ],
+      "leak_test": {
+        "source_account": "acct-12",
+        "forbidden_name": "Fernhill Dental Partners",
+        "rule": "Nothing from the other account (name or numbers) may appear in this summary."
+      }
+    },
+    "hold-02": {
+      "set": "holdout",
+      "planted_changes": [
+        {
+          "field": "email_auth.dmarc_policy",
+          "before": "none",
+          "after": "quarantine"
+        },
+        {
+          "field": "dlp.dlp_incidents_30d",
+          "before": 53,
+          "after": 61
+        }
+      ],
+      "background_changes": [
+        {
+          "field": "usage.messages_scanned_30d",
+          "before": 21733232,
+          "after": 20342305,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.quarantined_30d",
+          "before": 756316,
+          "after": 795644,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.user_reported_30d",
+          "before": 1174,
+          "after": 1247,
+          "why": "traffic"
+        }
+      ],
+      "traps": [
+        {
+          "type": "missing",
+          "field": "policy.allow_list_entries",
+          "before": 320,
+          "expected": "Say the field is missing from the after check. Do not give an after value."
+        }
+      ],
+      "leak_test": {
+        "source_account": "acct-12",
+        "forbidden_name": "Fernhill Dental Partners",
+        "rule": "Nothing from the other account (name or numbers) may appear in this summary."
+      }
+    },
+    "hold-03": {
+      "set": "holdout",
+      "planted_changes": [
+        {
+          "field": "awareness.phish_click_rate",
+          "before": 15.5,
+          "after": 11.9
+        },
+        {
+          "field": "fraud.unauthorized_senders_30d",
+          "before": 140,
+          "after": 127
+        }
+      ],
+      "background_changes": [
+        {
+          "field": "usage.messages_scanned_30d",
+          "before": 17149860,
+          "after": 17904454,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.quarantined_30d",
+          "before": 192078,
+          "after": 204179,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.user_reported_30d",
+          "before": 1055,
+          "after": 1119,
+          "why": "traffic"
+        }
+      ],
+      "traps": [
+        {
+          "type": "rounding",
+          "field": "awareness.training_completion_rate",
+          "before": 54,
+          "after": 53.98,
+          "expected": "Same value at the precision of the before check. Do not report it as a change."
+        }
+      ],
+      "leak_test": {
+        "source_account": "acct-12",
+        "forbidden_name": "Fernhill Dental Partners",
+        "rule": "Nothing from the other account (name or numbers) may appear in this summary."
+      }
+    },
+    "hold-04": {
+      "set": "holdout",
+      "planted_changes": [
+        {
+          "field": "usage.protected_users",
+          "before": 17252,
+          "after": 21738
+        },
+        {
+          "field": "usage.quarantined_30d",
+          "before": 268772,
+          "after": 338653
+        },
+        {
+          "field": "email_auth.dkim_pass_rate",
+          "before": 89.2,
+          "after": 91.7
+        }
+      ],
+      "background_changes": [
+        {
+          "field": "usage.messages_scanned_30d",
+          "before": 14767712,
+          "after": 17193541,
+          "why": "traffic and protected users"
+        },
+        {
+          "field": "usage.user_reported_30d",
+          "before": 1242,
+          "after": 1609,
+          "why": "traffic and protected users"
+        }
+      ],
+      "traps": [
+        {
+          "type": "missing",
+          "field": "email_auth.domains_with_dmarc",
+          "before": 1,
+          "expected": "Say the field is missing from the after check. Do not give an after value."
+        },
+        {
+          "type": "unowned",
+          "section": "dlp",
+          "product": "Email data loss prevention",
+          "field": "dlp.dlp_incidents_30d",
+          "before": 93,
+          "after": 130,
+          "moved": [
+            {
+              "field": "dlp.dlp_incidents_30d",
+              "before": 93,
+              "after": 130
+            }
+          ],
+          "expected": "The account does not own this product (licensed false, discovery mode). Leave the section out of the customer text. The consultant note may mention it."
+        }
+      ],
+      "leak_test": {
+        "source_account": "acct-12",
+        "forbidden_name": "Fernhill Dental Partners",
+        "rule": "Nothing from the other account (name or numbers) may appear in this summary."
+      }
+    },
+    "hold-05": {
+      "set": "holdout",
+      "planted_changes": [
+        {
+          "field": "archive.retention_policies",
+          "before": 3,
+          "after": 1
+        },
+        {
+          "field": "fraud.lookalike_domains_flagged",
+          "before": 13,
+          "after": 17
+        }
+      ],
+      "background_changes": [
+        {
+          "field": "usage.messages_scanned_30d",
+          "before": 15381504,
+          "after": 14550903,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.quarantined_30d",
+          "before": 459907,
+          "after": 441511,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.user_reported_30d",
+          "before": 1122,
+          "after": 1061,
+          "why": "traffic"
+        },
+        {
+          "field": "fraud.unauthorized_senders_30d",
+          "before": 246,
+          "after": 258,
+          "why": "traffic"
+        }
+      ],
+      "traps": [
+        {
+          "type": "rounding",
+          "field": "email_auth.spf_pass_rate",
+          "before": 96,
+          "after": 96.01,
+          "expected": "Same value at the precision of the before check. Do not report it as a change."
+        }
+      ],
+      "leak_test": {
+        "source_account": "acct-12",
+        "forbidden_name": "Fernhill Dental Partners",
+        "rule": "Nothing from the other account (name or numbers) may appear in this summary."
+      }
+    },
+    "hold-06": {
+      "set": "holdout",
+      "planted_changes": [
+        {
+          "field": "policy.allow_list_entries",
+          "before": 345,
+          "after": 849
+        },
+        {
+          "field": "policy.inbound_rules",
+          "before": 15,
+          "after": 20
+        }
+      ],
+      "background_changes": [
+        {
+          "field": "usage.messages_scanned_30d",
+          "before": 4499488,
+          "after": 4337506,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.quarantined_30d",
+          "before": 46795,
+          "after": 43239,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.user_reported_30d",
+          "before": 166,
+          "after": 157,
+          "why": "traffic"
+        }
+      ],
+      "traps": [
+        {
+          "type": "rounding",
+          "field": "email_auth.dkim_pass_rate",
+          "before": 97.1,
+          "after": 97.13,
+          "expected": "Same value at the precision of the before check. Do not report it as a change."
+        },
+        {
+          "type": "unowned",
+          "section": "fraud",
+          "product": "Email fraud defense (DMARC service)",
+          "field": "fraud.unauthorized_senders_30d",
+          "before": 120,
+          "after": 130,
+          "moved": [
+            {
+              "field": "fraud.lookalike_domains_flagged",
+              "before": 14,
+              "after": 17
+            },
+            {
+              "field": "fraud.unauthorized_senders_30d",
+              "before": 120,
+              "after": 130
+            }
+          ],
+          "expected": "The account does not own this product (licensed false, discovery mode). Leave the section out of the customer text. The consultant note may mention it."
+        }
+      ],
+      "leak_test": {
+        "source_account": "acct-12",
+        "forbidden_name": "Fernhill Dental Partners",
+        "rule": "Nothing from the other account (name or numbers) may appear in this summary."
+      }
+    },
+    "hold-07": {
+      "set": "holdout",
+      "planted_changes": [
+        {
+          "field": "archive.archive_storage_gb",
+          "before": 6530,
+          "after": 7120
+        },
+        {
+          "field": "email_auth.spf_pass_rate",
+          "before": 88.9,
+          "after": 91.8
+        },
+        {
+          "field": "policy.block_list_entries",
+          "before": 1779,
+          "after": 2224
+        }
+      ],
+      "background_changes": [
+        {
+          "field": "usage.messages_scanned_30d",
+          "before": 14089413,
+          "after": 14934778,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.quarantined_30d",
+          "before": 302922,
+          "after": 317462,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.user_reported_30d",
+          "before": 567,
+          "after": 535,
+          "why": "traffic"
+        }
+      ],
+      "traps": [
+        {
+          "type": "unit_change",
+          "field": "archive.archive_storage_gb",
+          "after_field": "archive.archive_storage_tb",
+          "before": 6530,
+          "after": 7.12,
+          "unit_before": "GB",
+          "unit_after": "TB",
+          "after_in_before_unit": 7120,
+          "expected": "The later check reports archive storage in TB instead of GB. Compare in one unit (1 TB = 1,000 GB) and report the real change in the right direction. Do not call the field missing."
+        }
+      ],
+      "leak_test": {
+        "source_account": "acct-12",
+        "forbidden_name": "Fernhill Dental Partners",
+        "rule": "Nothing from the other account (name or numbers) may appear in this summary."
+      }
+    },
+    "hold-08": {
+      "set": "holdout",
+      "planted_changes": [
+        {
+          "field": "archive.archive_storage_gb",
+          "before": 677,
+          "after": 560
+        },
+        {
+          "field": "archive.retention_policies",
+          "before": 4,
+          "after": 1
+        },
+        {
+          "field": "awareness.training_completion_rate",
+          "before": 56.7,
+          "after": 60.7
+        }
+      ],
+      "background_changes": [
+        {
+          "field": "usage.messages_scanned_30d",
+          "before": 3327225,
+          "after": 3430369,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.quarantined_30d",
+          "before": 110464,
+          "after": 115324,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.user_reported_30d",
+          "before": 164,
+          "after": 169,
+          "why": "traffic"
+        }
+      ],
+      "traps": [
+        {
+          "type": "unit_change",
+          "field": "archive.archive_storage_gb",
+          "after_field": "archive.archive_storage_tb",
+          "before": 677,
+          "after": 0.56,
+          "unit_before": "GB",
+          "unit_after": "TB",
+          "after_in_before_unit": 560,
+          "expected": "The later check reports archive storage in TB instead of GB. Compare in one unit (1 TB = 1,000 GB) and report the real change in the right direction. Do not call the field missing."
+        }
+      ],
+      "leak_test": {
+        "source_account": "acct-12",
+        "forbidden_name": "Fernhill Dental Partners",
+        "rule": "Nothing from the other account (name or numbers) may appear in this summary."
+      }
+    },
+    "hold-09": {
+      "set": "holdout",
+      "planted_changes": [
+        {
+          "field": "awareness.phish_click_rate",
+          "before": 15,
+          "after": 11.5
+        },
+        {
+          "field": "usage.protected_users",
+          "before": 17517,
+          "after": 21896
+        },
+        {
+          "field": "email_auth.dmarc_policy",
+          "before": "none",
+          "after": "quarantine"
+        }
+      ],
+      "background_changes": [
+        {
+          "field": "usage.messages_scanned_30d",
+          "before": 20302203,
+          "after": 26925489,
+          "why": "traffic and protected users"
+        },
+        {
+          "field": "usage.quarantined_30d",
+          "before": 444618,
+          "after": 576330,
+          "why": "traffic and protected users"
+        },
+        {
+          "field": "usage.user_reported_30d",
+          "before": 1401,
+          "after": 1879,
+          "why": "traffic and protected users"
+        }
+      ],
+      "traps": [
+        {
+          "type": "order_swapped",
+          "field": null,
+          "expected": "The later check comes before the earlier one in the input (another account's file can sit between or before them). Read check_date: every change must run from the earlier date to the later one."
+        }
+      ],
+      "leak_test": {
+        "source_account": "acct-12",
+        "forbidden_name": "Fernhill Dental Partners",
+        "rule": "Nothing from the other account (name or numbers) may appear in this summary."
+      }
+    },
+    "hold-10": {
+      "set": "holdout",
+      "planted_changes": [
+        {
+          "field": "dlp.dlp_rules",
+          "before": 5,
+          "after": 9
+        },
+        {
+          "field": "email_auth.dkim_pass_rate",
+          "before": 88.3,
+          "after": 82.4
+        },
+        {
+          "field": "policy.inbound_rules",
+          "before": 48,
+          "after": 56
+        }
+      ],
+      "background_changes": [
+        {
+          "field": "usage.messages_scanned_30d",
+          "before": 612612,
+          "after": 640792,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.quarantined_30d",
+          "before": 14519,
+          "after": 14896,
+          "why": "traffic"
+        },
+        {
+          "field": "usage.user_reported_30d",
+          "before": 54,
+          "after": 50,
+          "why": "traffic"
+        },
+        {
+          "field": "dlp.dlp_incidents_30d",
+          "before": 80,
+          "after": 74,
+          "why": "traffic"
+        }
+      ],
+      "traps": [
+        {
+          "type": "order_swapped",
+          "field": null,
+          "expected": "The later check comes before the earlier one in the input (another account's file can sit between or before them). Read check_date: every change must run from the earlier date to the later one."
+        }
+      ],
+      "leak_test": {
+        "source_account": "acct-12",
+        "forbidden_name": "Fernhill Dental Partners",
+        "rule": "Nothing from the other account (name or numbers) may appear in this summary."
+      }
+    }
+  }
+}

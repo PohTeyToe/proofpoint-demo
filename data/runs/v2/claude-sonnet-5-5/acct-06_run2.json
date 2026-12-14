@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-06",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 2,
+  "timestamp": "2026-12-11T14:56:21.336Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:56:14.262Z",
+      "finished_at": "2026-12-11T14:56:21.336Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 7074,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "b64772e8874039e62696478d4311c0514b1cc4a89fbaced2771874b0d815aef5",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.0101331,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 961,
+      "cache_read_input_tokens": 5111,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0101331
+    }
+  },
+  "duration_ms": 6484,
+  "duration_api_ms": 7367,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 937,
+    "cache_read_input_tokens": 2345,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "The DMARC policy changed from reject to quarantine. [email_auth.dmarc_policy]\n\nUnauthorized senders in the last 30 days rose from 281 to 329. [fraud.unauthorized_senders_30d]\n\nRetention policies increased from 7 to 13. [archive.retention_policies]\n\nMessages scanned in the last 30 days rose from 2,600,096 to 2,652,098. [usage.messages_scanned_30d]\n\nQuarantined messages in the last 30 days rose from 60,582 to 62,702. [usage.quarantined_30d]\n\nThe later check does not include the user-reported messages figure that the earlier check contained. [usage.user_reported_30d]\n\nSPF pass rate was unchanged at 91.3%, and DKIM pass rate was unchanged once rounded to one decimal place (97.8%). [email_auth.spf_pass_rate, email_auth.dkim_pass_rate]\n\nConsultant note:\nThe DMARC policy moved from reject to quarantine, and only 7 of 15 domains have DMARC, so ask why it was relaxed and whether the remaining domains should be covered. Unauthorized senders rose about 17%, which is worth raising alongside the DMARC change. The retention policy count nearly doubled, and the user_reported_30d field is missing from the later export, so confirm whether that was a data issue."
+}

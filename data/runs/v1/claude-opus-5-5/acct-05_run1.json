@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "account_id": "acct-05",
+  "model": "claude-opus-5-5",
+  "prompt_version": "v1",
+  "run": 1,
+  "timestamp": "2026-12-11T14:53:04.441Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:52:55.968Z",
+      "finished_at": "2026-12-11T14:53:04.441Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 8473,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-opus-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "fb69b6ff0d999ce7645869a7c971df6576ab1168578e3e8423d5c5df3eaf0ade",
+  "model_reported": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "total_cost_usd": 0.0333392,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 4,
+      "output_tokens": 32,
+      "cache_read_input_tokens": 2392,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0005671999999999999
+    },
+    "claude-opus-5-5": {
+      "input_tokens": 2,
+      "output_tokens": 855,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 1958,
+      "costUSD": 0.032772
+    }
+  },
+  "duration_ms": 7581,
+  "duration_api_ms": 8329,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 855,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1958
+  },
+  "stop_reason": "end_turn",
+  "output": "Quarantined messages over 30 days rose sharply from 628,493 to 842,181 (about 34%), while scanned volume grew only about 4%, from 19,219,982 to 19,969,561. [usage.quarantined_30d, usage.messages_scanned_30d] Inbound rules increased from 12 to 15, while allow-list (355) and block-list (1,084) entries stayed the same. [policy.inbound_rules, policy.allow_list_entries, policy.block_list_entries] DLP incidents fell from 64 to 55 over 30 days, with the number of DLP rules steady at 38. [dlp.dlp_incidents_30d, dlp.dlp_rules] User-reported messages dipped slightly from 977 to 956. [usage.user_reported_30d] Email authentication has not changed: DMARC is still at a \"none\" policy and covers only 2 of 22 domains, and SPF and DKIM pass rates remain at 93.7% and 97.6%. [email_auth.dmarc_policy, email_auth.domains_with_dmarc, email_auth.domains_total, email_auth.spf_pass_rate, email_auth.dkim_pass_rate] The phish click rate held at 14% across 17,441 protected users. [awareness.phish_click_rate, usage.protected_users] Training completion was 59.7% in August but is missing from the November export, so no trend can be reported for it. [awareness.training_completion_rate]"
+}

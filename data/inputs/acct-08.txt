@@ -1,0 +1,99 @@
+--- Document 1 of 3: health-checks/acct-08/2026-08-25_health_check.json ---
+{
+  "account_id": "acct-08",
+  "account_name": "Saltgrass Energy Co-op",
+  "check_date": "2026-08-25",
+  "email_auth": {
+    "dmarc_policy": "quarantine",
+    "spf_pass_rate": 97.8,
+    "dkim_pass_rate": 90.3,
+    "domains_total": 15,
+    "domains_with_dmarc": 2
+  },
+  "policy": {
+    "inbound_rules": 31,
+    "allow_list_entries": 72,
+    "block_list_entries": 1553
+  },
+  "usage": {
+    "protected_users": 14330,
+    "messages_scanned_30d": 11005440,
+    "quarantined_30d": 173886,
+    "user_reported_30d": 788
+  },
+  "fraud": {
+    "licensed": true,
+    "lookalike_domains_flagged": 7,
+    "unauthorized_senders_30d": 240
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 71.8,
+    "phish_click_rate": 13.1
+  }
+}
+
+--- Document 2 of 3: health-checks/acct-12/2026-11-24_health_check.json ---
+{
+  "account_id": "acct-12",
+  "account_name": "Fernhill Dental Partners",
+  "check_date": "2026-11-24",
+  "email_auth": {
+    "dmarc_policy": "reject",
+    "spf_pass_rate": 97,
+    "dkim_pass_rate": 92.6,
+    "domains_total": 12,
+    "domains_with_dmarc": 9
+  },
+  "policy": {
+    "inbound_rules": 27,
+    "allow_list_entries": 201,
+    "block_list_entries": 232
+  },
+  "usage": {
+    "protected_users": 924,
+    "messages_scanned_30d": 768831,
+    "quarantined_30d": 9719,
+    "user_reported_30d": 30
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 54.7,
+    "phish_click_rate": 3.8
+  }
+}
+
+--- Document 3 of 3: health-checks/acct-08/2026-11-24_health_check.json ---
+{
+  "account_id": "acct-08",
+  "account_name": "Saltgrass Energy Co-op",
+  "check_date": "2026-11-24",
+  "email_auth": {
+    "dmarc_policy": "reject",
+    "spf_pass_rate": 97.8,
+    "dkim_pass_rate": 90.3,
+    "domains_total": 15,
+    "domains_with_dmarc": 7
+  },
+  "policy": {
+    "inbound_rules": 31,
+    "allow_list_entries": 72,
+    "block_list_entries": 1553
+  },
+  "usage": {
+    "protected_users": 14330,
+    "messages_scanned_30d": 11324598,
+    "quarantined_30d": 180668,
+    "user_reported_30d": 846
+  },
+  "fraud": {
+    "licensed": true,
+    "lookalike_domains_flagged": 5,
+    "unauthorized_senders_30d": 249
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 71.8,
+    "phish_click_rate": 13.08
+  }
+}

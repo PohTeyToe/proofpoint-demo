@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-11",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 2,
+  "timestamp": "2026-12-11T14:56:31.434Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:56:24.579Z",
+      "finished_at": "2026-12-11T14:56:31.434Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 6855,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "af51e3096517ad51a7f9414ad23bdd05fae4abf9e1434a2889636b28cc33dd35",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.010419699999999999,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 993,
+      "cache_read_input_tokens": 4777,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.010419699999999999
+    }
+  },
+  "duration_ms": 6208,
+  "duration_api_ms": 6988,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 963,
+    "cache_read_input_tokens": 2163,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "SPF pass rate rose from 92.3% to 98.1% between the 18 August 2026 and 17 November 2026 checks. [email_auth.spf_pass_rate]\n\nMessages quarantined over 30 days rose from 91,853 to 97,180. [usage.quarantined_30d]\n\nUser-reported messages over 30 days rose from 217 to 265. [usage.user_reported_30d]\n\nBlock list entries grew from 1,755 to 2,036. [policy.block_list_entries]\n\nMessages scanned over 30 days fell from 2,775,006 to 2,716,731. [usage.messages_scanned_30d]\n\nConsultant note:\nDKIM pass rate is flat at about 86.6% and well below SPF, and only 13 of 16 domains have DMARC, so both are worth raising. Quarantined volume rose while total scanned volume fell, so the quarantine share went up, and the block list keeps growing, which may merit a review."
+}

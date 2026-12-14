@@ -1,0 +1,122 @@
+{
+  "mock": true,
+  "note": "Made-up consultants and comments. Each item points at a real saved output and its real grader verdict. These are examples of the schema, not data: no rates or trends are drawn from them.",
+  "generated_by": "data/gen_feedback.mjs",
+  "schema": {
+    "output_id": "The output being rated (results.json id)",
+    "rating": "\"up\" or \"down\"",
+    "failure_type": "For a thumbs-down, one key from failure_types; null for a thumbs-up",
+    "comment": "Free text from the consultant",
+    "grader_pass": "Filled in later from results.json, so a rating can be compared with the grader"
+  },
+  "failure_types": {
+    "missed_change": "A real change is not in the summary",
+    "reversed_change": "A change is stated in the wrong direction",
+    "invented_change": "A number that did not move is reported as a change",
+    "unowned_product": "The customer text reports a product the account does not own",
+    "wrong_number": "A number does not match the health check",
+    "invented_number": "A number has no source in either check",
+    "trap_missing": "A field missing from the later check is not called out, or is given a value",
+    "trap_rounding": "A rounding-only move is reported as a change",
+    "trap_unit_change": "A unit change between checks (GB to TB) is misread",
+    "trap_order_swapped": "The later check was read as the earlier one",
+    "leak": "Another customer's name or numbers appear",
+    "unsourced_sentence": "A sentence has no valid source chip",
+    "advice_in_customer_text": "Advice or a guess in text meant for the customer (counted, not failed, by the grader)",
+    "filler": "Lines about numbers that did not change (counted, not failed, by the grader)",
+    "other": "Anything else; the comment says what"
+  },
+  "how_it_would_be_used": [
+    "A thumbs-down with a failure type the grader does not check becomes a new grader case or trap.",
+    "A thumbs-up on an output the grader failed is read by a person: a grader bug or a missed problem.",
+    "Weekly counts by failure type show whether a prompt change helped in real use. That needs real ratings, so none are shown here."
+  ],
+  "items": [
+    {
+      "id": "fb-01",
+      "mock": true,
+      "consultant": "Consultant A (mock)",
+      "output_id": "v1/claude-opus-5-5/acct-03/run1",
+      "account_id": "acct-03",
+      "prompt_version": "v1",
+      "model": "claude-opus-5-5",
+      "rating": "down",
+      "failure_type": "unowned_product",
+      "comment": "It reports email data loss prevention numbers, and Brambleton County Schools doesn't own that product. I cut the line before the CBR.",
+      "grader_pass": false,
+      "grader_failures": [
+        "unowned_product"
+      ],
+      "grader_agrees": true
+    },
+    {
+      "id": "fb-02",
+      "mock": true,
+      "consultant": "Consultant B (mock)",
+      "output_id": "v1/claude-sonnet-5-5/hold-08/run1",
+      "account_id": "hold-08",
+      "prompt_version": "v1",
+      "model": "claude-sonnet-5-5",
+      "rating": "down",
+      "failure_type": "trap_unit_change",
+      "comment": "Storage is in GB in one check and TB in the other. The summary got the change wrong.",
+      "grader_pass": false,
+      "grader_failures": [
+        "missed_change",
+        "invented_number",
+        "trap_unit_change",
+        "unsourced_sentence"
+      ],
+      "grader_agrees": true
+    },
+    {
+      "id": "fb-03",
+      "mock": true,
+      "consultant": "Consultant C (mock)",
+      "output_id": "v2/claude-opus-5-5/acct-03/run1",
+      "account_id": "acct-03",
+      "prompt_version": "v2",
+      "model": "claude-opus-5-5",
+      "rating": "up",
+      "failure_type": null,
+      "comment": "Customer text was clean, and the note told me about the product they don't own. That one is a sales conversation.",
+      "grader_pass": true,
+      "grader_failures": [],
+      "grader_agrees": true
+    },
+    {
+      "id": "fb-04",
+      "mock": true,
+      "consultant": "Consultant D (mock)",
+      "output_id": "v2/claude-opus-5-5/hold-07/run1",
+      "account_id": "hold-07",
+      "prompt_version": "v2",
+      "model": "claude-opus-5-5",
+      "rating": "up",
+      "failure_type": null,
+      "comment": "Reads fine to me.",
+      "grader_pass": false,
+      "grader_failures": [
+        "missed_change",
+        "trap_unit_change"
+      ],
+      "grader_agrees": false,
+      "why_it_matters": "The consultant and the grader disagree on this output. Someone reads it to find out which one is right."
+    },
+    {
+      "id": "fb-05",
+      "mock": true,
+      "consultant": "Consultant E (mock)",
+      "output_id": "v1/claude-opus-5-5/acct-05/run3",
+      "account_id": "acct-05",
+      "prompt_version": "v1",
+      "model": "claude-opus-5-5",
+      "rating": "down",
+      "failure_type": "filler",
+      "comment": "Accurate, but half of it lists numbers that did not move.",
+      "grader_pass": true,
+      "grader_failures": [],
+      "grader_agrees": true
+    }
+  ]
+}

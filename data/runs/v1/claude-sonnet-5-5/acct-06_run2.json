@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-06",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v1",
+  "run": 2,
+  "timestamp": "2026-12-11T14:52:31.320Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:52:25.180Z",
+      "finished_at": "2026-12-11T14:52:31.320Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 6140,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "bc065f43518b85a4c230e44b4f653f09add3f952f8384f0ccfc759d8695d84da",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.008857,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 841,
+      "cache_read_input_tokens": 4350,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.008857
+    }
+  },
+  "duration_ms": 5318,
+  "duration_api_ms": 6053,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 816,
+    "cache_read_input_tokens": 1960,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "The DMARC policy was relaxed from reject to quarantine between the 2026-08-11 and 2026-11-10 checks, which weakens enforcement. [email_auth.dmarc_policy]\n\nUnauthorized senders detected over 30 days rose from 281 to 329, an increase of about 17%, while lookalike domains flagged held at 14. [fraud.unauthorized_senders_30d, fraud.lookalike_domains_flagged]\n\nRetention policies in the archive nearly doubled from 7 to 13, while archive storage stayed at 4,724 GB. [archive.retention_policies, archive.archive_storage_gb]\n\nMail volume scanned over 30 days grew from 2,600,096 to 2,652,098 messages, and quarantined messages rose from 60,582 to 62,702. [usage.messages_scanned_30d, usage.quarantined_30d]\n\nDKIM pass rate was essentially flat, slipping from 97.8% to 97.76%, and SPF pass rate was unchanged at 91.3%. [email_auth.dkim_pass_rate, email_auth.spf_pass_rate]\n\nOnly 7 of 15 domains have DMARC in both checks, so coverage did not improve. [email_auth.domains_with_dmarc, email_auth.domains_total]\n\nInbound rules (56), allow list entries (314), block list entries (635) and protected users (3,368) did not change. [policy.inbound_rules, policy.allow_list_entries, policy.block_list_entries, usage.protected_users]\n\nThe user-reported message count (269 in August) is missing from the November export, so that trend cannot be compared. [usage.user_reported_30d]"
+}

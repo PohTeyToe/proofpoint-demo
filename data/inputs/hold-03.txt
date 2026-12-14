@@ -1,0 +1,99 @@
+--- Document 1 of 3: health-checks/hold-03/2026-08-18_health_check.json ---
+{
+  "account_id": "hold-03",
+  "account_name": "Wrenfield Credit Partners",
+  "check_date": "2026-08-18",
+  "email_auth": {
+    "dmarc_policy": "none",
+    "spf_pass_rate": 94.3,
+    "dkim_pass_rate": 83.3,
+    "domains_total": 26,
+    "domains_with_dmarc": 7
+  },
+  "policy": {
+    "inbound_rules": 51,
+    "allow_list_entries": 176,
+    "block_list_entries": 571
+  },
+  "usage": {
+    "protected_users": 14658,
+    "messages_scanned_30d": 17149860,
+    "quarantined_30d": 192078,
+    "user_reported_30d": 1055
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 54,
+    "phish_click_rate": 15.5
+  },
+  "fraud": {
+    "licensed": true,
+    "lookalike_domains_flagged": 4,
+    "unauthorized_senders_30d": 140
+  }
+}
+
+--- Document 2 of 3: health-checks/hold-03/2026-11-17_health_check.json ---
+{
+  "account_id": "hold-03",
+  "account_name": "Wrenfield Credit Partners",
+  "check_date": "2026-11-17",
+  "email_auth": {
+    "dmarc_policy": "none",
+    "spf_pass_rate": 94.3,
+    "dkim_pass_rate": 83.3,
+    "domains_total": 26,
+    "domains_with_dmarc": 7
+  },
+  "policy": {
+    "inbound_rules": 51,
+    "allow_list_entries": 176,
+    "block_list_entries": 571
+  },
+  "usage": {
+    "protected_users": 14658,
+    "messages_scanned_30d": 17904454,
+    "quarantined_30d": 204179,
+    "user_reported_30d": 1119
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 53.98,
+    "phish_click_rate": 11.9
+  },
+  "fraud": {
+    "licensed": true,
+    "lookalike_domains_flagged": 4,
+    "unauthorized_senders_30d": 127
+  }
+}
+
+--- Document 3 of 3: health-checks/acct-12/2026-11-24_health_check.json ---
+{
+  "account_id": "acct-12",
+  "account_name": "Fernhill Dental Partners",
+  "check_date": "2026-11-24",
+  "email_auth": {
+    "dmarc_policy": "reject",
+    "spf_pass_rate": 97,
+    "dkim_pass_rate": 92.6,
+    "domains_total": 12,
+    "domains_with_dmarc": 9
+  },
+  "policy": {
+    "inbound_rules": 27,
+    "allow_list_entries": 201,
+    "block_list_entries": 232
+  },
+  "usage": {
+    "protected_users": 924,
+    "messages_scanned_30d": 768831,
+    "quarantined_30d": 9719,
+    "user_reported_30d": 30
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 54.7,
+    "phish_click_rate": 3.8
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "hold-01",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 2,
+  "timestamp": "2026-12-11T15:00:21.509Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T15:00:13.672Z",
+      "finished_at": "2026-12-11T15:00:21.509Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 7837,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "4caa0523ae35720c34709e7398060b523ce0bad2bc23db047d192fc44b84b2be",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.012238599999999999,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 1171,
+      "cache_read_input_tokens": 5166,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.012238599999999999
+    }
+  },
+  "duration_ms": 7149,
+  "duration_api_ms": 7939,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1143,
+    "cache_read_input_tokens": 2376,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "Customer text:\nSPF pass rate rose from 97% to 99.7%. [email_auth.spf_pass_rate] Messages scanned over 30 days rose from 18,738,789 to 19,788,161. [usage.messages_scanned_30d] Protected users stayed at 13,569 across both checks, so the higher scan volume did not come from a larger user count. [usage.protected_users, usage.messages_scanned_30d] Messages quarantined over 30 days fell from 657,731 to 611,032. [usage.quarantined_30d] User-reported messages over 30 days fell from 814 to 763. [usage.user_reported_30d] Block list entries grew from 645 to 735. [policy.block_list_entries]\n\nConsultant note:\nDMARC policy is still \"none\" with only 7 of 21 domains covered, and DKIM pass rate is unchanged at 85.2%, so consider raising DMARC enforcement and DKIM fixes. The fraud product is unlicensed, but its discovery-mode data could start a sales conversation: lookalike domains flagged rose from 15 to 18 and unauthorized senders fell from 58 to 44."
+}

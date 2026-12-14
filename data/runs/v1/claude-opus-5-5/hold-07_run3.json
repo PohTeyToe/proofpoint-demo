@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "account_id": "hold-07",
+  "model": "claude-opus-5-5",
+  "prompt_version": "v1",
+  "run": 3,
+  "timestamp": "2026-12-11T14:59:54.285Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:59:44.652Z",
+      "finished_at": "2026-12-11T14:59:54.285Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 9633,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-opus-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "7c6f3c1193105e66258a0f6a7fc1019c624169d06b3bd9dfffc2bf2790bb2257",
+  "model_reported": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "total_cost_usd": 0.021748700000000003,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 4,
+      "output_tokens": 25,
+      "cache_read_input_tokens": 2307,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0004887
+    },
+    "claude-opus-5-5": {
+      "input_tokens": 2,
+      "output_tokens": 1044,
+      "cache_read_input_tokens": 1860,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.02126
+    }
+  },
+  "duration_ms": 8834,
+  "duration_api_ms": 9724,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1044,
+    "cache_read_input_tokens": 1860,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "Between the August 18 and November 17, 2026 health checks, Brightwater Cold Storage's block list grew from 1,779 to 2,224 entries, an increase of 445 (about 25%). [policy.block_list_entries] SPF pass rate improved from 88.9% to 91.8%, while DKIM pass rate held steady at 91.5%. [email_auth.spf_pass_rate, email_auth.dkim_pass_rate] DMARC policy remains at \"none\" with 18 of 25 domains covered, so enforcement has not progressed since the last review. [email_auth.dmarc_policy, email_auth.domains_with_dmarc, email_auth.domains_total] Monthly scanned volume rose about 6.0%, from 14,089,413 to 14,934,778 messages, and quarantined messages rose about 4.8%, from 302,922 to 317,462. [usage.messages_scanned_30d, usage.quarantined_30d] User-reported messages fell from 567 to 535, while protected users stayed flat at 10,491. [usage.user_reported_30d, usage.protected_users] Archive storage went from 6,530 GB to 7.12 TB, roughly 590 GB of growth if TB means 1,000 GB, but the field changed from GB to TB between exports, so this figure should be confirmed. [archive.archive_storage_gb, archive.archive_storage_tb] Inbound rules (60), allow list entries (96), and retention policies (7) were unchanged. [policy.inbound_rules, policy.allow_list_entries, archive.retention_policies]"
+}

@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-05",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v1",
+  "run": 1,
+  "timestamp": "2026-12-11T14:52:16.263Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:52:11.474Z",
+      "finished_at": "2026-12-11T14:52:16.263Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 4789,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "fb69b6ff0d999ce7645869a7c971df6576ab1168578e3e8423d5c5df3eaf0ade",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.016624,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 552,
+      "cache_read_input_tokens": 1140,
+      "cache_creation_input_tokens": 3214,
+      "costUSD": 0.016624
+    }
+  },
+  "duration_ms": 3890,
+  "duration_api_ms": 4812,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 521,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1962
+  },
+  "stop_reason": "end_turn",
+  "output": "Quarantined messages over the last 30 days rose from 628,493 to 842,181, the largest shift between the 2026-08-04 and 2026-11-03 health checks. [usage.quarantined_30d]\n\nMessages scanned in the last 30 days increased from 19,219,982 to 19,969,561, while the number of protected users stayed flat at 17,441. [usage.messages_scanned_30d, usage.protected_users]\n\nInbound rules grew from 12 to 15, while allow list entries (355) and block list entries (1,084) were unchanged. [policy.inbound_rules, policy.allow_list_entries, policy.block_list_entries]\n\nUser-reported messages dipped slightly from 977 to 956. [usage.user_reported_30d]\n\nDLP incidents in the last 30 days fell from 64 to 55, with the number of DLP rules holding at 38. [dlp.dlp_incidents_30d, dlp.dlp_rules]\n\nEmail authentication did not change: the DMARC policy remains \"none\", only 2 of 22 domains have DMARC, and SPF and DKIM pass rates remain at 93.7% and 97.6%. [email_auth.dmarc_policy, email_auth.domains_with_dmarc, email_auth.domains_total, email_auth.spf_pass_rate, email_auth.dkim_pass_rate]\n\nThe phish click rate stayed at 14%, and the training completion rate (59.7% in August) is absent from the November export, so no comparison is possible. [awareness.phish_click_rate, awareness.training_completion_rate]"
+}

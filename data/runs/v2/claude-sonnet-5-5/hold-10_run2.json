@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "hold-10",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v2",
+  "run": 2,
+  "timestamp": "2026-12-11T15:00:37.141Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T15:00:29.371Z",
+      "finished_at": "2026-12-11T15:00:37.141Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 7770,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "a24fbb611c67b4c6acac1b2da16f0fe9714d0768eebda23e5f91f60207162347",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.0114162,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 1091,
+      "cache_read_input_tokens": 4942,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0114162
+    }
+  },
+  "duration_ms": 6906,
+  "duration_api_ms": 7704,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1063,
+    "cache_read_input_tokens": 2254,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "Customer text:\n\nDKIM pass rate fell from 88.3% to 82.4%. [email_auth.dkim_pass_rate] Inbound rules increased from 48 to 56. [policy.inbound_rules] DLP rules rose from 5 to 9, while DLP incidents in the 30-day window decreased from 80 to 74. [dlp.dlp_rules, dlp.dlp_incidents_30d] Messages scanned in the 30-day window rose from 612,612 to 640,792, and quarantined messages rose from 14,519 to 14,896. [usage.messages_scanned_30d, usage.quarantined_30d] User-reported messages in the 30-day window fell from 54 to 50. [usage.user_reported_30d]\n\nConsultant note:\nThe DKIM decline of almost 6 points is worth raising, and a review of DKIM signing across the 17 domains would be a sensible recommendation. Only 7 of those 17 domains have DMARC, and that figure and the DMARC policy (quarantine) did not change between checks, so DMARC coverage is another point to discuss."
+}

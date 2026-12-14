@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-10",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v1",
+  "run": 3,
+  "timestamp": "2026-12-11T14:52:49.429Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:52:45.323Z",
+      "finished_at": "2026-12-11T14:52:49.429Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 4106,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "4c917641279c844ac5b54d2453a7585e11700d4839033a197446a1d4a6732216",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.0063958,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 593,
+      "cache_read_input_tokens": 4538,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0063958
+    }
+  },
+  "duration_ms": 3359,
+  "duration_api_ms": 4544,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 566,
+    "cache_read_input_tokens": 2063,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "Between the 2026-08-11 and 2026-11-10 health checks, Hollis Bay Insurance's phish click rate improved from 10.8% to 9%. [awareness.phish_click_rate]\n\nArchive storage grew from 5,560 GB to 6,505 GB, while retention policies stayed at 7. [archive.archive_storage_gb, archive.retention_policies]\n\nQuarantined messages over 30 days rose from 667,026 to 719,054, even though messages scanned fell from 18,949,592 to 17,907,364. [usage.quarantined_30d, usage.messages_scanned_30d]\n\nDLP incidents increased from 187 to 213 over 30 days, and DLP remains unlicensed and in discovery mode. [dlp.dlp_incidents_30d, dlp.licensed, dlp.mode]\n\nInbound rules were reduced from 31 to 25, and user-reported messages dipped from 1,057 to 984. [policy.inbound_rules, usage.user_reported_30d]\n\nEmail authentication was unchanged, with DMARC policy at quarantine, SPF pass rate at 91.3%, DKIM pass rate at 91.9%, and only 4 of 10 domains covered by DMARC. [email_auth.dmarc_policy, email_auth.spf_pass_rate, email_auth.dkim_pass_rate, email_auth.domains_total, email_auth.domains_with_dmarc]\n\nProtected users (17,041), training completion (84.5%), and allow and block list sizes (255 and 1,366) were also unchanged. [usage.protected_users, awareness.training_completion_rate, policy.allow_list_entries, policy.block_list_entries]"
+}

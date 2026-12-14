@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-11",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v1",
+  "run": 2,
+  "timestamp": "2026-12-11T14:52:34.902Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:52:31.326Z",
+      "finished_at": "2026-12-11T14:52:34.902Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 3576,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "bf784fbbc16233e204a077e066d89ff6613e309daf1803c7673129ad6b698e55",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.0045636,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 415,
+      "cache_read_input_tokens": 4016,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0045636
+    }
+  },
+  "duration_ms": 2600,
+  "duration_api_ms": 3518,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 386,
+    "cache_read_input_tokens": 1778,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "SPF pass rate rose from 92.3% to 98.1% between the 2026-08-18 and 2026-11-17 health checks. [email_auth.spf_pass_rate]\n\nThe block list grew from 1,755 to 2,036 entries. [policy.block_list_entries]\n\nQuarantined messages over 30 days increased from 91,853 to 97,180, even though messages scanned fell from 2,775,006 to 2,716,731. [usage.quarantined_30d, usage.messages_scanned_30d]\n\nUser-reported messages over 30 days rose from 217 to 265. [usage.user_reported_30d]\n\nDKIM pass rate was essentially flat, moving from 86.6% to 86.58%. [email_auth.dkim_pass_rate]\n\nThe DMARC policy remained at reject, and 13 of 16 domains still have DMARC configured. [email_auth.dmarc_policy, email_auth.domains_with_dmarc, email_auth.domains_total]\n\nInbound rules (46), allow list entries (11) and protected users (3,186) were unchanged. [policy.inbound_rules, policy.allow_list_entries, usage.protected_users]"
+}

@@ -1,0 +1,44 @@
+{
+  "ok": true,
+  "account_id": "acct-12",
+  "model": "claude-sonnet-5-5",
+  "prompt_version": "v1",
+  "run": 1,
+  "timestamp": "2026-12-11T14:52:21.278Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T14:52:17.353Z",
+      "finished_at": "2026-12-11T14:52:21.278Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 3925,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-sonnet-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "1ab1939cecf978d4b22bbde3ddc9cbe2b48e83efd9a5b7f3eed10db185c1b27d",
+  "model_reported": [
+    "claude-sonnet-5-5"
+  ],
+  "total_cost_usd": 0.013255,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 6,
+      "output_tokens": 483,
+      "cache_read_input_tokens": 1140,
+      "cache_creation_input_tokens": 2404,
+      "costUSD": 0.013255
+    }
+  },
+  "duration_ms": 3165,
+  "duration_api_ms": 4277,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 456,
+    "cache_read_input_tokens": 0,
+    "cache_creation_input_tokens": 1526
+  },
+  "stop_reason": "end_turn",
+  "output": "The DMARC policy was tightened from quarantine to reject between the 2026-08-25 and 2026-11-24 health checks. [email_auth.dmarc_policy]\n\nProtected users grew from 757 to 924, an increase of 167 users. [usage.protected_users]\n\nMessages scanned over 30 days rose from 603,329 to 768,831, and quarantined messages rose from 8,507 to 9,719, in line with the larger user base. [usage.messages_scanned_30d, usage.quarantined_30d]\n\nUser-reported messages over 30 days increased from 25 to 30. [usage.user_reported_30d]\n\nSecurity awareness training completion fell from 59.8% to 54.7%, while the phish click rate stayed flat at 3.8%. [awareness.training_completion_rate, awareness.phish_click_rate]\n\nSPF pass rate (97%) and DKIM pass rate (92.6%) were unchanged, and DMARC coverage remained at 9 of 12 domains. [email_auth.spf_pass_rate, email_auth.dkim_pass_rate, email_auth.domains_with_dmarc, email_auth.domains_total]\n\nPolicy configuration was also unchanged, with 27 inbound rules, 201 allow list entries and 232 block list entries. [policy.inbound_rules, policy.allow_list_entries, policy.block_list_entries]"
+}

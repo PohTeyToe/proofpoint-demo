@@ -1,0 +1,52 @@
+{
+  "ok": true,
+  "account_id": "hold-08",
+  "model": "claude-opus-5-5",
+  "prompt_version": "v2",
+  "run": 3,
+  "timestamp": "2026-12-11T15:02:03.375Z",
+  "attempts": [
+    {
+      "attempt": 1,
+      "started_at": "2026-12-11T15:01:52.871Z",
+      "finished_at": "2026-12-11T15:02:03.375Z",
+      "ok": true,
+      "exit_code": 0,
+      "wall_ms": 10504,
+      "error": null
+    }
+  ],
+  "cli": "claude -p --model claude-opus-5-5 --output-format json --tools \"\" --strict-mcp-config --setting-sources \"\" --no-session-persistence --system-prompt \"You are an assistant inside an internal tool used by a Professional Services team. Reply with only the requested output.\" < prompt",
+  "prompt_sha256": "0b4a23be5feb5300914928a160b316d110dd8a3922f2462ad9db189bf769951c",
+  "model_reported": [
+    "claude-sonnet-5-5",
+    "claude-opus-5-5"
+  ],
+  "total_cost_usd": 0.023530500000000003,
+  "model_usage": {
+    "claude-sonnet-5-5": {
+      "input_tokens": 4,
+      "output_tokens": 21,
+      "cache_read_input_tokens": 2763,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.0004943
+    },
+    "claude-opus-5-5": {
+      "input_tokens": 2,
+      "output_tokens": 1128,
+      "cache_read_input_tokens": 2341,
+      "cache_creation_input_tokens": 0,
+      "costUSD": 0.023036200000000003
+    }
+  },
+  "duration_ms": 9670,
+  "duration_api_ms": 10614,
+  "usage": {
+    "input_tokens": 2,
+    "output_tokens": 1128,
+    "cache_read_input_tokens": 2341,
+    "cache_creation_input_tokens": 0
+  },
+  "stop_reason": "end_turn",
+  "output": "The number of archive retention policies fell from 4 to 1 between the August 25 and November 24 checks. [archive.retention_policies] Security awareness training completion rose from 56.7% to 60.7%. [awareness.training_completion_rate] Messages quarantined over the past 30 days increased from 110,464 to 115,324. [usage.quarantined_30d] Messages scanned over the past 30 days increased from 3,327,225 to 3,430,369. [usage.messages_scanned_30d] Messages reported by users over the past 30 days rose from 164 to 169. [usage.user_reported_30d] The November check does not include archive storage in gigabytes. [archive.archive_storage_gb]\n\nConsultant note:\nConfirm with the customer that the drop from 4 to 1 retention policies was intended. The later check reports archive storage as 0.56 TB (about 560 GB) instead of 677 GB, so check whether the unit change hides a real decrease. Phish click rate stayed at 16.3% even though training completion rose. DMARC still covers only 5 of 18 domains under a quarantine policy, which is worth raising as a recommendation."
+}

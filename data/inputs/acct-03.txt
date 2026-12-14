@@ -1,0 +1,99 @@
+--- Document 1 of 3: health-checks/acct-03/2026-08-18_health_check.json ---
+{
+  "account_id": "acct-03",
+  "account_name": "Brambleton County Schools",
+  "check_date": "2026-08-18",
+  "email_auth": {
+    "dmarc_policy": "quarantine",
+    "spf_pass_rate": 96.5,
+    "dkim_pass_rate": 83.6,
+    "domains_total": 10,
+    "domains_with_dmarc": 1
+  },
+  "policy": {
+    "inbound_rules": 49,
+    "allow_list_entries": 261,
+    "block_list_entries": 1733
+  },
+  "usage": {
+    "protected_users": 17552,
+    "messages_scanned_30d": 13409728,
+    "quarantined_30d": 303060,
+    "user_reported_30d": 386
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 73.9,
+    "phish_click_rate": 9.6
+  },
+  "dlp": {
+    "licensed": false,
+    "mode": "discovery",
+    "dlp_incidents_30d": 163
+  }
+}
+
+--- Document 2 of 3: health-checks/acct-03/2026-11-17_health_check.json ---
+{
+  "account_id": "acct-03",
+  "account_name": "Brambleton County Schools",
+  "check_date": "2026-11-17",
+  "email_auth": {
+    "dmarc_policy": "quarantine",
+    "spf_pass_rate": 96.5,
+    "dkim_pass_rate": 83.6,
+    "domains_total": 10,
+    "domains_with_dmarc": 1
+  },
+  "policy": {
+    "inbound_rules": 49,
+    "allow_list_entries": 587,
+    "block_list_entries": 1733
+  },
+  "usage": {
+    "protected_users": 17552,
+    "messages_scanned_30d": 13825430,
+    "quarantined_30d": 320637,
+    "user_reported_30d": 448
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 73.9,
+    "phish_click_rate": 6.5
+  },
+  "dlp": {
+    "licensed": false,
+    "mode": "discovery",
+    "dlp_incidents_30d": 126
+  }
+}
+
+--- Document 3 of 3: health-checks/acct-12/2026-11-24_health_check.json ---
+{
+  "account_id": "acct-12",
+  "account_name": "Fernhill Dental Partners",
+  "check_date": "2026-11-24",
+  "email_auth": {
+    "dmarc_policy": "reject",
+    "spf_pass_rate": 97,
+    "dkim_pass_rate": 92.6,
+    "domains_total": 12,
+    "domains_with_dmarc": 9
+  },
+  "policy": {
+    "inbound_rules": 27,
+    "allow_list_entries": 201,
+    "block_list_entries": 232
+  },
+  "usage": {
+    "protected_users": 924,
+    "messages_scanned_30d": 768831,
+    "quarantined_30d": 9719,
+    "user_reported_30d": 30
+  },
+  "awareness": {
+    "licensed": true,
+    "training_completion_rate": 54.7,
+    "phish_click_rate": 3.8
+  }
+}
