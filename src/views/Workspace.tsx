@@ -225,6 +225,9 @@ export function Workspace({ route }: { route: Route }) {
       <section className="band" aria-labelledby="headline">
         <div className="band-inner">
           <div className="band-main">
+            <p className="band-kicker">
+              On Proofpoint's health check app, from <a href={LINKS.aws}>their AWS post</a>
+            </p>
             <h1 id="headline">A better prompt broke the GB to TB storage change.</h1>
             <p className="band-source">
               Prompt v2 passed more held-out outputs ({STORY.held.v2.text} vs {STORY.held.v1.text}) but handled this unit change in{' '}
