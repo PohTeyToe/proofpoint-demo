@@ -361,8 +361,7 @@ export function Workspace({ route }: { route: Route }) {
                 'This output did not load. Pick another run or reload the page.'
               ) : run && current ? (
                 <>
-                  Saved {modelName(run.model)} output, prompt {run.prompt_version}, run {run.run}, {run.timestamp.slice(0, 10)}. No model runs here:
-                  your edits re-run the grader on this text.
+                  Saved {run.timestamp.slice(0, 10)}. No live model: your edits re-grade this text.
                 </>
               ) : (
                 'Loading the saved output'
