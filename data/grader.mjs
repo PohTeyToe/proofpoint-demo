@@ -28,7 +28,8 @@
 //                          the fields the sentence cites are tried first), wrong (within 30% of a
 //                          cited field's value), invented (no source). Written numbers one to twenty
 //                          count before percent, points or a plural word. Small whole numbers match
-//                          a count only when a counted noun follows ("3 domains", "two fields")
+//                          a count only when a counted noun follows ("3 domains", "two fields").
+//                          The Y of "from X to Y" is a later value: the size of a change can't match it
 //   traps                  missing field, rounding-only move, unit change (GB to TB), documents in
 //                          reverse date order, plus the unowned product above
 //   leak                   the other account's name or its distinctive numbers. Naming it only to say
@@ -224,13 +225,22 @@ function mentioned(text, field) {
   return words.some((w) => new RegExp(`\\b${w.replace(/s$/, '')}`, 'i').test(text) || SYNONYM[w]?.test(text)) || !!TRAP_WORDS[field]?.test(text);
 }
 
+// X, when a number is the Y of "from X to Y"; p is the number before it.
+const movedFrom = (text, p, n) => (p && /\bfrom\s+(?:\w+\s+)?$/i.test(text.slice(0, p.start)) && /^\s*(?:%|percent|GB|TB)?\s+to\s+(?:about\s+)?$/i.test(text.slice(p.end, n.start)) ? p : null);
+
 function checkNumber(n, src, cited, a, text = '') {
   // A number followed by % must be a rate, a percent change or a share. A match on a field the
   // sentence doesn't cite counts only in a cited field's section, or for a distinctive value
   // (a decimal or 100+), so a stray "7" can't borrow some unrelated count.
   const pctUnit = /^\s*(?:%|percent|per cent|percentage points?|points?|pts?)\b|^\s*%/i.test(n.after);
+  // The Y of "from X to Y" must be a cited field's value (storage in either unit), or the same kind of
+  // figure as X (for one field or two cited ones), so "fell from 3 to 1" can't match a change of 1.
+  const storage = src.some((s) => s.unit && cited.includes(s.field));
+  const kind = (s) => s.what.replace(/^(?:before|after).*/, 'value');
+  const endOk = (s) => !n.from || (kind(s) === 'value' && (cited.includes(s.field) || unitWord(n) || (s.unit && storage)))
+    || src.some((o) => (o.field === s.field || (cited.includes(o.field) && cited.includes(s.field))) && kind(o) === kind(s) && near(n.from, o.v));
   const sections = new Set(cited.map((f) => f.split('.')[0]));
-  const pool = src.filter((s) => signOk(n, s) && unitOk(n, s) && (!n.ratio || s.what === 'ratio') && near(n, s.v)
+  const pool = src.filter((s) => signOk(n, s) && unitOk(n, s) && endOk(s) && (!n.ratio || s.what === 'ratio') && near(n, s.v)
     && (!pctUnit || /_rate$/.test(s.field ?? '') || /percent|share/.test(s.what)));
   const hit = pool.find((s) => cited.includes(s.field))
     ?? pool.find((s) => !cited.length || ((sections.has((s.field ?? '').split('.')[0]) || !Number.isInteger(s.v) || Math.abs(s.v) >= 100) && mentioned(text, s.field)));
@@ -340,6 +350,9 @@ function readChange(s, c, key, a) {
     if (at.every(denies)) return null;
   }
   if (byValues) return { dir: byValues, by: 'values' };
+  // "tightened from none to quarantine" when the later policy is reject catches nothing.
+  // One that goes the wrong way, or also names the later policy, is left to the rules below.
+  if (typeof c.after === 'string' && direction(s.text) !== -want && !hasValue(s.text, c.after) && placed.some((n) => n.role === 'later' && typeof n.v === 'string' && n.v !== c.before && n.v !== c.after)) return null;
   // No value placed in a check: a rose/fell word next to the later value or the size of the change
   // decides. Without one, nothing was verified.
   if (holders.some((cl) => direction(cl) === -want)) return { dir: 'reversed', by: 'words' };
@@ -413,7 +426,7 @@ export function gradeParts(customer, note, { account: a, key, decoy }) {
   // sentences: chips + numbers
   const sentences = sents.map((s) => {
     const cited = s.fields.filter((f) => known.has(f));
-    const nums = extractNumbers(s.text).map((n) => ({ raw: n.raw, start: n.start, end: n.end, ...checkNumber(n, src, cited, a, s.text) }));
+    const nums = extractNumbers(s.text).map((n, i, all) => ({ raw: n.raw, start: n.start, end: n.end, ...checkNumber({ ...n, from: movedFrom(s.text, all[i - 1], n) }, src, cited, a, s.text) }));
     const badChips = s.fields.filter((f) => !known.has(f));
     return { text: s.text, fields: s.fields, unknown_fields: badChips, sourced: s.fields.length > 0 && badChips.length === 0, numbers: nums };
   });
@@ -433,12 +446,16 @@ export function gradeParts(customer, note, { account: a, key, decoy }) {
   const background = key.background_changes.map((c) => readAll(c, true));
 
   // invented changes: fields equal in both checks reported as changed
-  const changedAfter = [...key.planted_changes, ...key.background_changes].map((c) => c.after);
+  // A sentence can carry the later value of a change it doesn't cite only as checkNumber allows: from
+  // a cited section, or a distinctive value.
+  const sectionOf = (f) => f.split('.')[0];
+  const changedAfter = (s) => [...key.planted_changes, ...key.background_changes]
+    .filter((c) => s.fields.some((f) => sectionOf(f) === sectionOf(c.field)) || !Number.isInteger(c.after) || c.after >= 100).map((c) => c.after);
   const invented = [];
   for (const [field, bv] of Object.entries(bFlat)) {
     if (/\.(licensed|mode)$/.test(field) || trapFields.has(field) || unownedSections.includes(field.split('.')[0])) continue;
     if (!(field in aFlat) || aFlat[field] !== bv) continue;
-    const i = sents.findIndex((s) => s.fields.includes(field) && claimsChange(s, field, [bv], changedAfter));
+    const i = sents.findIndex((s) => s.fields.includes(field) && claimsChange(s, field, [bv], changedAfter(s)));
     if (i >= 0) { invented.push({ field, value: bv, sentence: sents[i].text, sentence_index: i }); marks[i].marks.add('invented'); marks[i].invented_fields.push(field); }
   }
 

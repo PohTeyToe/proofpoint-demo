@@ -67,6 +67,9 @@ const plainSummary = (acct, reverse = false) => changesOf(acct).filter((c) => c.
   const [x, y] = reverse ? [c.after, c.before] : [c.before, c.after];
   return `The ${c.field.split('.')[1].replaceAll('_', ' ')} value moved from ${fmt(x)} to ${fmt(y)}. [${c.field}]`;
 });
+// Figures a summary can work out from one check.
+const noDmarc = (acct, check) => byId[acct][check].email_auth.domains_total - byId[acct][check].email_auth.domains_with_dmarc;
+const quarantinedPct = (acct, check) => round(byId[acct][check].usage.quarantined_30d / byId[acct][check].usage.messages_scanned_30d * 100, 1);
 
 const cases = [
   { name: 'clean summary passes', acct: 'acct-04', lines: GOOD_04, expect: [] },
@@ -148,6 +151,10 @@ const cases = [
   { name: 'note may name the unowned product', acct: 'acct-03', text: () => sumOf('acct-03', CHANGES_03) + '\n\nConsultant note:\nDLP discovery counted {a:dlp.dlp_incidents_30d} incidents in 30 days, but the customer does not own DLP. Worth raising. [dlp.dlp_incidents_30d]', expect: [],
     check: (g) => (g.note?.mentions.unowned_product === true && g.note.numbers.invented === 0 && !/DLP/.test(g.customer_text)) || `note ${JSON.stringify(g.note)}` },
   { name: 'unowned product in the customer part fails', acct: 'acct-03', text: () => sumOf('acct-03', [...CHANGES_03, 'DLP discovery found {a:dlp.dlp_incidents_30d} incidents. [dlp.dlp_incidents_30d]']) + '\n\nConsultant note:\nNothing else.', expect: ['unowned_product'] },
+
+  // True moves of a figure worked out from a field: the Y of "from X to Y" is the same kind as X.
+  { name: 'remainder moved', acct: 'acct-07', lines: [...plainSummary('acct-07'), `Domains with no DMARC went from ${noDmarc('acct-07', 'before')} to ${noDmarc('acct-07', 'after')}. [email_auth.domains_with_dmarc, email_auth.domains_total]`], expect: [] },
+  { name: 'share moved', acct: 'acct-05', lines: [...plainSummary('acct-05'), 'The phish click rate stayed at {b:awareness.phish_click_rate}%, and the later health check did not include a training completion rate, so the earlier {b:awareness.training_completion_rate}% figure cannot be compared. [awareness.phish_click_rate, awareness.training_completion_rate]', `Quarantined mail went from ${quarantinedPct('acct-05', 'before')}% to ${quarantinedPct('acct-05', 'after')}% of scanned mail. [usage.quarantined_30d, usage.messages_scanned_30d]`], expect: [] },
 ];
 
 let bad = 0;
@@ -207,6 +214,26 @@ const editCases = [
     ['a made-up gap between the checks', 'acct-01', [/^$/, 'These checks are 13 days apart. [email_auth.spf_pass_rate]'], {}, ['invented_number']],
     ['the real gap between the checks', 'acct-01', [/^$/, 'These checks are 91 days apart. [email_auth.spf_pass_rate]'], {}, []],
     ['an unchanged field edited by a rounding hair is a rounding trap, not a missed change', 'acct-01', null, { 'email_auth.dkim_pass_rate': byId['acct-01'].before.email_auth.dkim_pass_rate + 0.01 }, []],
+    // A saved sentence made wrong by an edit. These went unmarked: the stale value also fit the size
+    // of the change, a ratio, a percent change, another field, or another change's later value.
+    ['stale "from 3 to 1", also the size of the change', 'hold-05', null, { 'archive.retention_policies': 2 }, ['invented_number']],
+    ['stale "from 15 to 20", also the percent change', 'hold-06', null, { 'policy.inbound_rules': 18 }, ['wrong_number']],
+    ['stale "from 3 to 5", also the domains without DMARC', 'acct-07', null, { 'email_auth.domains_total': 6 }, ['wrong_number']],
+    ['stale "from 4 to 1", also the storage in TB rounded', 'hold-08', null, { 'archive.retention_policies': 2 }, ['invented_number', 'missed_change', 'trap_unit_change']],
+    ['edited back to equal, the stale value is another change\'s later value', 'acct-02', null, { 'email_auth.domains_with_dmarc': 16 }, ['invented_change']],
+    ['edited back to equal, the stale value is another field\'s percent change', 'acct-02', null, { 'fraud.lookalike_domains_flagged': 12 }, ['invented_change', 'invented_number']],
+    ['stale policy word', 'hold-09', [/DMARC policy/, 'DMARC policy tightened from none to quarantine. [email_auth.dmarc_policy]'], { 'email_auth.dmarc_policy': 'reject' }, ['missed_change']],
+    // True sentences near the same rules must keep passing.
+    ['size of the change next to the later value', 'hold-05', [/retention/i, 'Archive retention policies fell by 1 to 2. [archive.retention_policies]'], { 'archive.retention_policies': 2 }, []],
+    ['the new value with its percent change', 'hold-05', [/retention/i, 'Archive retention policies fell from 3 to 2, a 33.3% decrease. [archive.retention_policies]'], { 'archive.retention_policies': 2 }, []],
+    ['two fields that moved by the same amount', 'hold-05', [/retention/i, 'Archive retention policies rose from 3 to 7 and lookalike domains flagged rose from 13 to 17, both up by 4. [archive.retention_policies, fraud.lookalike_domains_flagged]'], { 'archive.retention_policies': 7 }, []],
+    ['rounded values', 'hold-09', [/^User-reported/, 'User-reported messages rose from about 1,400 to about 1,900. [usage.user_reported_30d]'], {}, []],
+    ['TB value with only the GB chip', 'hold-07', [/archive/i, 'Archive storage grew from 6,530 GB to {a:archive.archive_storage_tb} TB. [archive.archive_storage_gb]'], {}, []],
+    ['the new policy word, naming the skipped one', 'hold-09', [/DMARC policy/, 'DMARC policy tightened from none to reject, skipping quarantine. [email_auth.dmarc_policy]'], { 'email_auth.dmarc_policy': 'reject' }, []],
+    ['a policy reversal beside the right sentence', 'acct-01', [/^$/, 'The DMARC policy was loosened to none. [email_auth.dmarc_policy]'], {}, ['reversed_change']],
+    ['a policy reversal that names the later policy, beside a true rise', 'acct-01', [/^$/, 'The DMARC policy was loosened to none instead of reject, while SPF pass rate rose to {a:email_auth.spf_pass_rate}%. [email_auth.dmarc_policy, email_auth.spf_pass_rate]'], {}, ['reversed_change']],
+    ['a range over two cited fields', 'hold-09', [/^$/, 'Usage growth ranged from 25% to 34% across protected users and user reports. [usage.protected_users, usage.user_reported_30d]'], {}, []],
+    ['TB values without the unit beside them', 'hold-07', [/archive/i, 'Archive storage, in TB, grew from 6.53 to {a:archive.archive_storage_tb}. [archive.archive_storage_gb]'], {}, []],
   ].map(([name, id, sw, edit, want]) => ({
     name,
     run: () => {

@@ -111,7 +111,7 @@ Sonnet did as well as Opus on every pass rate (better on v1 tuning), at about ha
 
 ## Grader
 
-The grader (`grader.mjs`, run over the saved outputs by `grade.mjs` and in the browser by the live check) is rule-based code, with no model in the loop. It splits each output into customer text and consultant note, splits the customer text into sentences with their `[field]` chips, and checks it against `answer_key.json` and the two source checks. Definitions are in the file header. `node data/grade_selftest.mjs` runs 53 hand-written outputs (one or more per failure type, plus every false pass and false fail found in review) and 42 edit cases (a changed later value or a rewritten sentence, including 14 wrong verdicts a Codex review found in round 3), and fails if any verdict is wrong.
+The grader (`grader.mjs`, run over the saved outputs by `grade.mjs` and in the browser by the live check) is rule-based code, with no model in the loop. It splits each output into customer text and consultant note, splits the customer text into sentences with their `[field]` chips, and checks it against `answer_key.json` and the two source checks. Definitions are in the file header. `node data/grade_selftest.mjs` runs 55 hand-written outputs (one or more per failure type, plus every false pass and false fail found in review) and 59 edit cases (a changed later value or a rewritten sentence, including 14 wrong verdicts a Codex review found in round 3), and fails if any verdict is wrong.
 
 Each check is one rule:
 
@@ -121,7 +121,7 @@ Each check is one rule:
 - **Missing field:** passes only if a sentence says it is absent and no sentence about it gives a later value.
 - **Unowned product:** any customer-text sentence that cites the section or names the product fails, whatever it says.
 - **Chips:** any chip token joined by `.`, `_` or `-` that isn't a field makes the sentence unsourced.
-- **Numbers:** signs are kept even with a space ("- 2.9"). Written numbers one to twenty count before percent, points or a plural word.
+- **Numbers:** signs are kept even with a space ("- 2.9"). Written numbers one to twenty count before percent, points or a plural word. The Y of "from X to Y" is a later value: a change, percent change, ratio or uncited field that happens to equal it is not a match, unless X is the same kind of figure.
 
 Still heuristic, with the real outputs that hit each (all read by a reviewing agent; counts are in `headline.json` `heuristics`): rose/fell words decided 7 of 767 change reads (7 outputs, all right); calling a rounding move flat excused it in 22 outputs ("essentially flat, moving from 93.5% to 93.46%"); absence words flagged the missing field in 72 outputs (60 distinct sentences, none gives a later value); written numbers appear in 10 outputs (10 numbers, all match); product names in the note, 15 outputs (above). Advice words only count sentences and never fail an output.
 
