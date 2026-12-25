@@ -287,7 +287,7 @@ export function Workspace({ route }: { route: Route }) {
             </h2>
             {account.doc_order === 'later_first' && <p className="small">The model got the later check first.</p>}
           </div>
-          <DmarcLookup onPolicy={(p) => setLater('email_auth.dmarc_policy', p)} />
+          <DmarcLookup key={account.id} onPolicy={(p) => setLater('email_auth.dmarc_policy', p)} />
           <table className="checks-table">
             <thead>
               <tr>
