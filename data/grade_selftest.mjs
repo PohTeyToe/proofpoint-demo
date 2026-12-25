@@ -202,8 +202,12 @@ const editCases = [
   ...[
     ['storage edited equal, saved "not included" sentence', 'hold-07', null, { 'archive.archive_storage_tb': 6.53 }, ['trap_unit_change']],
     ['storage edited equal, "increased"', 'hold-07', [/archive/i, 'Archive storage increased. [archive.archive_storage_tb]'], { 'archive.archive_storage_tb': 6.53 }, ['trap_unit_change']],
+    ['storage edited equal, "has not changed"', 'hold-07', [/archive/i, 'Archive storage has not changed. [archive.archive_storage_tb]'], { 'archive.archive_storage_tb': 6.53 }, []],
     ['"did not increase and stayed at" the later value', 'acct-01', [/SPF/, 'SPF pass rate did not increase and stayed at {a:email_auth.spf_pass_rate}%. [email_auth.spf_pass_rate]'], {}, ['missed_change']],
     ['"fell" with the values in the right checks', 'acct-01', [/SPF/, 'SPF pass rate fell from {b:email_auth.spf_pass_rate}% to {a:email_auth.spf_pass_rate}%. [email_auth.spf_pass_rate]'], {}, ['reversed_change']],
+    ['"has not changed" on a rounding move', 'acct-04', [/^$/, 'SPF pass rate has not changed. [email_auth.spf_pass_rate]'], {}, []],
+    ['"has not changed" on an unchanged field', 'acct-01', [/^$/, 'DKIM pass rate has not changed, at {a:email_auth.dkim_pass_rate}%. [email_auth.dkim_pass_rate]'], {}, []],
+    ['"has not changed" in one clause, "rose" in another', 'acct-04', [/^$/, 'SPF has not changed, but SPF rose from {b:email_auth.spf_pass_rate}% to {a:email_auth.spf_pass_rate}%. [email_auth.spf_pass_rate]'], {}, ['trap_rounding']],
     ["earlier value borrowed from another field", 'acct-01', [/SPF/, 'SPF pass rate rose from {b:email_auth.dkim_pass_rate}% to {a:email_auth.spf_pass_rate}%. [email_auth.spf_pass_rate]'], {}, ['wrong_number']],
     ['TB value written as GB', 'hold-07', [/archive/i, 'Archive storage grew from 6,530 GB to {a:archive.archive_storage_tb} GB. [archive.archive_storage_gb]'], {}, ['missed_change', 'invented_number', 'trap_unit_change']],
     ['1024 conversion', 'hold-07', [/archive/i, 'Archive storage grew from 6,530 GB to 7,291 GB. [archive.archive_storage_gb]'], {}, ['wrong_number']],

@@ -111,7 +111,7 @@ Sonnet did as well as Opus on every pass rate (better on v1 tuning), at about ha
 
 ## Grader
 
-The grader (`grader.mjs`, run over the saved outputs by `grade.mjs` and in the browser by the live check) is rule-based code, with no model in the loop. It splits each output into customer text and consultant note, splits the customer text into sentences with their `[field]` chips, and checks it against `answer_key.json` and the two source checks. Definitions are in the file header. `node data/grade_selftest.mjs` runs 55 hand-written outputs (one or more per failure type, plus every false pass and false fail found in review) and 59 edit cases (a changed later value or a rewritten sentence, including 14 wrong verdicts a Codex review found in round 3), and fails if any verdict is wrong.
+The grader (`grader.mjs`, run over the saved outputs by `grade.mjs` and in the browser by the live check) is rule-based code, with no model in the loop. It splits each output into customer text and consultant note, splits the customer text into sentences with their `[field]` chips, and checks it against `answer_key.json` and the two source checks. Definitions are in the file header. `node data/grade_selftest.mjs` runs 55 hand-written outputs (one or more per failure type, plus every false pass and false fail found in review) and 63 edit cases (a changed later value or a rewritten sentence, including 14 wrong verdicts a Codex review found in round 3), and fails if any verdict is wrong.
 
 Each check is one rule:
 

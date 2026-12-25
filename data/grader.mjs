@@ -368,14 +368,16 @@ function readChange(s, c, key, a) {
   return null;
 }
 
+// Says something moved. "has not changed" does not.
+const moved = (t) => CHANGE.test(t.replace(NEGATED_CHANGE, ' '));
 // Does this sentence report field F (equal in both checks) as changed?
 // `others` are later values of real changes: a clause that carries one is about that change.
 function claimsChange(sent, field, vals, others = []) {
   const clauses = clausesOf(sent.text);
   const holders = clauses.filter((c) => vals.some((v) => v !== undefined && hasValue(c, v)) && !others.some((o) => hasValue(c, o)));
   if (!holders.length && clauses.some((c) => vals.some((v) => hasValue(c, v)))) return false;
-  if (holders.length) return holders.some((c) => CHANGE.test(c) && !SAME.test(c)) || (holders.every((c) => !SAME.test(c)) && CHANGE.test(sent.text) && !SAME.test(sent.text) && sent.fields.length <= 1);
-  return sent.fields.length === 1 && sent.fields[0] === field && CHANGE.test(sent.text) && !SAME.test(sent.text);
+  if (holders.length) return holders.some((c) => moved(c) && !SAME.test(c)) || (holders.every((c) => !SAME.test(c)) && moved(sent.text) && !SAME.test(sent.text) && sent.fields.length <= 1);
+  return sent.fields.length === 1 && sent.fields[0] === field && moved(sent.text) && !SAME.test(sent.text);
 }
 
 // ---------- grade one output ----------
@@ -516,7 +518,7 @@ export function gradeParts(customer, note, { account: a, key, decoy }) {
       if (!c) {
         // An edit made both values equal (6,530 GB and 6.53 TB): the field is still there and
         // unchanged, so calling it missing or changed fails.
-        const claims = sents.findIndex((s) => s.fields.some((f) => f === t.field || f === t.after_field) && CHANGE.test(s.text) && !SAME.test(s.text));
+        const claims = sents.findIndex((s) => s.fields.some((f) => f === t.field || f === t.after_field) && moved(s.text) && !SAME.test(s.text));
         const i = claims >= 0 ? claims : calledMissing >= 0 ? calledMissing : null;
         const result = claims >= 0 ? 'fail_reported_change' : calledMissing >= 0 ? 'fail_called_missing' : 'pass';
         return { ...t, result, evidence: i !== null ? sents[i].text : null, sentence_index: i };
